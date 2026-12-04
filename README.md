@@ -25,6 +25,7 @@
 <p align="center">
   <a href="#install">Get it</a> ·
   <a href="#what-it-does">What it does</a> ·
+  <a href="#build">Build it</a> ·
   <a href="#help">Help</a> ·
   <a href="#privacy">Privacy</a> ·
   <a href="SECURITY.md">Security</a> ·
@@ -43,11 +44,6 @@ Plenty Mail is Thunderbird for Android with the Plenty look: every Thunderbird f
 - **Help where it's needed**: Type a Gmail, iCloud, Yahoo, AOL or Fastmail address and setup shows how to make an app password, step by step. Outlook and Hotmail addresses get a guide to forwarding that mail to one that works.
 - **Everything Thunderbird does**: Threads, search, swipe actions, identities and signatures, OpenPGP encryption with OpenKeychain, and settings import and export.
 - **Private**: No telemetry, no Thundermail sign-up and no donation prompts. Your mail goes only between your phone and your mail server.
-- **Plenty Connect**: sync and back up with your household's own server, over an encrypted link. Scan its QR code once and every Plenty app on the phone can join; an app installed later says Welcome back and joins with a tap. Syncs every 15 minutes (or as often as you pick) and a few seconds after you change something.
-- **Move your data**: back up to a folder you pick, or send it to another phone by QR code over Wi-Fi.
-- **Make it yours** and **Accessibility**: its own colours or the Plenty Apps family colours, any colour from a wheel, corners, spacing, date format, light, dark or true black, text size, contrast and more.
-- **Privacy and security**: App lock (fingerprint, PIN or pattern) and Hide from screenshots.
-- **For tinkerers**: save your settings as a readable JSON file, bring them into another phone, and see exactly what the app stores.
 
 
 > Coming in 0.2.0: the Plenty bottom bar (Mail, Folders, Accounts, Settings) and an encrypted backup of your settings to Plenty Connect (only your settings, never your mail, and never a sign-in token).
@@ -72,9 +68,44 @@ real thing (SHA-256):
 
 ## Help
 
-### Every Plenty app
+### Plenty Mail
 
-The same in every app, so you only learn it once. Also on [the help page](https://apps.plentysoftware.org/help/).
+<details>
+<summary><b>Why does Gmail (or iCloud, Yahoo, AOL, Fastmail) want an app password?</b></summary>
+
+Plenty Mail doesn't sign up with Google or the others, so it signs in the plain way, with a password made just for it. Type your address in setup and Plenty Mail shows the steps: turn on two-step sign-in, make an app password on their website, and paste it in. Your normal password never goes in.
+
+</details>
+
+<details>
+<summary><b>Can I add an Outlook or Hotmail address?</b></summary>
+
+Not directly: Microsoft only lets apps it has approved sign in. Forward that mail to another address you add here (setup shows how), and add your Outlook address as an identity to reply from it.
+
+</details>
+
+<details>
+<summary><b>Does it work with my own mail server?</b></summary>
+
+Yes. Most servers are found and set up by themselves; if not, tap Edit configuration and type the IMAP or POP3 and SMTP details.
+
+</details>
+
+<details>
+<summary><b>Can I bring my accounts across from Thunderbird or K-9 Mail?</b></summary>
+
+Yes: in Thunderbird or K-9 Mail, Settings › Export settings, then in Plenty Mail, Settings › Import settings. Plenty Mail installs alongside Thunderbird, so you can try it first.
+
+</details>
+
+<details>
+<summary><b>Is it encrypted?</b></summary>
+
+Connections to your mail server are encrypted (TLS) whenever the server allows it. For end-to-end encrypted mail, install OpenKeychain and turn on OpenPGP in the account's settings.
+
+</details>
+
+### Getting it
 
 **Getting started**
 
@@ -82,13 +113,6 @@ The same in every app, so you only learn it once. Also on [the help page](https:
 <summary><b>Is it really free? What's the catch?</b></summary>
 
 There isn't one. Every Plenty app is free and open source (GPL-3.0): no ads, no account, no analytics, no tracking and nothing to pay for. The code is all on GitHub for anyone to read and check.
-
-</details>
-
-<details>
-<summary><b>Do I need a server or an account?</b></summary>
-
-No. Every app works fully on its own phone, offline. **Plenty Connect** is an optional server you can run at home so your phones and your household stay in step and backed up. Nobody needs an account anywhere.
 
 </details>
 
@@ -120,141 +144,7 @@ That's normal for apps not from the Play Store. Allow your app store (or browser
 
 </details>
 
-<details>
-<summary><b>I had the apps before December 2026, and now there are two of each</b></summary>
-
-The apps moved to Plenty Software, so each one has a new app ID (`org.plentysoftware.…`; it was `family.plenty.…`) and Android treats it as a new app. Install the new one, bring your things across (join Plenty Connect again, or **Move your data** in the old app and bring it in on the new one), check everything is there, then uninstall the old one. If you used the F-Droid repo, remove the old repo and add the new one: the fingerprint is the same.
-
-</details>
-
-**Your data**
-
-<details>
-<summary><b>Where is my data kept? Is any of it sent anywhere?</b></summary>
-
-On your phone. It only leaves when you send it: to your own Plenty Connect server, an account you added (like Nextcloud or Jellyfin), or a person you share with. There is no analytics, crash reporting or advertising ID in any Plenty app.
-
-</details>
-
-<details>
-<summary><b>How do I back up?</b></summary>
-
-Open **Settings › Backups and moving**. **Export everything** saves one file with all your data, settings and look, locked with a password if you like: keep it somewhere safe, like a USB stick or a cloud folder. Some apps (Notes, To Do and others) also make automatic backups to a folder you pick. With Plenty Connect, your things are on your server too, and the server backs itself up every night.
-
-</details>
-
-<details>
-<summary><b>How do I move to a new phone?</b></summary>
-
-**With Plenty Connect:** install the apps on the new phone and join (scan the QR code in the Plenty Connect app and tap **Join all my apps**, or answer **Use Plenty Connect?** when an app starts for the first time). Everything of yours comes straight down.
-
-**Without a server:** on the old phone, open **Settings › Backups and moving › Move your data › Send to a phone nearby**. On the new phone, open the same app, then **Move your data › Scan another phone's code**. Both phones need the same Wi-Fi (or one phone's hotspot). It's encrypted and goes straight from phone to phone. Or save a file on the old phone and bring it in on the new one.
-
-</details>
-
-<details>
-<summary><b>Does bringing something in replace what I have?</b></summary>
-
-No. Bringing things in always adds: anything with the same name is kept twice rather than written over, and nothing you have is removed. With **Export everything**, you tick exactly what comes back.
-
-</details>
-
-<details>
-<summary><b>I deleted something by mistake</b></summary>
-
-Look in the app's **Recycle bin** (in Settings, or the app's menu): deleted things wait there for 30 days. With Plenty Connect, an admin can also put back anything deleted in the last 30 days from **Recently deleted** on the server's web page or in the Plenty Connect app, and it comes back on every phone it was on.
-
-</details>
-
-<details>
-<summary><b>What does the backup password do? I forgot it.</b></summary>
-
-It locks every automatic backup, so a copied backup is no use to anyone else. It's kept sealed by your phone's secure hardware. If you forget it, backups made with it can't be opened: nobody (us included) can get it back. Set a new one and make a fresh backup straight away.
-
-</details>
-
-**Plenty Connect (optional)**
-
-<details>
-<summary><b>How do I join my household's server?</b></summary>
-
-Easiest: install the **Plenty Connect** app, scan the QR code from the server's web page (**Add a device**), then tap **Join all my apps**. Every Plenty app on the phone joins as you. Apps installed later ask **Use Plenty Connect?** when they start, or say **Welcome back**: one tap and they're in. You can also join one app on its own from its **Settings › Plenty Connect › Scan the QR code**.
-
-</details>
-
-<details>
-<summary><b>How do I share something with my family?</b></summary>
-
-Join Plenty Connect first. Then open the list, calendar, note, card or recipe and tap **Share** (**Who sees it**), and choose **Shared with family**: **Everyone in the household** or the people you pick, each able to edit or view only. (**On your account** keeps it to yourself on all your phones; **This phone only** keeps it off the server altogether.) You stay the owner: only you can change who it's shared with, or delete it. Taking a share away takes it off their phones. Without a server, you can still send one thing to a phone nearby with a QR code.
-
-</details>
-
-<details>
-<summary><b>Something shared with me says "View only"</b></summary>
-
-Whoever shared it chose view only. Ask them to change you to **Can edit**.
-
-</details>
-
-<details>
-<summary><b>How do I stop syncing, or leave the server?</b></summary>
-
-In the app's **Settings › Plenty Connect**: **Disconnect this app** stops only that app (your data stays on the server). **Leave the server** takes you off on every phone: choose to keep your data on the server, or have it deleted in 30 days. What's on your phones stays on your phones either way.
-
-</details>
-
-<details>
-<summary><b>Is it safe? Who can see my things on the server?</b></summary>
-
-Only you, and the people you share with. The link between phone and server is encrypted (even at home), the data is encrypted on the server's disk, and each app signs every request with its own key. Admins run the server, but each person has their own space.
-
-</details>
-
-<details>
-<summary><b>Where do I find the full guide?</b></summary>
-
-The [Plenty Connect guide](https://github.com/plentysoftware/plenty-connect/blob/main/docs/guide.md) covers setting the server up, people and admins, passphrases, phones, sharing, backups, updates, Home Assistant and getting to it away from home.
-
-</details>
-
-**Settings and privacy**
-
-<details>
-<summary><b>How do I lock the app?</b></summary>
-
-Open **Settings › Privacy and security › App lock** and choose fingerprint or face, a PIN or a pattern, and how long it stays unlocked after you leave it. The PIN and pattern are kept on the phone as a salted hash. Turn on **Hide from screenshots** there too: it also blanks the app's preview in your recent apps.
-
-</details>
-
-<details>
-<summary><b>Every app's settings are in the same order</b></summary>
-
-On purpose: **Search settings**, then the app's own settings, **Make it yours** (colours, dark mode, text size), **Notifications**, **Plenty Connect**, **Backups and moving**, **Privacy and security**, and **Help and About**.
-
-</details>
-
-<details>
-<summary><b>Can I copy my look and settings to another app or phone?</b></summary>
-
-Yes: **Settings › Backups and moving › Save my settings to a file**, then bring the file in on the other phone. It holds settings only (colours, layout, accessibility), never your data or anything secret. **Reset settings** puts every setting back without touching your data or app lock.
-
-</details>
-
-<details>
-<summary><b>Reminders or notifications come late, or not at all</b></summary>
-
-Some phones close apps in the background to save battery. In the app's settings, allow **Alarms and reminders** if it asks, turn notifications on, and set the app's battery use to **Unrestricted** (**Settings › Apps ›** the app **› Battery**). [dontkillmyapp.com](https://dontkillmyapp.com/) has steps for each phone brand.
-
-</details>
-
 **Problems and ideas**
-
-<details>
-<summary><b>The app closed unexpectedly</b></summary>
-
-Sorry about that. The next time you open it, it says so and offers **Copy details**. Those details stay on your phone: nothing is sent anywhere. Paste them into a GitHub issue (or **Settings › Help and About › Send feedback**) and we'll fix it.
-
-</details>
 
 <details>
 <summary><b>How do I report a problem or suggest something?</b></summary>
@@ -291,7 +181,7 @@ And the libraries in every Plenty app (Android Jetpack, Material Components, Gli
 
 ## Privacy
 
-No ads, no account, no analytics, no tracking. Your data stays on your phone, and on your own Plenty Connect server if you join one.
+No ads, no analytics, no tracking. Your mail goes only between your phone and your own mail servers, and your passwords stay on your phone.
 
 ## Part of Plenty Apps
 
