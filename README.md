@@ -43,7 +43,7 @@ Plenty Mail is Thunderbird for Android with the Plenty look: every Thunderbird f
 - **Every account**: IMAP and POP3, as many accounts as you like, a unified inbox, folders, push and sync on your schedule. Self-hosted and most other servers are found and set up by themselves.
 - **Help where it's needed**: Type a Gmail, iCloud, Yahoo, AOL or Fastmail address and setup shows how to make an app password, step by step. Outlook and Hotmail addresses get a guide to forwarding that mail to one that works.
 - **Everything Thunderbird does**: Threads, search, swipe actions, identities and signatures, OpenPGP encryption with OpenKeychain, and settings import and export.
-- **Private**: No telemetry, no Thundermail sign-up and no donation prompts. Your mail goes only between your phone and your mail server.
+- **Private**: No telemetry, no Thundermail sign-up, no donation prompts, and none of Thunderbird's remote settings. Your mail goes only between your phone and your mail server.
 
 
 > Coming in 0.2.0: the Plenty bottom bar (Mail, Folders, Accounts, Settings) and an encrypted backup of your settings to Plenty Connect (only your settings, never your mail, and never a sign-in token).
@@ -181,7 +181,7 @@ And the libraries in every Plenty app (Android Jetpack, Material Components, Gli
 
 ## Privacy
 
-No ads, no analytics, no tracking. Your mail goes only between your phone and your own mail servers, and your passwords stay on your phone.
+No ads, no analytics, no tracking. Your mail goes only between your phone and your own mail servers, and your passwords stay on your phone. When you add an account, setup looks up the settings for the part after the @ (like `example.com`) in Thunderbird's public list of mail providers, and asks that domain itself; nothing else about you goes with it.
 
 ## Part of Plenty Apps
 

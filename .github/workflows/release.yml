@@ -17,6 +17,7 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Which version
@@ -59,7 +60,7 @@ jobs:
           SIGNING_KEY_PASSWORD: ${{ secrets.PLENTY_KEYSTORE_PASSWORD }}
           TAG: ${{ steps.version.outputs.tag }}
         run: |
-          ./gradlew --no-daemon :app-thunderbird:assembleFossRelease
+          ./gradlew --no-daemon --max-workers=3 "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossRelease
           mkdir -p out
           cp app-thunderbird/build/outputs/apk/foss/release/*.apk "out/plenty-mail-${TAG#v}.apk"
           # check it's signed with the Plenty key (fingerprint in the README)
