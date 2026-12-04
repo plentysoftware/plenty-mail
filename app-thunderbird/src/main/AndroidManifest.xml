@@ -13,6 +13,12 @@
         >
 
         <activity
+            android:name="net.thunderbird.app.common.MainActivity"
+            android:label="@string/app_home_name"
+            tools:node="merge"
+            />
+
+        <activity
             android:name="com.fsck.k9.ui.settings.account.OpenPgpAppSelectDialog"
             android:configChanges="locale"
             android:theme="@style/Theme.Thunderbird.DayNight.Dialog.Translucent"

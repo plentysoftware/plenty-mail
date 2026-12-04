@@ -27,6 +27,8 @@ import app.k9mail.feature.account.setup.ui.autodiscovery.AccountAutoDiscoveryCon
 import app.k9mail.feature.account.setup.ui.autodiscovery.AccountAutoDiscoveryContract.State
 import app.k9mail.feature.account.setup.ui.autodiscovery.view.AutoDiscoveryResultApprovalView
 import app.k9mail.feature.account.setup.ui.autodiscovery.view.AutoDiscoveryResultView
+import app.k9mail.feature.account.setup.ui.autodiscovery.view.ProviderGuideView
+import app.k9mail.feature.account.setup.ui.autodiscovery.view.ProviderGuides
 import net.thunderbird.components.ui.bolt.molecule.ContentLoadingErrorView
 import net.thunderbird.components.ui.bolt.molecule.ErrorView
 import net.thunderbird.components.ui.bolt.molecule.LoadingView
@@ -181,6 +183,17 @@ internal fun ContentView(
             contentPadding = PaddingValues(),
             modifier = Modifier.testTag("account_setup_email_address_input"),
         )
+
+        // Plenty: help for providers that need an app password (or, for Outlook, forwarding) first
+        val guide = ProviderGuides.forEmail(state.emailAddress.value)
+        AnimatedVisibility(guide != null) {
+            if (guide != null) {
+                ProviderGuideView(
+                    guide = guide,
+                    modifier = Modifier.padding(top = BoltTheme.spacings.double),
+                )
+            }
+        }
 
         if (state.configStep == AccountAutoDiscoveryContract.ConfigStep.PASSWORD) {
             Spacer(modifier = Modifier.height(BoltTheme.spacings.double))

@@ -14,13 +14,14 @@ android {
     namespace = "net.thunderbird.android"
 
     defaultConfig {
-        applicationId = "net.thunderbird.android"
-        testApplicationId = "net.thunderbird.android.tests"
+        // Plenty Mail: its own app (installs beside Thunderbird), versioned in gradle.properties
+        applicationId = "org.plentysoftware.mail"
+        testApplicationId = "org.plentysoftware.mail.tests"
 
-        versionCode = 4
-        versionName = "28.0"
+        versionCode = project.property("PLENTY_VERSION_CODE").toString().toInt()
+        versionName = project.property("PLENTY_VERSION_NAME").toString()
 
-        buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Thunderbird for Android\"")
+        buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Plenty Mail\"")
     }
 
     androidResources {
@@ -89,6 +90,15 @@ android {
             .get()
 
         createSigningConfig(project, SigningType.TB_RELEASE, isUpload = useUploadKey)
+        // Plenty: the Plenty Apps release key, from the build's environment (the release workflow)
+        if (listOf("SIGNING_KEY_ALIAS", "SIGNING_KEY_PASSWORD", "SIGNING_STORE_FILE", "SIGNING_STORE_PASSWORD").all { System.getenv(it) != null }) {
+            create("plenty") {
+                keyAlias = System.getenv("SIGNING_KEY_ALIAS")
+                keyPassword = System.getenv("SIGNING_KEY_PASSWORD")
+                storeFile = file(System.getenv("SIGNING_STORE_FILE"))
+                storePassword = System.getenv("SIGNING_STORE_PASSWORD")
+            }
+        }
         createSigningConfig(project, SigningType.TB_BETA, isUpload = useUploadKey)
         createSigningConfig(project, SigningType.TB_DAILY, isUpload = useUploadKey)
     }
@@ -98,7 +108,7 @@ android {
             .map(String::toBoolean)
             .orElse(true)
         release {
-            signingConfig = signingConfigs.getByType(SigningType.TB_RELEASE)
+            signingConfig = signingConfigs.findByName("plenty") ?: signingConfigs.getByType(SigningType.TB_RELEASE)
 
             isMinifyEnabled = minify.get()
             isShrinkResources = minify.get()
@@ -256,7 +266,8 @@ dependencies {
     debugImplementation(projects.feature.autodiscovery.demo)
     "dailyImplementation"(projects.feature.autodiscovery.demo)
 
-    "fossImplementation"(projects.feature.funding.link)
+    // Plenty Mail doesn't ask for donations (to Thunderbird or anyone)
+    "fossImplementation"(projects.feature.funding.noop)
 
     fullDebugImplementation(projects.feature.funding.googleplay)
     fullDailyImplementation(projects.feature.funding.googleplay)

@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Light Theme -->
-    <color name="lightPrimary">#004F9B</color>
+    <color name="lightPrimary">#006590</color>
     <color name="lightOnPrimary">#FFFFFF</color>
-    <color name="lightPrimaryContainer">#1373D9</color>
+    <color name="lightPrimaryContainer">#0B6E99</color>
     <color name="lightOnPrimaryContainer">#FFFFFF</color>
 
-    <color name="lightSecondary">#003D75</color>
+    <color name="lightSecondary">#825600</color>
     <color name="lightOnSecondary">#FFFFFF</color>
-    <color name="lightSecondaryContainer">#2E61A0</color>
-    <color name="lightOnSecondaryContainer">#FFFFFF</color>
+    <color name="lightSecondaryContainer">#FFDEA7</color>
+    <color name="lightOnSecondaryContainer">#2D1800</color>
 
-    <color name="lightTertiary">#54008E</color>
+    <color name="lightTertiary">#53606D</color>
     <color name="lightOnTertiary">#FFFFFF</color>
-    <color name="lightTertiaryContainer">#7B35B8</color>
-    <color name="lightOnTertiaryContainer">#FFFFFF</color>
+    <color name="lightTertiaryContainer">#DDE3EA</color>
+    <color name="lightOnTertiaryContainer">#171C21</color>
 
     <color name="lightError">#A0000E</color>
     <color name="lightOnError">#FFFFFF</color>
@@ -35,41 +35,41 @@
 
     <color name="lightSurfaceInverse">#313030</color>
     <color name="lightOnSurfaceInverse">#F3F0EF</color>
-    <color name="lightPrimaryInverse">#A9C7FF</color>
+    <color name="lightPrimaryInverse">#A2CCEB</color>
 
     <color name="lightOutline">#75777A</color>
     <color name="lightOutlineVariant">#C5C6CA</color>
 
-    <color name="lightPrimaryFixed">#D6E3FF</color>
-    <color name="lightOnPrimaryFixed">#001B3D</color>
-    <color name="lightPrimaryFixedDim">#A9C7FF</color>
-    <color name="lightOnPrimaryFixedVariant">#00468B</color>
+    <color name="lightPrimaryFixed">#CCE6FB</color>
+    <color name="lightOnPrimaryFixed">#011E2D</color>
+    <color name="lightPrimaryFixedDim">#A2CCEB</color>
+    <color name="lightOnPrimaryFixedVariant">#004C6E</color>
 
-    <color name="lightSecondaryFixed">#D5E3FF</color>
-    <color name="lightOnSecondaryFixed">#001C3B</color>
-    <color name="lightSecondaryFixedDim">#A6C8FF</color>
-    <color name="lightOnSecondaryFixedVariant">#054785</color>
+    <color name="lightSecondaryFixed">#FFDEA7</color>
+    <color name="lightOnSecondaryFixed">#2D1800</color>
+    <color name="lightSecondaryFixedDim">#EEBF6C</color>
+    <color name="lightOnSecondaryFixedVariant">#644000</color>
 
-    <color name="lightTertiaryFixed">#F1DBFF</color>
-    <color name="lightOnTertiaryFixed">#2D0050</color>
-    <color name="lightTertiaryFixedDim">#DFB7FF</color>
-    <color name="lightOnTertiaryFixedVariant">#2D0050</color>
+    <color name="lightTertiaryFixed">#DDE3EA</color>
+    <color name="lightOnTertiaryFixed">#171C21</color>
+    <color name="lightTertiaryFixedDim">#BEC7D1</color>
+    <color name="lightOnTertiaryFixedVariant">#3D4852</color>
 
     <!-- Dark Theme -->
-    <color name="darkPrimary">#BEE6FF</color>
-    <color name="darkOnPrimary">#003549</color>
-    <color name="darkPrimaryContainer">#50C2F8</color>
-    <color name="darkOnPrimaryContainer">#002E41</color>
+    <color name="darkPrimary">#A2CCEB</color>
+    <color name="darkOnPrimary">#00344E</color>
+    <color name="darkPrimaryContainer">#004C6E</color>
+    <color name="darkOnPrimaryContainer">#CCE6FB</color>
 
-    <color name="darkSecondary">#96CDFF</color>
-    <color name="darkOnSecondary">#003352</color>
-    <color name="darkSecondaryContainer">#24A7F7</color>
-    <color name="darkOnSecondaryContainer">#001423</color>
+    <color name="darkSecondary">#EEBF6C</color>
+    <color name="darkOnSecondary">#472B00</color>
+    <color name="darkSecondaryContainer">#644000</color>
+    <color name="darkOnSecondaryContainer">#FFDEA7</color>
 
-    <color name="darkTertiary">#FFFFFF</color>
-    <color name="darkOnTertiary">#352D3E</color>
-    <color name="darkTertiaryContainer">#DCD0E6</color>
-    <color name="darkOnTertiaryContainer">#443C4E</color>
+    <color name="darkTertiary">#BEC7D1</color>
+    <color name="darkOnTertiary">#2A3139</color>
+    <color name="darkTertiaryContainer">#3D4852</color>
+    <color name="darkOnTertiaryContainer">#DDE3EA</color>
 
     <color name="darkError">#FFB4AB</color>
     <color name="darkOnError">#690005</color>
@@ -90,24 +90,24 @@
 
     <color name="darkSurfaceInverse">#E5E2E3</color>
     <color name="darkOnSurfaceInverse">#313031</color>
-    <color name="darkPrimaryInverse">#006689</color>
+    <color name="darkPrimaryInverse">#006590</color>
 
     <color name="darkOutline">#8F9096</color>
     <color name="darkOutlineVariant">#44474C</color>
 
-    <color name="darkPrimaryFixed">#C3E8FF</color>
-    <color name="darkOnPrimaryFixed">#001E2C</color>
-    <color name="darkPrimaryFixedDim">#79D1FF</color>
-    <color name="darkOnPrimaryFixedVariant">#004C68</color>
+    <color name="darkPrimaryFixed">#CCE6FB</color>
+    <color name="darkOnPrimaryFixed">#011E2D</color>
+    <color name="darkPrimaryFixedDim">#A2CCEB</color>
+    <color name="darkOnPrimaryFixedVariant">#004C6E</color>
 
-    <color name="darkSecondaryFixed">#CDE5FF</color>
-    <color name="darkOnSecondaryFixed">#001D32</color>
-    <color name="darkSecondaryFixedDim">#94CCFF</color>
-    <color name="darkOnSecondaryFixedVariant">#004B74</color>
+    <color name="darkSecondaryFixed">#FFDEA7</color>
+    <color name="darkOnSecondaryFixed">#2D1800</color>
+    <color name="darkSecondaryFixedDim">#EEBF6C</color>
+    <color name="darkOnSecondaryFixedVariant">#644000</color>
 
-    <color name="darkTertiaryFixed">#EBDEF5</color>
-    <color name="darkOnTertiaryFixed">#1F1928</color>
-    <color name="darkTertiaryFixedDim">#CEC2D8</color>
-    <color name="darkOnTertiaryFixedVariant">#4C4355</color>
+    <color name="darkTertiaryFixed">#DDE3EA</color>
+    <color name="darkOnTertiaryFixed">#171C21</color>
+    <color name="darkTertiaryFixedDim">#BEC7D1</color>
+    <color name="darkOnTertiaryFixedVariant">#3D4852</color>
 
 </resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plenty Mail: step-by-step help for providers that need something done on their website first. -->
+<resources>
+    <string name="plenty_guide_paste">Come back here and paste that password into the Password box above (spaces don\'t matter). Use it instead of your normal password.</string>
+
+    <string name="plenty_guide_gmail_title">Gmail needs an app password</string>
+    <string name="plenty_guide_gmail_1">Turn on 2-Step Verification for your Google account, if it isn\'t on already (Google account › Security).</string>
+    <string name="plenty_guide_gmail_2">Open the App passwords page with the button below and sign in.</string>
+    <string name="plenty_guide_gmail_3">Type Plenty Mail as the name and tap Create. Google shows a 16-letter password once: copy it.</string>
+    <string name="plenty_guide_gmail_link">Open Google App passwords</string>
+
+    <string name="plenty_guide_icloud_title">iCloud Mail needs an app-specific password</string>
+    <string name="plenty_guide_icloud_1">Open your Apple Account page with the button below and sign in (two-factor authentication has to be on, which it usually is).</string>
+    <string name="plenty_guide_icloud_2">Go to Sign-In and Security › App-Specific Passwords and tap Generate (or the + button).</string>
+    <string name="plenty_guide_icloud_3">Name it Plenty Mail. Apple shows the password once: copy it.</string>
+    <string name="plenty_guide_icloud_link">Open Apple Account</string>
+
+    <string name="plenty_guide_yahoo_title">Yahoo Mail needs an app password</string>
+    <string name="plenty_guide_yahoo_1">Open Yahoo Account security with the button below and sign in.</string>
+    <string name="plenty_guide_yahoo_2">Tap Generate app password (under How you sign in), name it Plenty Mail and tap Generate. Copy the password it shows.</string>
+    <string name="plenty_guide_yahoo_link">Open Yahoo Account security</string>
+
+    <string name="plenty_guide_aol_title">AOL Mail needs an app password</string>
+    <string name="plenty_guide_aol_1">Open AOL Account security with the button below and sign in.</string>
+    <string name="plenty_guide_aol_link">Open AOL Account security</string>
+
+    <string name="plenty_guide_fastmail_title">Fastmail needs an app password</string>
+    <string name="plenty_guide_fastmail_1">Open Fastmail\'s app password settings with the button below and sign in.</string>
+    <string name="plenty_guide_fastmail_2">Tap New app password, choose Mail (IMAP/POP/SMTP) access, name it Plenty Mail and tap Generate. Copy the password it shows.</string>
+    <string name="plenty_guide_fastmail_link">Open Fastmail app passwords</string>
+
+    <string name="plenty_guide_gmx_title">GMX: switch on IMAP first</string>
+    <string name="plenty_guide_gmx_1">Sign in to GMX in a web browser and open Settings (the gear) › POP3 &amp; IMAP.</string>
+    <string name="plenty_guide_gmx_2">Tick Enable POP3 and IMAP access and save.</string>
+    <string name="plenty_guide_gmx_3">Come back here and use your normal GMX password.</string>
+
+    <string name="plenty_guide_outlook_title">Outlook, Hotmail and Live addresses</string>
+    <string name="plenty_guide_outlook_why">Microsoft only lets mail apps it has approved sign in to these addresses, and Plenty Mail doesn\'t sign up with Microsoft. You can still read this mail here by forwarding it to another address that works with Plenty Mail:</string>
+    <string name="plenty_guide_outlook_1">Open Outlook\'s forwarding settings with the button below and sign in.</string>
+    <string name="plenty_guide_outlook_2">Switch on Enable forwarding and type the other address.</string>
+    <string name="plenty_guide_outlook_3">Tick Keep a copy of forwarded messages, then Save.</string>
+    <string name="plenty_guide_outlook_4">Come back here and add the other address instead. To reply from your Outlook address, add it as an identity in that account\'s settings.</string>
+    <string name="plenty_guide_outlook_link">Open Outlook forwarding</string>
+
+    <string name="plenty_guide_proton_title">Proton Mail</string>
+    <string name="plenty_guide_proton_1">Proton Mail is end-to-end encrypted and only works in Proton\'s own app on phones (other apps need Proton Mail Bridge, which runs on computers only). Use the Proton Mail app for this address.</string>
+</resources>

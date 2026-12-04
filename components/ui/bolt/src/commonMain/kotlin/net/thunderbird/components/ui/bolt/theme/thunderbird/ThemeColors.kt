@@ -4,20 +4,20 @@ import androidx.compose.ui.graphics.Color
 import net.thunderbird.components.ui.bolt.theme.ThemeColorScheme
 
 internal val lightThemeColorScheme = ThemeColorScheme(
-    primary = Color(color = 0xFF004F9B),
+    primary = Color(color = 0xFF006590),
     onPrimary = Color(color = 0xFFFFFFFF),
-    primaryContainer = Color(color = 0xFF1373D9),
+    primaryContainer = Color(color = 0xFF0B6E99),
     onPrimaryContainer = Color(color = 0xFFFFFFFF),
 
-    secondary = Color(color = 0xFF003D75),
+    secondary = Color(color = 0xFF825600),
     onSecondary = Color(color = 0xFFFFFFFF),
-    secondaryContainer = Color(color = 0xFF2E61A0),
-    onSecondaryContainer = Color(color = 0xFFFFFFFF),
+    secondaryContainer = Color(color = 0xFFFFDEA7),
+    onSecondaryContainer = Color(color = 0xFF2D1800),
 
-    tertiary = Color(color = 0xFF54008E),
+    tertiary = Color(color = 0xFF53606D),
     onTertiary = Color(color = 0xFFFFFFFF),
-    tertiaryContainer = Color(color = 0xFF7B35B8),
-    onTertiaryContainer = Color(color = 0xFFFFFFFF),
+    tertiaryContainer = Color(color = 0xFFDDE3EA),
+    onTertiaryContainer = Color(color = 0xFF171C21),
 
     error = Color(color = 0xFF7F1D1D),
     onError = Color(color = 0xFFFFFFFF),
@@ -38,17 +38,17 @@ internal val lightThemeColorScheme = ThemeColorScheme(
 
     inverseSurface = Color(color = 0xFF313030),
     inverseOnSurface = Color(color = 0xFFF3F0EF),
-    inversePrimary = Color(color = 0xFFA9C7FF),
+    inversePrimary = Color(color = 0xFFA2CCEB),
 
     outline = Color(color = 0xFF75777A),
     outlineVariant = Color(color = 0xFFC5C6CA),
 
     scrim = Color.Black,
 
-    info = Color(color = 0xFF004F9B),
+    info = Color(color = 0xFF006590),
     onInfo = Color(color = 0xFFFFFFFF),
     infoContainer = Color(color = 0xFFF0F8FF),
-    onInfoContainer = Color(color = 0xFF004F9B),
+    onInfoContainer = Color(color = 0xFF006590),
 
     success = Color(color = 0xFF194E2C),
     onSuccess = Color(color = 0xFFFFFFFF),
@@ -62,20 +62,20 @@ internal val lightThemeColorScheme = ThemeColorScheme(
 )
 
 internal val darkThemeColorScheme = ThemeColorScheme(
-    primary = Color(color = 0xFFBEE6FF),
-    onPrimary = Color(color = 0xFF003549),
-    primaryContainer = Color(color = 0xFF50C2F8),
-    onPrimaryContainer = Color(color = 0xFF002E41),
+    primary = Color(color = 0xFFA2CCEB),
+    onPrimary = Color(color = 0xFF00344E),
+    primaryContainer = Color(color = 0xFF004C6E),
+    onPrimaryContainer = Color(color = 0xFFCCE6FB),
 
-    secondary = Color(color = 0xFF96CDFF),
-    onSecondary = Color(color = 0xFF003352),
-    secondaryContainer = Color(color = 0xFF24A7F7),
-    onSecondaryContainer = Color(color = 0xFF001423),
+    secondary = Color(color = 0xFFEEBF6C),
+    onSecondary = Color(color = 0xFF472B00),
+    secondaryContainer = Color(color = 0xFF644000),
+    onSecondaryContainer = Color(color = 0xFFFFDEA7),
 
-    tertiary = Color(color = 0xFFFFFFFF),
-    onTertiary = Color(color = 0xFF352D3E),
-    tertiaryContainer = Color(color = 0xFFDCD0E6),
-    onTertiaryContainer = Color(color = 0xFF443C4E),
+    tertiary = Color(color = 0xFFBEC7D1),
+    onTertiary = Color(color = 0xFF2A3139),
+    tertiaryContainer = Color(color = 0xFF3D4852),
+    onTertiaryContainer = Color(color = 0xFFDDE3EA),
 
     error = Color(color = 0xFFFCA5A5),
     onError = Color(color = 0xFF450A0A),
@@ -96,7 +96,7 @@ internal val darkThemeColorScheme = ThemeColorScheme(
 
     inverseSurface = Color(color = 0xFFE5E2E3),
     inverseOnSurface = Color(color = 0xFF313031),
-    inversePrimary = Color(color = 0xFF006689),
+    inversePrimary = Color(color = 0xFF006590),
 
     outline = Color(color = 0xFF8F9096),
     outlineVariant = Color(color = 0xFF44474C),
