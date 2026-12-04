@@ -12,6 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Free disk space (Thunderbird is a big build)
@@ -25,7 +26,10 @@ jobs:
         id: build
         run: |
           set -o pipefail
-          ./gradlew --no-daemon :app-thunderbird:assembleFossDebug :feature:account:setup:testDebugUnitTest :app-thunderbird:assembleFossRelease 2>&1 | tee build.log
+          # the runner has 16 GB: keep Gradle (and Kotlin, which runs inside it) to 7 GB and three workers
+          G="--no-daemon --max-workers=3"
+          ./gradlew $G "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossDebug :feature:account:setup:testDebugUnitTest 2>&1 | tee build.log
+          ./gradlew $G "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossRelease 2>&1 | tee -a build.log
       - name: Signing key present
         if: always()
         env:
