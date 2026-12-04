@@ -1,42 +1,44 @@
-# Thunderbird for Android Security
+# Security and privacy
 
-## CASA Assessment
+Plenty Mail is Thunderbird for Android with the Plenty look. This page says exactly what it does with your mail and
+passwords, so you (or anyone) can check it against the code.
 
-The [Cloud Application Security Assessment (CASA)](https://appdefensealliance.dev/casa) is an annual security review
-required by Google for apps that request access to restricted scopes such as Gmail data. It verifies that an app
-follows solid security practices for handling, storing, and accessing user information.
+## What it promises
 
-Thunderbird for Android and K-9 Mail have completed the CASA assessment at Tier 2, covering broader access to
-Gmail features. The process was carried out by [NetSentries](https://www.netsentries.com/service/casa), an
-approved [ADA assessor](https://www.appdefensealliance.org/). We'd like to thank the team for their support. They
-have been supportive throughout, communicated clearly at every step, and were generous with their time and guidance.
-If your application requires a CASA review as well, please reach out to them.
+- **No ads, no analytics, no tracking, no account.** Thunderbird's telemetry is replaced with a version that does
+  nothing, its donation prompts are left out, and it never downloads Thunderbird's remote feature flags.
+- **Your mail goes only between your phone and your mail servers**, over TLS whenever the server offers it (you
+  choose, per account, and certificates you haven't seen before are shown to you to accept or refuse).
+- **No sign-in through Google or Microsoft.** Plenty Mail isn't registered with either, so there's no OAuth token
+  anywhere. Providers that need it get an app password, made on their website and kept on the phone.
+- **Passwords stay on the phone**, in the app's private storage, which other apps can't read.
+- **No accidental cloud copies.** Android's cloud backup is switched off (`allowBackup="false"`). You move accounts
+  yourself with Settings, Export settings.
+- **End-to-end encryption** with OpenPGP, through OpenKeychain, if you turn it on for an account.
+- **What setup looks up.** When you add an account, setup asks Thunderbird's public list of mail providers, and the
+  domain itself, for the server settings of the part after the @. Nothing else about you goes with it.
 
-## OSTIF / 7A Security Audit 2023
+## Permissions
 
-The code in this repository underwent an extensive security audit in collaboration with the Open Source Technology
-Improvement Fund ([OSTIF](https://ostif.org/)) and [7ASecurity](https://7asecurity.com/) in the first half of 2023.
-OSTIF and 7ASecurity were amazing partners that provided a helpful guiding hand, and made the process of doing the
-audit a breeze. We really appreciated their professionalism and expertise. For more details, see
-our [blog post](https://blog.thunderbird.net/2023/07/k-9-mail-collaborates-with-ostif-and-7asecurity-security-audit/).
+Internet and network state (to fetch and send mail), notifications, start at boot, exact alarms and a foreground
+service (to check for mail on time and keep push connections open), contacts (only to suggest addresses while you
+type, if you allow it) and camera (only to scan a QR code to bring settings across, if you choose to).
 
-## Verifying Fingerprints
+## Security fixes from Thunderbird
 
-These are the SHA-256 fingerprints for our signing certificates:
+Plenty Mail is kept up to date with Thunderbird for Android, so security fixes found there come here too.
+Thunderbird's own audits (OSTIF and 7ASecurity, 2023; CASA tier 2) covered the code this is built on.
 
-- Thunderbird: `B6:52:47:79:B3:DB:BC:5A:C1:7A:5A:C2:71:DD:B2:9D:CF:BF:72:35:78:C2:38:E0:3C:3C:21:78:11:35:6D:D1`
-- Thunderbird Beta: `05:6B:FA:FB:45:02:49:50:2F:D9:22:62:28:70:4C:25:29:E1:B8:22:DA:06:76:0D:47:A8:5C:95:57:74:1F:BD`
-- K-9 Mail: `55:C8:A5:23:B9:73:35:F5:BF:60:DF:E8:A9:F3:E1:DD:E7:44:51:6D:93:57:E8:0A:92:5B:7B:22:E4:F5:55:24`
+## Release signing
 
-You can use the following command to retrieve and [verify](https://developer.android.com/tools/apksigner#usage-verify)
-the certificate before installation:
+Plenty Mail is signed with the Plenty Apps release key, like every Plenty app (fingerprint in the README). It
+installs alongside Thunderbird and K-9 Mail; it doesn't replace them.
 
-```bash
-apksigner verify -v --print-certs <path-to-apk>
-```
+## Reporting a problem
 
-## Reporting Vulnerabilities
+Found a way to get at someone's data, or anything else that weakens the promises below? Please tell us privately
+first: open a [security advisory](https://github.com/plentysoftware/plenty-mail/security/advisories/new) on this repo
+(only the maintainers can see it). Say what you found and how to repeat it. You'll get an answer within a week,
+and credit in the release notes if you'd like it.
 
-You can report a security vulnerability through the [vulnerability reporting form](https://github.com/thunderbird/thunderbird-android/security/advisories/new).
-
-We appreciate your support in making Thunderbird for Android as safe as possible!
+Please don't open a public issue for security problems until they're fixed.
