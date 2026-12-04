@@ -1,11 +1,11 @@
-result=success branch=dev commit=27be2b1d key=false password=false alias=false
+result=success branch=main commit=27be2b1d key=false password=false alias=false
 
-BUILD SUCCESSFUL in 12m 30s
-BUILD SUCCESSFUL in 8m 38s
+BUILD SUCCESSFUL in 7m 56s
+BUILD SUCCESSFUL in 5m 11s
 
 ---- last 120 lines ----
-> Task :feature:onboarding:permissions:lintVitalAnalyzeRelease
 > Task :feature:migration:qrcode:lintVitalAnalyzeRelease
+> Task :feature:onboarding:permissions:lintVitalAnalyzeRelease
 > Task :feature:onboarding:welcome:lintVitalAnalyzeRelease
 > Task :feature:telemetry:api:lintVitalAnalyzeJvmMain
 > Task :feature:telemetry:noop:lintVitalAnalyzeJvmMain
@@ -33,7 +33,6 @@ BUILD SUCCESSFUL in 8m 38s
 > Task :feature:account:server:settings:lintVitalAnalyzeRelease
 > Task :feature:account:server:validation:lintVitalAnalyzeRelease
 > Task :feature:account:settings:api:lintVitalAnalyzeRelease
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
 > Task :feature:account:settings:impl:lintVitalAnalyzeRelease
 > Task :feature:account:settings:impl:writeReleaseLintModelMetadata
 > Task :feature:account:storage:legacy:lintVitalAnalyzeRelease
@@ -41,6 +40,7 @@ BUILD SUCCESSFUL in 8m 38s
 > Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease
 > Task :feature:migration:launcher:thunderbird:writeReleaseLintModelMetadata
 > Task :feature:navigation:drawer:api:lintVitalAnalyzeRelease
+> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
 > Task :feature:navigation:drawer:dropdown:lintVitalAnalyzeRelease
 > Task :feature:onboarding:migration:api:lintVitalAnalyzeRelease
 > Task :feature:onboarding:migration:thunderbird:lintVitalAnalyzeRelease
@@ -147,10 +147,10 @@ BUILD SUCCESSFUL in 8m 38s
 > Task :app-thunderbird:packageFossRelease
 > Task :app-thunderbird:assembleFossRelease
 > Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796425200260.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796426331295.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 8m 38s
+BUILD SUCCESSFUL in 5m 11s
 3426 actionable tasks: 2167 executed, 426 from cache, 833 up-to-date
 Configuration cache entry stored.
