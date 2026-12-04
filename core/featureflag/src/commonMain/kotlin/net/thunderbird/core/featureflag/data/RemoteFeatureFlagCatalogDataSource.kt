@@ -74,6 +74,9 @@ class RemoteFeatureFlagCatalogDataSource(
         .flowOn(ioDispatcher)
 
     override suspend fun load(): FeatureFlagCatalog? = withContext(ioDispatcher) {
+        // Plenty Mail never downloads Thunderbird's feature flags: it would contact thunderbird.github.io and could turn
+        // Thunderbird-only features (like Thundermail sign-up) back on. Only the flags built into the app are used.
+        if (PLENTY_REMOTE_FLAGS_OFF) return@withContext null
         loadMutex.withLock {
             catalog.value ?: try {
                 val config = configStore.config.first()
@@ -222,3 +225,6 @@ class RemoteFeatureFlagCatalogDataSource(
 }
 
 expect fun createHttpClientEngine(): HttpClientEngineFactory<HttpClientEngineConfig>
+
+/** Plenty Mail: see [RemoteFeatureFlagCatalogDataSource.load]. */
+internal const val PLENTY_REMOTE_FLAGS_OFF = true
