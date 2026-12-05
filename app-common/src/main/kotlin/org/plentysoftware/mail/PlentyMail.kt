@@ -42,6 +42,22 @@ object PlentyMail {
 
         PlentyData.app = MailData
 
+        // Once the mail is showing, "Set up your first account" is done with: it goes, so Back leaves Mail instead of
+        // landing on it again
+        app.registerActivityLifecycleCallbacks(
+            object : Application.ActivityLifecycleCallbacks {
+                override fun onActivityCreated(activity: Activity, savedInstanceState: android.os.Bundle?) {
+                    if (activity is MessageHomeActivity) FirstAccountActivity.finishAll()
+                }
+                override fun onActivityStarted(activity: Activity) = Unit
+                override fun onActivityResumed(activity: Activity) = Unit
+                override fun onActivityPaused(activity: Activity) = Unit
+                override fun onActivityStopped(activity: Activity) = Unit
+                override fun onActivitySaveInstanceState(activity: Activity, outState: android.os.Bundle) = Unit
+                override fun onActivityDestroyed(activity: Activity) = Unit
+            },
+        )
+
         // The Plenty Connect backup of Mail's settings (never mail): at the phone's sync interval, and soon after a change
         ConnectSync.register(app) { c, force, done -> MailBackup.maybeSync(c, force, done) }
         Connect.onLeft = { c -> MailBackup.forget(c) }
