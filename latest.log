@@ -1,21 +1,21 @@
-result=success branch=dev commit=2790810a key=true password=true alias=true
+result=success branch=dev commit=05e18ea1 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 9m 38s
-BUILD SUCCESSFUL in 1m 3s
-BUILD SUCCESSFUL in 6m 2s
+BUILD SUCCESSFUL in 10m 58s
+BUILD SUCCESSFUL in 1m 24s
+BUILD SUCCESSFUL in 7m 44s
 
 ---- last 120 lines ----
 > Task :feature:thundermail:api:lintVitalAnalyzeRelease
 > Task :feature:thundermail:internal:lintVitalAnalyzeRelease
 > Task :feature:settings:import:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list-glance:writeReleaseLintModelMetadata
 > Task :feature:widget:message-list:lintVitalAnalyzeRelease
-> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
+> Task :feature:widget:message-list-glance:writeReleaseLintModelMetadata
 > Task :feature:widget:shortcut:lintVitalAnalyzeRelease
-> Task :feature:widget:unread:lintVitalAnalyzeRelease
-> Task :legacy:ui:folder:lintVitalAnalyzeRelease
+> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
+> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
 > Task :legacy:ui:base:lintVitalAnalyzeRelease
+> Task :legacy:ui:folder:lintVitalAnalyzeRelease
+> Task :feature:widget:unread:lintVitalAnalyzeRelease
 > Task :plugins:openpgp-api-lib:openpgp-api:lintVitalAnalyzeRelease
 > Task :core:ui:animation:manager:lintVitalAnalyzeRelease
 > Task :core:ui:compose:common:lintVitalAnalyzeRelease
@@ -39,13 +39,13 @@ BUILD SUCCESSFUL in 6m 2s
 > Task :feature:onboarding:migration:api:lintVitalAnalyzeRelease
 > Task :feature:onboarding:migration:thunderbird:lintVitalAnalyzeRelease
 > Task :feature:onboarding:migration:thunderbird:writeReleaseLintModelMetadata
+> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
 > Task :core:ui:legacy:theme2:common:lintVitalAnalyzeRelease
 > Task :core:ui:legacy:theme2:thunderbird:lintVitalAnalyzeRelease
 > Task :core:ui:legacy:theme2:thunderbird:writeReleaseLintModelMetadata
 > Task :feature:mail:message:composer:api:lintVitalAnalyzeRelease
 > Task :feature:mail:message:composer:internal:lintVitalAnalyzeRelease
 > Task :feature:mail:message:list:api:lintVitalAnalyzeRelease
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
 > Task :feature:mail:message:list:internal:lintVitalAnalyzeRelease
 > Task :feature:mail:message:list:internal:writeReleaseLintModelMetadata
 > Task :backend:api:generateLintVitalJvmMainLintModel
@@ -126,12 +126,12 @@ BUILD SUCCESSFUL in 6m 2s
 > Task :core:ui:legacy:theme2:common:generateReleaseLintVitalModel
 > Task :core:ui:legacy:theme2:thunderbird:generateReleaseLintVitalModel
 > Task :feature:mail:message:composer:api:generateReleaseLintVitalModel
-> Task :app-thunderbird:lintVitalAnalyzeFossRelease
 > Task :feature:mail:message:composer:internal:generateReleaseLintVitalModel
 > Task :feature:mail:message:list:api:generateReleaseLintVitalModel
-> Task :app-thunderbird:writeFossReleaseAppMetadata
 > Task :feature:mail:message:list:internal:generateReleaseLintVitalModel
+> Task :app-thunderbird:writeFossReleaseAppMetadata
 > Task :app-thunderbird:writeFossReleaseSigningConfigVersions
+> Task :app-thunderbird:lintVitalAnalyzeFossRelease
 > Task :app-thunderbird:lintVitalReportFossRelease
 > Task :app-thunderbird:lintVitalFossRelease
 > Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease
@@ -142,7 +142,7 @@ BUILD SUCCESSFUL in 6m 2s
 > Task :app-thunderbird:packageFossRelease
 > Task :app-thunderbird:assembleFossRelease
 > Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796480563879.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796482347717.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -152,6 +152,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 6m 2s
+BUILD SUCCESSFUL in 7m 44s
 3465 actionable tasks: 2178 executed, 429 from cache, 858 up-to-date
 Configuration cache entry stored.
