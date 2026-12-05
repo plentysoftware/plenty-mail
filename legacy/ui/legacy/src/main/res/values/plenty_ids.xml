@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plenty Mail -->
+    <item name="plenty_host_container" type="id" />
+    <item name="plenty_top_bar" type="id" />
+    <item name="plenty_bottom_bar" type="id" />
+    <item name="plenty_folders_page" type="id" />
+</resources>

@@ -90,6 +90,11 @@ class SettingsImportFragment : Fragment() {
         arguments?.let { arguments ->
             val action = SettingsImportAction.fromBundle(arguments)
             viewModel.setAction(action)
+            // Plenty Mail: a settings file handed over (a Plenty Connect backup): read it now, once
+            if (action == SettingsImportAction.OpenFile && savedInstanceState == null) {
+                androidx.core.os.BundleCompat.getParcelable(arguments, SettingsImportAction.BUNDLE_KEY_URI, Uri::class.java)
+                    ?.let { viewModel.onDocumentPicked(it) }
+            }
         }
     }
 

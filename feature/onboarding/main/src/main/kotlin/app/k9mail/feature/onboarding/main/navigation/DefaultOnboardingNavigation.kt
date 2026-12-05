@@ -14,6 +14,7 @@ class DefaultOnboardingNavigation : OnboardingNavigation {
             deepLinkComposable<Onboarding>(Onboarding.BASE_PATH) {
                 OnboardingNavHost(
                     onFinish = onFinish,
+                    onBack = onBack,
                 )
             }
         }

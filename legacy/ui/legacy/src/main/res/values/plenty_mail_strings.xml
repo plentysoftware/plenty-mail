@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plenty Mail: the words on the Plenty parts of Mail's screens (English only, like every Plenty app) -->
+<resources>
+    <!-- Bottom bar -->
+    <string name="pm_tab_mail">Mail</string>
+    <string name="pm_tab_folders">Folders</string>
+    <string name="pm_tab_accounts">Accounts</string>
+    <string name="pm_tab_settings">Settings</string>
+
+    <!-- Top bar -->
+    <string name="pm_search_hint">Search mail, people, attachments</string>
+    <string name="pm_filter">Filter</string>
+    <string name="pm_sort">Sort</string>
+    <string name="pm_more">More options</string>
+    <string name="pm_switch_account">Switch account</string>
+    <string name="pm_new_email">New email</string>
+    <string name="pm_all_inboxes">All inboxes</string>
+    <string name="pm_every_account">Every account together</string>
+    <plurals name="pm_n_unread">
+        <item quantity="one">%d unread</item>
+        <item quantity="other">%d unread</item>
+    </plurals>
+    <plurals name="pm_n_accounts">
+        <item quantity="one">%d account</item>
+        <item quantity="other">%d accounts</item>
+    </plurals>
+
+    <!-- Filters (chips under the search) -->
+    <string name="pm_chip_all">All</string>
+    <string name="pm_chip_unread">Unread</string>
+    <string name="pm_chip_starred">Starred</string>
+    <string name="pm_chip_attachments">Attachments</string>
+    <string name="pm_filter_title">Show</string>
+
+    <!-- Folders tab -->
+    <string name="pm_folders_title">Folders</string>
+    <string name="pm_folders_everything">Everywhere</string>
+    <string name="pm_folders_none">No folders yet. Mail fetches them the first time it checks this account.</string>
+    <string name="pm_folders_manage">Manage folders</string>
+    <string name="pm_folders_refresh">Check for new folders</string>
+    <string name="pm_folders_show_hidden">Show hidden folders</string>
+    <string name="pm_unified_inbox">All inboxes</string>
+    <string name="pm_starred">Starred</string>
+
+    <!-- Account switcher -->
+    <string name="pm_accounts_title">Accounts</string>
+    <string name="pm_add_account">Add an account</string>
+    <string name="pm_manage_accounts">Manage accounts</string>
+    <string name="pm_quick_folders">Quick folders</string>
+    <string name="pm_accounts_tip">Tap an account to see only its mail.</string>
+    <string name="pm_close">Close</string>
+
+    <!-- Hosted screens -->
+    <string name="pm_import_title">Import from K-9 Mail or Thunderbird</string>
+    <string name="pm_export_title">Export settings</string>
+    <string name="pm_scan_desktop">Scan from Thunderbird on your computer</string>
+    <string name="pm_about_thunderbird">Thunderbird and K-9 Mail</string>
+
+    <!-- Settings pages (Thunderbird's own, under the Plenty top bar) -->
+    <string name="pm_settings_display">Display</string>
+    <string name="pm_settings_display_desc">How your mail looks: the message list, reading messages and the folder list.</string>
+    <string name="pm_settings_fonts">Text size</string>
+    <string name="pm_settings_fonts_desc">The text size of the message list, messages and new emails.</string>
+    <string name="pm_settings_interaction">Interaction</string>
+    <string name="pm_settings_interaction_desc">What happens when you delete, archive or open messages, and the volume keys.</string>
+    <string name="pm_settings_swipe">Swipe actions</string>
+    <string name="pm_settings_swipe_desc">What swiping a message left or right does.</string>
+    <string name="pm_settings_sync">Background sync</string>
+    <string name="pm_settings_sync_desc">When Mail checks for new mail while it\'s closed, and push.</string>
+    <string name="pm_settings_notifications">Mail notifications</string>
+    <string name="pm_settings_notifications_desc">Quiet hours, the lock screen, and the buttons on a new-mail notification.</string>
+    <string name="pm_settings_privacy">Mail privacy</string>
+    <string name="pm_settings_privacy_desc">What Mail leaves out of the messages you send.</string>
+    <string name="pm_settings_logs">Logs and debugging</string>
+    <string name="pm_settings_logs_desc">Logs for sorting out a problem with a mail server. Kept on the phone.</string>
+    <string name="pm_settings_account">Account settings</string>
+    <string name="pm_settings_account_folders">Folders</string>
+    <string name="pm_settings_account_notifications">Notifications</string>
+    <string name="pm_settings_account_encryption">End-to-end encryption</string>
+</resources>

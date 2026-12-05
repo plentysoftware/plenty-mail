@@ -16,6 +16,9 @@ dependencies {
     api(libs.androidx.lifecycle.livedata.ktx)
 
     implementation(libs.androidx.biometric)
+
+    // Plenty Mail: App lock and "Hide from screenshots" (Settings > Privacy and security) from Plenty Apps' shared code
+    implementation(libs.fossify.commons)
 }
 
 android {
