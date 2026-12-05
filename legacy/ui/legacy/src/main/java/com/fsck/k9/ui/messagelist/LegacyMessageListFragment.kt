@@ -634,6 +634,8 @@ class LegacyMessageListFragment :
         }
 
         this.recyclerView = recyclerView
+        // Plenty Mail: each message on its own rounded card, on the page colour
+        org.plentysoftware.mail.ui.PlentyChrome.messageCards(recyclerView)
         this.itemTouchHelper = itemTouchHelper
     }
 
