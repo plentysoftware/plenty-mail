@@ -5,6 +5,10 @@
     android:installLocation="auto"
     >
 
+    <!-- Plenty Mail: the shared code removes this, but Thunderbird asks for your fingerprint (or screen lock) before it
+         shows a saved server password -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
     <application
         android:name=".ThunderbirdApp"
         android:icon="@mipmap/ic_launcher"
