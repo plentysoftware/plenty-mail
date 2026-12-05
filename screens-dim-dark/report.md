@@ -2,7 +2,11 @@
 
 ## Problems
 
-None found.
+- The app's test data script (tools/screens_seed.sh) failed:
+```
+seed: couldn't add the demo account
+
+```
 Screen: dim-dark, 1080x2400
 
 
@@ -24,83 +28,85 @@ dark (not true black): first open 4
 ![dark (not true black): first open 5](shots/005-dark-not-true-black-first-open-5.png)  
 dark (not true black): first open 5
 
-- test data from tools/screens_seed.sh: added
+- test data from tools/screens_seed.sh: FAILED
 
 ![dark (not true black): main screen](shots/006-dark-not-true-black-main-screen.png)  
 dark (not true black): main screen
 
-![dark (not true black): tab Set up your first account](shots/007-dark-not-true-black-tab-set-up-your-first-account.png)  
-dark (not true black): tab Set up your first account
+![dark (not true black): main screen: Configuration found](shots/007-dark-not-true-black-main-screen-configuration-found.png)  
+dark (not true black): main screen: Configuration found
 
-![dark (not true black): settings](shots/008-dark-not-true-black-settings.png)  
+- dark (not true black): main screen: opened Configuration found
+
+![dark (not true black): top bar Configuration found](shots/008-dark-not-true-black-top-bar-configuration-found.png)  
+dark (not true black): top bar Configuration found
+
+![dark (not true black): settings](shots/009-dark-not-true-black-settings.png)  
 dark (not true black): settings
 
-![Settings > Accounts, 0 accounts](shots/009-settings-accounts-0-accounts.png)  
+![Settings > Accounts, 0 accounts](shots/010-settings-accounts-0-accounts.png)  
 Settings > Accounts, 0 accounts
 
 - Settings > Accounts, 0 accounts: opened a new screen or dialog
 
-![Settings > Display](shots/010-settings-display.png)  
+![Settings > Display](shots/011-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen or dialog
 
-![Settings > Interaction](shots/011-settings-interaction.png)  
+![Settings > Interaction](shots/012-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen or dialog
 
-![Settings > Swipe actions](shots/012-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/013-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen or dialog
 
-![Settings > Background sync](shots/013-settings-background-sync.png)  
+![Settings > Background sync](shots/014-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen or dialog
 
-![Settings > Make it yours](shots/014-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/015-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/015-settings-accessibility.png)  
+![Settings > Accessibility](shots/016-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/016-settings-language-and-region.png)  
+![Settings > Language and region](shots/017-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Mail notifications](shots/017-settings-mail-notifications.png)  
+![Settings > Mail notifications](shots/018-settings-mail-notifications.png)  
 Settings > Mail notifications
 
 - Settings > Mail notifications: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/018-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/019-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/019-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/020-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Back up accounts and settings](shots/020-settings-back-up-accounts-and-settings.png)  
+![Settings > Back up accounts and settings](shots/021-settings-back-up-accounts-and-settings.png)  
 Settings > Back up accounts and settings
 
 - Settings > Back up accounts and settings: opened a new screen or dialog
 
-![Settings > Your data](shots/021-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
+- Settings > Your data: opened another app (com.google.android.apps.nexuslauncher)
 
 ![Settings > Import from K-9 Mail or Thunderbird](shots/022-settings-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Import from K-9 Mail or Thunderbird
