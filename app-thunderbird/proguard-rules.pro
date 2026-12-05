@@ -72,3 +72,9 @@
 # Moshi uses reflection to read field types. R8 can rewrite List/Map to ArrayList/HashMap,
 # which breaks Moshi's collection interface requirement.
 -keep class com.fsck.k9.controller.MessagingControllerCommands$* { *; }
+
+# Plenty Mail: the shared code's fingerprint library (reprint) still refers to Android's old FingerprintManager, which
+# newer SDKs leave out; the app lock uses BiometricPrompt on today's phones
+-dontwarn android.hardware.fingerprint.**
+# Plenty Mail's own code and the shared Plenty code (small; some of it is found by name)
+-keep class org.plentysoftware.** { *; }

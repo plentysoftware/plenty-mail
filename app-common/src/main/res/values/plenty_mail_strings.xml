@@ -21,6 +21,7 @@
     <string name="pm_first_other_ways">Other ways</string>
 
     <!-- Settings -->
+    <string name="pm_settings_label">Mail settings</string>
     <string name="pm_settings_desc">Your accounts, how Mail looks and works, and its Plenty Connect backup. Every Thunderbird setting is here.</string>
     <string name="pm_section_mail">Mail</string>
     <string name="pm_accounts">Accounts</string>

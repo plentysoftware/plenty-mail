@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Screen check seed for Plenty Mail: adds the debug build's demo account (demo@example.com, which only debug builds
+know: it never touches the network), so the mail screen, Folders, Accounts and the account settings are drawn with
+something in them. Run by plenty-apps' tools/screens.py after first open, with adb on hand and PLENTY_PKG set."""
+import os
+import re
+import subprocess
+import time
+import xml.etree.ElementTree as ET
+
+PKG = os.environ.get("PLENTY_PKG", "org.plentysoftware.mail.debug")
+
+
+def adb(*args, timeout=60):
+    return subprocess.run(["adb", *args], capture_output=True, text=True, timeout=timeout).stdout
+
+
+def shell(cmd):
+    return adb("shell", cmd)
+
+
+def dump():
+    shell("uiautomator dump /sdcard/seed.xml >/dev/null 2>&1")
+    xml = adb("shell", "cat /sdcard/seed.xml")
+    try:
+        return ET.fromstring(xml[xml.find("<"):])
+    except Exception:
+        return None
+
+
+def nodes(root):
+    return [] if root is None else list(root.iter("node"))
+
+
+def centre(n):
+    m = re.findall(r"\d+", n.get("bounds", ""))
+    if len(m) != 4:
+        return None
+    a, b, c, d = map(int, m)
+    return (a + c) // 2, (b + d) // 2
+
+
+def tap(n):
+    p = centre(n)
+    if p:
+        shell(f"input tap {p[0]} {p[1]}")
+        time.sleep(2)
+
+
+def find(root, *texts):
+    for t in texts:
+        for n in nodes(root):
+            name = (n.get("text") or n.get("content-desc") or "").strip()
+            if name.lower() == t.lower():
+                return n
+    return None
+
+
+def main():
+    shell(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1")
+    time.sleep(4)
+    typed = False
+    for _ in range(20):
+        root = dump()
+        text = " ".join((n.get("text") or "") for n in nodes(root)).lower()
+        if "all inboxes" in text or "search mail" in text or "inbox" in text and "folders" in text:
+            print("seed: demo account added")
+            return
+        button = find(root, "Set up your first account")
+        if button is not None:
+            tap(button)
+            continue
+        field = next((n for n in nodes(root) if n.get("class", "").endswith("EditText")), None)
+        if field is not None and not typed:
+            tap(field)
+            shell("input text demo@example.com")
+            time.sleep(1)
+            typed = True
+            shell("input keyevent KEYCODE_BACK")  # the keyboard away, so Next is reachable
+            time.sleep(1)
+            continue
+        step = find(root, "Next", "Continue", "Done", "Finish", "Sign in", "Allow", "Don't allow", "Not now", "Skip", "OK")
+        if step is not None:
+            tap(step)
+            continue
+        time.sleep(2)
+    print("seed: couldn't add the demo account")
+
+
+if __name__ == "__main__":
+    main()
