@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Plenty Mail: step-by-step help for providers that need something done on their website first. -->
 <resources>
+    <string name="account_setup_plenty_add_title">Add your email</string>
+    <string name="account_setup_plenty_add_subtitle">Type your address and Mail finds the right settings.</string>
+
     <string name="account_setup_plenty_guide_paste">Come back here, tap Next and paste that password into the Password box. Use it instead of your normal password (spaces don\'t matter).</string>
 
     <string name="account_setup_plenty_guide_gmail_title">Gmail needs an app password</string>
