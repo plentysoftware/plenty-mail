@@ -1,7 +1,7 @@
-result=success branch=dev commit=33f7b635 key=true password=true alias=true
+result=success branch=main commit=33f7b635 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 1m 34s
-BUILD SUCCESSFUL in 5m 57s
+BUILD SUCCESSFUL in 1m 20s
+BUILD SUCCESSFUL in 4m 54s
 
 ---- last 120 lines ----
 > Task :feature:migration:qrcode:writeReleaseLintModelMetadata
@@ -149,8 +149,8 @@ BUILD SUCCESSFUL in 5m 57s
 > Task :app-thunderbird:packageFossRelease
 > Task :app-thunderbird:assembleFossRelease
 > Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796431478432.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796432165541.json
 
-BUILD SUCCESSFUL in 5m 57s
+BUILD SUCCESSFUL in 4m 54s
 3426 actionable tasks: 1761 executed, 832 from cache, 833 up-to-date
 Configuration cache entry stored.
