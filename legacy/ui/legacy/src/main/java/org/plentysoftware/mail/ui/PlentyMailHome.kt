@@ -61,6 +61,9 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
     private lateinit var folders: PlentyFoldersPage
     private var installed = false
 
+    /** Search was opened from the field under the title (until Thunderbird's search box closes again). */
+    private var searchRequested = false
+
     /** True while a message is open full screen (no bottom bar, no search field). */
     private var messageShown = false
 
@@ -164,10 +167,22 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
      */
     fun prepareMenu(menu: Menu?) {
         if (menu == null || !installed) return
+        applyMenu(menu)
+        // the message list's own menu is prepared after this: apply again once it's done
+        toolbar.post { applyMenu(menu) }
+    }
+
+    private fun applyMenu(menu: Menu) {
         // search lives in the field under the title; its icon only shows while searching (Thunderbird's own search
         // box opens in the bar)
         menu.findItem(R.id.search)?.let {
-            it.isVisible = it.isActionViewExpanded || (it.actionView as? androidx.appcompat.widget.SearchView)?.isIconified == false
+            val box = it.actionView as? androidx.appcompat.widget.SearchView
+            val open = box != null && !box.isIconified
+            if (!open) searchRequested = false
+            val searching = it.isActionViewExpanded || (open && (searchRequested || box!!.hasFocus() || box.query.isNotEmpty()))
+            it.isVisible = searching
+            // the field under the title gives way while Thunderbird's search box is open in the bar
+            if (!messageShown && folders.view.visibility != View.VISIBLE) searchPill.visibility = if (searching) View.GONE else View.VISIBLE
         }
         menu.findItem(R.id.set_sort)?.apply {
             setIcon(R.drawable.pm_ic_sort)
@@ -202,6 +217,8 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
         })
         setOnClickListener {
             toolbar.menu.findItem(R.id.search)?.isVisible = true
+            visibility = View.GONE
+            searchRequested = true
             host.searchMail()
         }
     }
