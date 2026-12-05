@@ -72,8 +72,7 @@ def shot():
 def main():
     shell(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1")
     time.sleep(4)
-    typed = False
-    typed_password = False
+    done = set()
     for _ in range(24):
         shot()
         root = dump()
@@ -85,26 +84,31 @@ def main():
         if button is not None:
             tap(button)
             continue
-        fields = [n for n in nodes(root) if n.get("class", "").endswith("EditText")]
-        field = fields[0] if fields else None
-        if field is not None and not typed:
-            tap(field)
-            shell("input text demo@example.com")
+        # fill in each empty box once: the address, any password (the demo server takes any), your name
+        filled = False
+        for n in nodes(root):
+            if not n.get("class", "").endswith("EditText"):
+                continue
+            label = " ".join((c.get("text") or "") + " " + (c.get("content-desc") or "") for c in n.iter("node")).lower()
+            label += " " + (n.get("hint") or "").lower()
+            value = None
+            if "email address" in label or ("@" not in label and "email" in label and "signature" not in label):
+                value = "demo@example.com"
+            elif "password" in label or n.get("password") == "true":
+                value = "demo1234"
+            elif "your name" in label:
+                value = "Demo"
+            if value is None or value in done:
+                continue
+            tap(n)
+            shell("input text " + value)
             time.sleep(1)
-            typed = True
+            done.add(value)
             shell("input keyevent KEYCODE_BACK")  # the keyboard away, so Next is reachable
             time.sleep(1)
-            continue
-        # the demo server takes any password
-        password = next((n for n in fields if "password" in " ".join((c.get("text") or "") for c in n.iter("node")).lower()
-                         or (n.get("password") == "true" and not (n.get("text") or "").strip(" •")) ), None)
-        if password is not None and not typed_password:
-            tap(password)
-            shell("input text demo1234")
-            time.sleep(1)
-            typed_password = True
-            shell("input keyevent KEYCODE_BACK")
-            time.sleep(1)
+            filled = True
+            break
+        if filled:
             continue
         step = find(root, "Next", "Continue", "Done", "Finish", "Sign in", "Allow", "Don't allow", "Not now", "Skip", "OK")
         if step is not None:
