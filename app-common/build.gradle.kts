@@ -70,6 +70,10 @@ dependencies {
 
     implementation(libs.okio)
 
+    // Plenty Mail: Plenty Apps' shared code (first open, settings, Plenty Connect)
+    implementation(libs.fossify.commons)
+    implementation(libs.kotlinx.serialization.json)
+
     testImplementation(projects.core.android.account.fake)
     testImplementation(projects.feature.account.fake)
     testImplementation(projects.core.testing)
