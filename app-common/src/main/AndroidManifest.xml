@@ -40,9 +40,16 @@
             />
         <activity
             android:name="org.plentysoftware.mail.MailSettingsActivity"
-            android:exported="false"
+            android:exported="true"
+            android:label="@string/pm_settings_label"
             android:windowSoftInputMode="adjustResize"
-            />
+            >
+            <!-- "App settings" in Android's own settings for Mail opens these -->
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
         <activity
             android:name="org.plentysoftware.mail.MailRestoreActivity"
             android:exported="false"

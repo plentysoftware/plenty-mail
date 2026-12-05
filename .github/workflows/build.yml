@@ -31,6 +31,7 @@ jobs:
           # the runner has 16 GB: keep Gradle (and Kotlin, which runs inside it) to 7 GB and three workers
           G="--no-daemon --max-workers=3"
           ./gradlew $G "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossDebug :feature:account:setup:testDebugUnitTest 2>&1 | tee build.log
+          ./gradlew $G "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-common:testDebugUnitTest --tests "org.plentysoftware.*" 2>&1 | tee -a build.log
           ./gradlew $G "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossRelease 2>&1 | tee -a build.log
       - name: Signing key present
         if: always()
