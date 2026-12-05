@@ -11,7 +11,8 @@ object ProjectConfig {
     }
 
     object Android {
-        const val sdkMin = 24
+        // Plenty Mail: Android 8 and newer, like every Plenty app (the shared code needs it)
+        const val sdkMin = 26
 
         // Only needed for application
         const val sdkTarget = 36

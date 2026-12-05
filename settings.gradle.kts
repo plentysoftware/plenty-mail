@@ -47,6 +47,10 @@ dependencyResolutionManagement {
             mavenContent {
                 includeGroup("com.github.ByteHamster")
                 includeGroup("com.github.cketti")
+                // Plenty Apps' shared code (Fossify Commons)
+                includeGroup("com.github.aritraroy")
+                includeGroup("com.github.tibbi")
+                includeGroup("com.github.naveensingh")
             }
         }
         maven(url = "https://central.sonatype.com/repository/maven-snapshots/") {
@@ -78,6 +82,13 @@ if (useLocalComponents || useLocalBolt) {
                 substitute(module("net.thunderbird.components.ui:testing")).using(project(":ui:testing"))
             }
         }
+    }
+}
+
+// Plenty Apps: the shared code every Plenty app is built on (built on Fossify Commons), from the plenty-apps submodule
+includeBuild("plenty-apps") {
+    dependencySubstitution {
+        substitute(module("org.fossify:commons")).using(project(":commons"))
     }
 }
 
