@@ -164,7 +164,11 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
      */
     fun prepareMenu(menu: Menu?) {
         if (menu == null || !installed) return
-        menu.findItem(R.id.search)?.isVisible = false
+        // search lives in the field under the title; its icon only shows while searching (Thunderbird's own search
+        // box opens in the bar)
+        menu.findItem(R.id.search)?.let {
+            it.isVisible = it.isActionViewExpanded || (it.actionView as? androidx.appcompat.widget.SearchView)?.isIconified == false
+        }
         menu.findItem(R.id.set_sort)?.apply {
             setIcon(R.drawable.pm_ic_sort)
             setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS)
@@ -196,7 +200,10 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
             maxLines = 1
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
         })
-        setOnClickListener { host.searchMail() }
+        setOnClickListener {
+            toolbar.menu.findItem(R.id.search)?.isVisible = true
+            host.searchMail()
+        }
     }
 
     // ------------------------------------------------------------------ tabs

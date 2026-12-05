@@ -1107,13 +1107,13 @@ open class MessageHomeActivity :
         return super.onOptionsItemSelected(item)
     }
 
-    override fun onCreateOptionsMenu(menu: android.view.Menu): Boolean {
+    override fun onCreateOptionsMenu(menu: android.view.Menu?): Boolean {
         val result = super.onCreateOptionsMenu(menu)
         plentyHome?.prepareMenu(menu)
         return result
     }
 
-    override fun onPrepareOptionsMenu(menu: android.view.Menu): Boolean {
+    override fun onPrepareOptionsMenu(menu: android.view.Menu?): Boolean {
         val result = super.onPrepareOptionsMenu(menu)
         plentyHome?.prepareMenu(menu)
         return result
