@@ -45,12 +45,6 @@ class GeneralSettingsActivity : BaseActivity(), OnPreferenceStartScreenCallback,
         "message_compose_input_font",
     )
 
-    override fun onResume() {
-        super.onResume()
-        // Plenty Mail: the Plenty top bar
-        org.plentysoftware.mail.ui.PlentyPreferences.bar(this)
-    }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setLayout(R.layout.general_settings)

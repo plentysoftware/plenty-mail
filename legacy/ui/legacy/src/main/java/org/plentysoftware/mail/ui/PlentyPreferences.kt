@@ -7,16 +7,11 @@ import android.graphics.Rect
 import android.graphics.RectF
 import android.view.View
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.widget.Toolbar
-import androidx.core.graphics.drawable.DrawableCompat
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.PreferenceGroupAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.fsck.k9.ui.R
-import com.google.android.material.appbar.AppBarLayout
 import org.fossify.commons.extensions.getProperBackgroundColor
 import org.plentysoftware.theme.PlentyTheme
 import org.plentysoftware.ui.PlentyUi
@@ -27,33 +22,6 @@ import org.plentysoftware.ui.PlentyUi
  * setting is still Thunderbird's own.
  */
 object PlentyPreferences {
-    /** The top bar of a Thunderbird settings screen (an AppBarLayout holding a Toolbar). */
-    fun bar(activity: AppCompatActivity) {
-        val appBar = activity.findViewById<AppBarLayout>(R.id.app_bar_layout) ?: return
-        val toolbar = activity.findViewById<Toolbar>(R.id.toolbar)
-        val bar = PlentyTheme.shownBarColor(activity)
-        val on = PlentyTheme.onColor(bar)
-        appBar.background = PlentyUi.rounded(activity, bar, 28, top = false)
-        appBar.elevation = 0f
-        toolbar?.apply {
-            setBackgroundColor(android.graphics.Color.TRANSPARENT)
-            setTitleTextColor(on)
-            setSubtitleTextColor(on)
-            navigationIcon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
-            overflowIcon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
-            for (i in 0 until menu.size()) menu.getItem(i).icon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
-            // a TextView title set by the screen itself (account settings' spinner and the like)
-            for (i in 0 until childCount) (getChildAt(i) as? TextView)?.setTextColor(on)
-        }
-        // the screen's own menu (search) is added after this: tint it once it's there
-        toolbar?.post {
-            toolbar.overflowIcon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
-            for (i in 0 until toolbar.menu.size()) toolbar.menu.getItem(i).icon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
-        }
-        activity.window.decorView.setBackgroundColor(activity.getProperBackgroundColor())
-        PlentyChrome.statusIcons(activity)
-    }
-
     /** The list of settings: page colour behind, groups on cards. Call from onViewCreated. */
     fun list(fragment: PreferenceFragmentCompat) {
         val list = fragment.listView ?: return
