@@ -68,9 +68,15 @@ internal fun AccountAutoDiscoveryContent(
                     .verticalScroll(scrollState)
                     .padding(responsiveWidthPadding),
             ) {
+                // Plenty Mail: say what this screen is for, under the Plenty top bar
                 AppTitleTopHeader(
-                    title = brandName,
-                )
+                    title = stringResource(R.string.account_setup_plenty_add_title),
+                ) {
+                    net.thunderbird.components.ui.bolt.atom.text.TextBodyLarge(
+                        text = stringResource(R.string.account_setup_plenty_add_subtitle),
+                        color = net.thunderbird.components.ui.bolt.theme.BoltTheme.colors.onPrimaryContainer,
+                    )
+                }
                 Spacer(modifier = Modifier.weight(1f))
                 @Suppress("ViewModelForwarding")
                 AutoDiscoveryContent(
