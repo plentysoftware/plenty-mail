@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plenty Mail: who made it, in place of Thunderbird's own line -->
+    <string name="onboarding_welcome_plenty_built_on">Plenty Mail is part of Plenty Apps. It\'s built on Thunderbird for Android, made by Thunderbird and a global community of volunteers. Thank you to them.</string>
+</resources>
