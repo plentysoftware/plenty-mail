@@ -153,7 +153,7 @@ class MailSettingsActivity : BaseSimpleActivity() {
             SettingsSection(
                 null,
                 accounts().map { acc ->
-                    SettingsRow.Page(name(acc), UiR.drawable.pm_ic_accounts, ACCOUNT + acc.id.toString(), summary = { acc.email })
+                    SettingsRow.Page(name(acc), UiR.drawable.pm_ic_accounts, ACCOUNT + acc.id.toString(), summary = { acc.email.takeIf { it != name(acc) } })
                 },
             ),
             SettingsSection(
