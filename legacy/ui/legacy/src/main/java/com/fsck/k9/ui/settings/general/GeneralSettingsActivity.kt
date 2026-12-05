@@ -53,7 +53,7 @@ class GeneralSettingsActivity : BaseActivity(), OnPreferenceStartScreenCallback,
 
         if (savedInstanceState == null) {
             fragmentTransaction {
-                add(R.id.generalSettingsContainer, GeneralSettingsFragment.create())
+                add(R.id.generalSettingsContainer, GeneralSettingsFragment.create(intent.getStringExtra(EXTRA_ROOT)))
             }
         } else {
             searchQuery = savedInstanceState.getString(KEY_SEARCH_QUERY, "")
@@ -159,9 +159,16 @@ class GeneralSettingsActivity : BaseActivity(), OnPreferenceStartScreenCallback,
     companion object {
         private const val KEY_SEARCH_QUERY = "search_query"
         private const val KEY_SEARCH_ENABLED = "search_enabled"
+        private const val EXTRA_ROOT = "plenty_root"
+
         fun start(context: Context) {
             val intent = Intent(context, GeneralSettingsActivity::class.java)
             context.startActivity(intent)
+        }
+
+        /** Plenty Mail: opens one page of these settings (a PreferenceScreen key in general_settings.xml). */
+        fun start(context: Context, rootKey: String) {
+            context.startActivity(Intent(context, GeneralSettingsActivity::class.java).putExtra(EXTRA_ROOT, rootKey))
         }
     }
 }

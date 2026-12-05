@@ -18,6 +18,8 @@ class ThunderbirdApp : FeatureFlagApplication() {
         super.onCreate()
 
         initializeTelemetry()
+        // Plenty Mail: App lock, the welcome, Move your data and the Plenty Connect backup of its settings
+        org.plentysoftware.mail.PlentyMail.init(this)
     }
 
     private fun initializeTelemetry() {
