@@ -1,15 +1,49 @@
-# screens-dim-dark: success
+# screens-dim-dark: cancelled
 
-- commit: 05e18ea19f607c459a002ac95805b85846e26777
+- commit: 09fec170fb8c998a9b84ad5903ee81da3b1222a1
 - ref: dev
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47531626387
-- time: 2026-12-05T15:08:03Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47534808787
+- time: 2026-12-05T15:52:40Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+> Task :core:ui:theme:manager:copyDebugJniLibsProjectOnly
+> Task :feature:account:avatar:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:avatar:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:avatar:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:avatar:impl:mergeDebugJniLibFolders
+> Task :feature:account:avatar:impl:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:avatar:impl:copyDebugJniLibsProjectOnly
+> Task :feature:account:profile:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:profile:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:profile:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:server:certificate:mergeDebugJniLibFolders
+> Task :feature:account:server:certificate:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:server:certificate:copyDebugJniLibsProjectOnly
+> Task :feature:account:server:settings:mergeDebugJniLibFolders
+> Task :feature:account:server:settings:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:server:settings:copyDebugJniLibsProjectOnly
+> Task :feature:account:server:validation:mergeDebugJniLibFolders
+> Task :feature:account:server:validation:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:server:validation:copyDebugJniLibsProjectOnly
+> Task :feature:account:settings:api:mergeDebugJniLibFolders
+> Task :feature:account:settings:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:settings:api:copyDebugJniLibsProjectOnly
+> Task :feature:account:settings:impl:mergeDebugJniLibFolders
+> Task :feature:account:settings:impl:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:settings:impl:copyDebugJniLibsProjectOnly
+> Task :feature:account:storage:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:storage:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:storage:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:storage:legacy:mergeDebugJniLibFolders
+> Task :feature:account:storage:legacy:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:storage:legacy:copyDebugJniLibsProjectOnly
+> Task :feature:mail:account:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:account:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:account:api:copyAndroidMainJniLibsProjectOnly
 > Task :feature:mail:folder:api:mergeAndroidMainJniLibFolders
 > Task :feature:mail:folder:api:mergeAndroidMainNativeLibs NO-SOURCE
 > Task :feature:mail:folder:api:copyAndroidMainJniLibsProjectOnly
@@ -75,7 +109,7 @@
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796481764267.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796484901466.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -85,7 +119,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 8m 22s
+BUILD SUCCESSFUL in 8m 53s
 2187 actionable tasks: 1733 executed, 454 from cache
 Configuration cache entry stored.
 /home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -96,38 +130,4 @@ Configuration cache entry stored.
   n = find(name, clickable_only=True) or n
 /home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   n = find(name, clickable_only=True) or n
-Screen: dim-dark, 1080x2400
-
-## dark (not true black)
-
-- test data from tools/screens_seed.sh: added
-- dark (not true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen or dialog
-- Settings > Display: opened a new screen or dialog
-- Settings > Interaction: opened a new screen or dialog
-- Settings > Swipe actions: opened a new screen or dialog
-- Settings > Background sync: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Mail notifications: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Back up accounts and settings: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > About Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > Export settings: opened a new screen or dialog
-- Settings > About Export settings: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
-
-## The icon on the home screen
-
-0 problems
 ```
