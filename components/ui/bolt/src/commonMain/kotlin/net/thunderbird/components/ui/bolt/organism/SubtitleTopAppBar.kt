@@ -8,6 +8,7 @@ import androidx.compose.material3.TopAppBar as Material3TopAppBar
 import androidx.compose.material3.TopAppBarDefaults.topAppBarColors
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
@@ -52,11 +53,16 @@ fun SubtitleTopAppBar(
                 )
             }
         },
-        modifier = modifier,
+        // Plenty Mail: the Plenty top bar, in the app colour with rounded bottom corners and white title and icons
+        modifier = modifier.clip(PlentyTopBarShape),
         navigationIcon = navigationIcon,
         actions = actions,
         colors = topAppBarColors(
-            containerColor = BoltTheme.colors.surfaceContainer,
+            containerColor = BoltTheme.colors.primaryContainer,
+            scrolledContainerColor = BoltTheme.colors.primaryContainer,
+            titleContentColor = BoltTheme.colors.onPrimaryContainer,
+            navigationIconContentColor = BoltTheme.colors.onPrimaryContainer,
+            actionIconContentColor = BoltTheme.colors.onPrimaryContainer,
         ),
     )
 }

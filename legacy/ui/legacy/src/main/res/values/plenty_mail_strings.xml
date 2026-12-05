@@ -41,6 +41,14 @@
     <string name="pm_folders_show_hidden">Show hidden folders</string>
     <string name="pm_unified_inbox">All inboxes</string>
     <string name="pm_starred">Starred</string>
+    <string name="pm_role_inbox">Inbox</string>
+    <string name="pm_role_drafts">Drafts</string>
+    <string name="pm_role_sent">Sent</string>
+    <string name="pm_role_archive">Archive</string>
+    <string name="pm_role_spam">Spam</string>
+    <string name="pm_role_trash">Trash</string>
+    <string name="pm_folders_all_note">Every account\'s folder of that kind, together. Pick an account above to see all its folders.</string>
+    <string name="pm_folders_more">More folders</string>
 
     <!-- Account switcher -->
     <string name="pm_accounts_title">Accounts</string>

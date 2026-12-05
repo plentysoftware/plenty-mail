@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plenty Mail's own colours (Make it yours starts here): blue bars, gold accent, like its icon -->
+    <color name="plenty_default_bar">#FF0B6E99</color>
+    <color name="plenty_default_accent">#FFF5B82E</color>
+</resources>

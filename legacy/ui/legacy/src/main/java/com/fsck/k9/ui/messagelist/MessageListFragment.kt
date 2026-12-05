@@ -542,6 +542,8 @@ class MessageListFragment :
         }
 
         this.floatingActionButton = floatingActionButton
+        // Plenty Mail: the New email button in the accent colour, rounded like every Plenty button
+        org.plentysoftware.mail.ui.PlentyChrome.fab(floatingActionButton)
     }
 
     private fun disableFloatingActionButton(view: View) {
