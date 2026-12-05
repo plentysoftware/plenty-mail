@@ -1,5 +1,10 @@
-- The app-password guides now say where the Password box is (it shows after you tap Next).
-- From 0.1.2: Get started now goes straight to adding your email account. The "Sign in with Thundermail" choice (Thunderbird's own paid mail service) is gone.
-- From 0.1.1: the welcome screen says who made Plenty Mail, and About, Website, Help and Source code go to Plenty Mail's own pages.
+Plenty Mail now looks and works like the rest of Plenty Apps. Every Thunderbird feature and setting is still here.
 
-Plenty Mail is Thunderbird for Android with the Plenty look. Coming in 0.2.0: the Plenty bottom bar (Mail, Folders, Accounts, Settings) and an encrypted backup of your settings (never your mail) to Plenty Connect.
+- **First open**: the Plenty welcome and privacy promise, then Start fresh, Bring in my accounts or Join Plenty Connect, then a big Set up your first account button.
+- **Mail screen**: the Plenty top bar with your account, Filter (Unread, Starred, Attachments), Sort and More, a search field, the New email button, and messages on rounded cards.
+- **Bottom bar**: Mail, Folders, Accounts and Settings. Folders lists every folder with unread counts, and Accounts opens a sheet to switch accounts or jump to Inbox, Sent, Drafts and more.
+- **Settings**: laid out like every Plenty app's: Mail (Accounts and every Thunderbird setting), Look and feel (Make it yours, Accessibility), Notifications, Plenty Connect, Backups and moving, Privacy and security (App lock, Hide from screenshots) and Help and About. Each account has its own page, and Thunderbird's own pages now have the Plenty top bar and cards.
+- **Plenty Connect backup** (new): your accounts and settings, never your email and never passwords, locked with a passphrase before they leave the phone. A new phone gets everything back in a minute. It needs a Plenty Connect update that's coming soon, and Mail tells you until then.
+- **Import from K-9 Mail or Thunderbird** is now called that everywhere.
+- Light or dark now follows Make it yours, and Mail is in English, like every Plenty app.
+- Mail now needs Android 8 or newer, like every Plenty app.
