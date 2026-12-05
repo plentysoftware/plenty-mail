@@ -1,0 +1,85 @@
+name: Screens
+# Goes through first open, every tab, and every settings page and button on an Android emulator, using plenty-apps'
+# screen check (tools/screens.py), with the debug build's demo account added (tools/screens_seed.sh). Screenshots and a
+# report go to the ci-results branch ("screens", and "screens-dim-dark" for dark without true black). Mail builds
+# with Java 21 and a memory cap, so it has its own build job instead of the shared workflow's.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, dev]
+concurrency:
+  group: screens-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          submodules: true
+      - name: Free disk space (Thunderbird is a big build)
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android/sdk/ndk /opt/ghc /usr/local/share/boost "$AGENT_TOOLSDIRECTORY" || true
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+      - name: Build the debug app
+        run: |
+          set -o pipefail
+          ./gradlew --no-daemon --max-workers=3 "-Dorg.gradle.jvmargs=-Xmx7g -XX:+UseG1GC -Dfile.encoding=UTF-8" :app-thunderbird:assembleFossDebug 2>&1 | tee build.log
+          cp "$(ls app-thunderbird/build/outputs/apk/foss/debug/*.apk | head -1)" screens.apk
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: screens-apk
+          path: |
+            screens.apk
+            build.log
+          retention-days: 2
+  screens:
+    name: screens (${{ matrix.variant }})
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: ["normal", "large-text", "dim-dark"]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: plentysoftware/plenty-apps
+          path: .screens/plenty-apps
+      - uses: actions/download-artifact@v4
+        with:
+          name: screens-apk
+      - name: Let the emulator use KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Go through every screen
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        env:
+          PLENTY_SCREEN_VARIANT: ${{ matrix.variant }}
+          PLENTY_SCREEN_SEED: tools/screens_seed.sh
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none
+          script: python3 .screens/plenty-apps/tools/screens.py screens.apk out 2>&1 | tee -a build.log
+      - name: Save the screenshots and report
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          [ -f out/report.md ] && cp out/report.md report.md
+          kind='screens${{ matrix.variant != 'normal' && format('-{0}', matrix.variant) || '' }}'
+          bash .screens/plenty-apps/tools/publish_ci_result.sh "$kind" "${{ job.status }}" build.log report.md out/shots
