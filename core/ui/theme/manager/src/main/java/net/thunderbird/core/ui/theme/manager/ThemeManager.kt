@@ -33,12 +33,12 @@ class ThemeManager(
 
     // Plenty Mail: light or dark comes from Make it yours (Settings > Look and feel), the same place as in every
     // Plenty app. It's kept in the shared code's "Prefs" file under plenty_theme_mode: 0 follow the phone, 1 light,
-    // 2 dark.
+    // 2 dark, 3 black.
     private val plentyPrefs by lazy { context.getSharedPreferences(PLENTY_PREFS, Context.MODE_PRIVATE) }
 
     private fun plentyAppTheme(): AppTheme = when (plentyPrefs.getInt(PLENTY_THEME_MODE, 0)) {
         1 -> AppTheme.LIGHT
-        2 -> AppTheme.DARK
+        2, 3 -> AppTheme.DARK
         else -> AppTheme.FOLLOW_SYSTEM
     }
 

@@ -232,6 +232,7 @@ internal class SettingsImportViewModel(
             when (action) {
                 SettingsImportAction.Overview -> Unit
                 SettingsImportAction.ScanQrCode -> onScanQrCodeButtonClicked()
+                SettingsImportAction.OpenFile -> Unit
             }
         }
     }

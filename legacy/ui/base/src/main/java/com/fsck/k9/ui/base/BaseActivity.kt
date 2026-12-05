@@ -25,6 +25,7 @@ import java.util.Locale
 import kotlin.math.max
 import net.thunderbird.core.ui.theme.api.Theme
 import net.thunderbird.core.ui.theme.manager.ThemeManager
+import org.fossify.commons.activities.maybeLaunchAppUnlockActivity
 import org.koin.android.ext.android.inject
 
 abstract class BaseActivity(
@@ -49,6 +50,8 @@ abstract class BaseActivity(
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Plenty Mail: the page, text and accent colours from Make it yours, for the Plenty parts of each screen
+        org.plentysoftware.theme.PlentyTheme.apply(this)
         initializeTheme()
         initializePushController()
 
@@ -86,6 +89,24 @@ abstract class BaseActivity(
             ThemeType.DIALOG -> themeManager.translucentDialogThemeResourceId
         }
         setTheme(theme)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (org.plentysoftware.theme.PlentyTheme.apply(this)) {
+            recreateCompat()
+            return
+        }
+        // Plenty Mail: "Hide from screenshots" keeps every screen out of screenshots, recordings and recent apps, and
+        // App lock asks for the fingerprint, PIN or pattern when Mail comes back (Settings > Privacy and security).
+        if (org.plentysoftware.theme.PlentyTheme.secureScreen(this)) {
+            window.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+        } else {
+            window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+        }
+        if (themeType == ThemeType.DEFAULT) {
+            maybeLaunchAppUnlockActivity(PLENTY_APP_UNLOCK)
+        }
     }
 
     private fun initializePushController() {
@@ -173,6 +194,9 @@ abstract class BaseActivity(
         ActivityCompat.recreate(this)
     }
 }
+
+/** Request code for the App lock screen (its answer isn't needed: it closes the app if it isn't unlocked). */
+private const val PLENTY_APP_UNLOCK = 0x504C
 
 enum class ThemeType {
     DEFAULT,

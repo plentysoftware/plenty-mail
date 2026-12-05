@@ -39,7 +39,7 @@ private fun NavController.navigateToSettingsImportQrCode() {
 
 private fun NavController.navigateToPermissions() {
     navigate(NESTED_NAVIGATION_ROUTE_PERMISSIONS) {
-        popUpTo(NESTED_NAVIGATION_ROUTE_WELCOME) {
+        popUpTo(NESTED_NAVIGATION_ROUTE_ACCOUNT_SETUP) {
             inclusive = true
         }
     }
@@ -49,6 +49,7 @@ private fun NavController.navigateToPermissions() {
 @Composable
 fun OnboardingNavHost(
     onFinish: (OnboardingRoute) -> Unit,
+    onBack: () -> Unit = {},
     onboardingMigrationManager: OnboardingMigrationManager = koinInject(),
 ) {
     val navController = rememberNavController()
@@ -60,7 +61,8 @@ fun OnboardingNavHost(
 
     NavHost(
         navController = navController,
-        startDestination = NESTED_NAVIGATION_ROUTE_WELCOME,
+        // Plenty Mail: the Plenty welcome and "Set up your first account" come first, so this starts at the account
+        startDestination = NESTED_NAVIGATION_ROUTE_ACCOUNT_SETUP,
     ) {
         composable(route = NESTED_NAVIGATION_ROUTE_WELCOME) {
             WelcomeScreen(
@@ -82,7 +84,8 @@ fun OnboardingNavHost(
 
         composable(route = NESTED_NAVIGATION_ROUTE_ACCOUNT_SETUP) {
             AccountSetupNavHost(
-                onBack = { navController.popBackStack() },
+                // Plenty Mail: Back from the first screen goes back to "Set up your first account"
+                onBack = { if (!navController.popBackStack()) onBack() },
                 onFinish = { route: AccountSetupRoute ->
                     when (route) {
                         is AccountSetupRoute.AccountSetup -> {

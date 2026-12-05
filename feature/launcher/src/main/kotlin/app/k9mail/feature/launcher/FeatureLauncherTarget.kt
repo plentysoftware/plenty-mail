@@ -1,6 +1,5 @@
 package app.k9mail.feature.launcher
 
-import android.content.Intent
 import android.net.Uri
 import androidx.core.net.toUri
 import app.k9mail.feature.account.edit.navigation.AccountEditRoute
@@ -74,9 +73,9 @@ sealed class FeatureLauncherTarget(
         deepLinkUri = ChangelogRoute(changeLogMode = changeLogMode).route().toUri(),
     )
 
+    // Plenty Mail: opened from "Set up your first account", so Back returns there
     data object Onboarding : FeatureLauncherTarget(
         deepLinkUri = OnboardingRoute.Onboarding().route().toUri(),
-        flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK,
     )
 
     data object SecretDebugSettingsNotification : FeatureLauncherTarget(
