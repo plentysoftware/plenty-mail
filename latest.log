@@ -1,144 +1,145 @@
-result=failure branch=dev commit=bcf6b471 key=true password=true alias=true
+result=failure branch=dev commit=239c4392 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 12m 59s
-> Task :app-thunderbird:minifyFossReleaseWithR8 FAILED
-BUILD FAILED in 5m 9s
+> Task :legacy:ui:legacy:compileDebugKotlin FAILED
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:154:5 'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:156:43 Argument type mismatch: actual type is 'Menu?', but 'Menu' was expected.
+BUILD FAILED in 7m 54s
 
 ---- last 120 lines ----
-> Task :feature:widget:message-list-glance:extractProguardFiles
-> Task :feature:widget:message-list-glance:generateReleaseLintModel
-> Task :feature:widget:message-list-glance:prepareLintJarForPublish
-> Task :feature:widget:shortcut:createFullJarRelease
-> Task :feature:widget:shortcut:extractProguardFiles
-> Task :feature:widget:shortcut:generateReleaseLintModel
-> Task :feature:widget:shortcut:prepareLintJarForPublish
-> Task :feature:account:settings:impl:createFullJarRelease
-> Task :feature:account:settings:impl:extractProguardFiles
-> Task :feature:account:settings:impl:generateReleaseLintModel
-> Task :feature:account:settings:impl:prepareLintJarForPublish
-> Task :feature:migration:launcher:thunderbird:createFullJarRelease
-> Task :feature:migration:launcher:thunderbird:extractProguardFiles
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintModel
-> Task :feature:migration:launcher:thunderbird:prepareLintJarForPublish
-> Task :feature:onboarding:migration:thunderbird:createFullJarRelease
-> Task :feature:onboarding:migration:thunderbird:extractProguardFiles
-> Task :feature:onboarding:migration:thunderbird:generateReleaseLintModel
-> Task :feature:onboarding:migration:thunderbird:prepareLintJarForPublish
-> Task :core:ui:legacy:theme2:thunderbird:createFullJarRelease
-> Task :core:ui:legacy:theme2:thunderbird:extractProguardFiles
-> Task :core:ui:legacy:theme2:thunderbird:generateReleaseLintModel
-> Task :core:ui:legacy:theme2:thunderbird:prepareLintJarForPublish
-> Task :feature:mail:message:list:internal:createFullJarRelease
-> Task :feature:mail:message:list:internal:extractProguardFiles
-> Task :feature:mail:message:list:internal:generateReleaseLintModel
-> Task :feature:mail:message:list:internal:prepareLintJarForPublish
-> Task :app-thunderbird:generateFossReleaseLintVitalReportModel
-> Task :feature:funding:noop:checkAndroidMainAarMetadata
-> Task :feature:funding:noop:extractAndroidMainAnnotations
-> Task :feature:funding:noop:mergeAndroidMainJavaResource
-> Task :feature:funding:noop:syncAndroidMainLibJars
-> Task :feature:funding:noop:bundleAndroidMainLocalLintAar
-> Task :app-common:checkReleaseAarMetadata
-> Task :app-common:extractDeepLinksForAarRelease FROM-CACHE
-> Task :app-common:extractReleaseAnnotations
-> Task :app-common:mergeReleaseConsumerProguardFiles
-> Task :app-common:mergeReleaseJavaResource
-> Task :app-common:syncReleaseLibJars
-> Task :app-common:bundleReleaseLocalLintAar
-> Task :feature:account:settings:impl:checkReleaseAarMetadata
-> Task :feature:account:settings:impl:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:account:settings:impl:extractReleaseAnnotations
-> Task :feature:account:settings:impl:mergeReleaseConsumerProguardFiles
-> Task :feature:account:settings:impl:mergeReleaseJavaResource
-> Task :feature:account:settings:impl:syncReleaseLibJars
-> Task :feature:account:settings:impl:bundleReleaseLocalLintAar
-> Task :feature:migration:launcher:thunderbird:checkReleaseAarMetadata
-> Task :feature:migration:launcher:thunderbird:extractDeepLinksForAarRelease FROM-CACHE
-> Task :app-thunderbird:minifyFossReleaseWithR8
-> Task :feature:migration:launcher:thunderbird:extractReleaseAnnotations
-> Task :feature:migration:launcher:thunderbird:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:launcher:thunderbird:mergeReleaseJavaResource
-> Task :feature:migration:launcher:thunderbird:syncReleaseLibJars
-> Task :feature:migration:launcher:thunderbird:bundleReleaseLocalLintAar
-> Task :feature:migration:qrcode:checkReleaseAarMetadata
-> Task :feature:migration:qrcode:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:migration:qrcode:extractReleaseAnnotations
-> Task :feature:migration:qrcode:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:qrcode:mergeReleaseJavaResource
-> Task :feature:migration:qrcode:syncReleaseLibJars
-> Task :feature:migration:qrcode:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list-glance:checkReleaseAarMetadata
-> Task :feature:widget:message-list-glance:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:widget:message-list-glance:extractReleaseAnnotations
-> Task :feature:widget:message-list-glance:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:message-list-glance:mergeReleaseJavaResource
-> Task :feature:widget:message-list-glance:syncReleaseLibJars
-> Task :feature:widget:message-list-glance:bundleReleaseLocalLintAar
-> Task :feature:widget:shortcut:checkReleaseAarMetadata
-> Task :feature:widget:shortcut:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:widget:shortcut:extractReleaseAnnotations
-> Task :feature:widget:shortcut:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:shortcut:mergeReleaseJavaResource
-> Task :feature:widget:shortcut:syncReleaseLibJars
-> Task :feature:widget:shortcut:bundleReleaseLocalLintAar
-> Task :feature:mail:message:list:internal:checkReleaseAarMetadata
-> Task :feature:mail:message:list:internal:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:mail:message:list:internal:extractReleaseAnnotations
-> Task :feature:mail:message:list:internal:mergeReleaseConsumerProguardFiles
-> Task :feature:mail:message:list:internal:mergeReleaseJavaResource
-> Task :feature:mail:message:list:internal:syncReleaseLibJars
-> Task :feature:mail:message:list:internal:bundleReleaseLocalLintAar
-> Task :feature:onboarding:migration:thunderbird:checkReleaseAarMetadata
-> Task :feature:onboarding:migration:thunderbird:extractDeepLinksForAarRelease FROM-CACHE
-> Task :feature:onboarding:migration:thunderbird:extractReleaseAnnotations
-> Task :feature:onboarding:migration:thunderbird:mergeReleaseConsumerProguardFiles
-> Task :feature:onboarding:migration:thunderbird:mergeReleaseJavaResource
-> Task :feature:onboarding:migration:thunderbird:syncReleaseLibJars
-> Task :feature:onboarding:migration:thunderbird:bundleReleaseLocalLintAar
-> Task :core:ui:legacy:theme2:thunderbird:checkReleaseAarMetadata
-> Task :core:ui:legacy:theme2:thunderbird:extractDeepLinksForAarRelease FROM-CACHE
-> Task :core:ui:legacy:theme2:thunderbird:extractReleaseAnnotations
-> Task :core:ui:legacy:theme2:thunderbird:mergeReleaseConsumerProguardFiles
-> Task :core:ui:legacy:theme2:thunderbird:mergeReleaseJavaResource
-> Task :core:ui:legacy:theme2:thunderbird:syncReleaseLibJars
-> Task :core:ui:legacy:theme2:thunderbird:bundleReleaseLocalLintAar
-> Task :app-common:writeReleaseLintModelMetadata
-> Task :app-common:lintVitalAnalyzeRelease
-> Task :mail:common:lintVitalAnalyzeJvmMain
-> Task :backend:api:lintVitalAnalyzeJvmMain
-> Task :feature:debug-settings:lintVitalAnalyzeRelease
-> Task :mail:protocols:smtp:lintVitalAnalyzeJvmMain
-> Task :mail:protocols:pop3:lintVitalAnalyzeJvmMain
-> Task :backend:pop3:lintVitalAnalyzeJvmMain
-> Task :mail:protocols:imap:lintVitalAnalyzeJvmMain
-> Task :feature:launcher:lintVitalAnalyzeRelease
-> Task :backend:imap:lintVitalAnalyzeJvmMain
-> Task :legacy:common:lintVitalAnalyzeRelease
-> Task :legacy:crypto-openpgp:lintVitalAnalyzeRelease
-> Task :legacy:di:lintVitalAnalyzeRelease
-> Task :legacy:mailstore:lintVitalAnalyzeRelease
-> Task :legacy:message:lintVitalAnalyzeRelease
+> Task :feature:account:common:mergeDebugAssets
+> Task :feature:account:edit:generateDebugAssets UP-TO-DATE
+> Task :feature:account:edit:mergeDebugAssets
+> Task :feature:account:oauth:generateDebugAssets UP-TO-DATE
+> Task :feature:account:oauth:mergeDebugAssets
+> Task :feature:account:setup:generateDebugAssets UP-TO-DATE
+> Task :feature:account:setup:mergeDebugAssets
+> Task :feature:changelog:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:changelog:internal:mergeDebugAssets
+> Task :feature:funding:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:funding:api:mergeAndroidMainAssets
+> Task :feature:funding:noop:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:funding:noop:mergeAndroidMainAssets
+> Task :feature:migration:provider:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:provider:mergeDebugAssets
+> Task :feature:migration:qrcode:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:qrcode:mergeDebugAssets
+> Task :feature:notification:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:notification:api:mergeAndroidMainAssets
+> Task :feature:notification:impl:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:notification:impl:mergeAndroidMainAssets
+> Task :feature:onboarding:main:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:main:mergeDebugAssets
+> Task :feature:onboarding:permissions:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:permissions:mergeDebugAssets
+> Task :feature:onboarding:welcome:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:welcome:mergeDebugAssets
+> Task :feature:settings:import:generateDebugAssets UP-TO-DATE
+> Task :feature:settings:import:mergeDebugAssets
+> Task :feature:thundermail:api:generateDebugAssets UP-TO-DATE
+> Task :feature:thundermail:api:mergeDebugAssets
+> Task :feature:thundermail:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:thundermail:internal:mergeDebugAssets
+> Task :feature:widget:message-list:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:message-list:mergeDebugAssets
+> Task :feature:widget:message-list-glance:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:message-list-glance:mergeDebugAssets
+> Task :feature:widget:shortcut:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:shortcut:mergeDebugAssets
+> Task :feature:widget:unread:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:unread:mergeDebugAssets
+> Task :legacy:ui:base:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:base:mergeDebugAssets
+> Task :legacy:ui:folder:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:folder:mergeDebugAssets
+> Task :legacy:ui:legacy:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:legacy:mergeDebugAssets
+> Task :plugins:openpgp-api-lib:openpgp-api:generateDebugAssets UP-TO-DATE
+> Task :plugins:openpgp-api-lib:openpgp-api:mergeDebugAssets
+> Task :core:ui:animation:manager:generateDebugAssets UP-TO-DATE
+> Task :core:ui:animation:manager:mergeDebugAssets
+> Task :core:ui:compose:common:generateDebugAssets UP-TO-DATE
+> Task :core:ui:compose:common:mergeDebugAssets
+> Task :core:ui:legacy:designsystem:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:designsystem:mergeDebugAssets
+> Task :core:ui:setting:api:generateAndroidMainAssets UP-TO-DATE
+> Task :core:ui:setting:api:mergeAndroidMainAssets
+> Task :core:ui:setting:component:generateDebugAssets UP-TO-DATE
+> Task :core:ui:setting:component:mergeDebugAssets
+> Task :core:ui:setting:impl-dialog:generateDebugAssets UP-TO-DATE
+> Task :core:ui:setting:impl-dialog:mergeDebugAssets
+> Task :core:ui:theme:api:generateAndroidMainAssets UP-TO-DATE
+> Task :core:ui:theme:api:mergeAndroidMainAssets
+> Task :core:ui:theme:manager:generateDebugAssets UP-TO-DATE
+> Task :core:ui:theme:manager:mergeDebugAssets
+> Task :feature:account:avatar:impl:generateDebugAssets UP-TO-DATE
+> Task :feature:account:avatar:impl:mergeDebugAssets
+> Task :feature:account:server:certificate:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:certificate:mergeDebugAssets
+> Task :feature:account:server:settings:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:settings:mergeDebugAssets
+> Task :feature:account:server:validation:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:validation:mergeDebugAssets
+> Task :feature:account:settings:api:generateDebugAssets UP-TO-DATE
+> Task :feature:account:settings:api:mergeDebugAssets
+> Task :feature:account:settings:impl:generateDebugAssets UP-TO-DATE
+> Task :feature:account:settings:impl:mergeDebugAssets
+> Task :feature:account:storage:legacy:generateDebugAssets UP-TO-DATE
+> Task :feature:account:storage:legacy:mergeDebugAssets
+> Task :feature:migration:launcher:api:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:launcher:api:mergeDebugAssets
+> Task :feature:migration:launcher:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:launcher:thunderbird:mergeDebugAssets
+> Task :feature:navigation:drawer:api:generateDebugAssets UP-TO-DATE
+> Task :feature:navigation:drawer:api:mergeDebugAssets
+> Task :feature:navigation:drawer:dropdown:generateDebugAssets UP-TO-DATE
+> Task :feature:navigation:drawer:dropdown:mergeDebugAssets
+> Task :feature:onboarding:migration:api:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:migration:api:mergeDebugAssets
+> Task :feature:onboarding:migration:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:migration:thunderbird:mergeDebugAssets
+> Task :core:ui:legacy:theme2:common:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:theme2:common:mergeDebugAssets
+> Task :core:ui:legacy:theme2:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugAssets
+> Task :feature:mail:message:composer:api:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:composer:api:mergeDebugAssets
+> Task :feature:mail:message:composer:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:composer:internal:mergeDebugAssets
+> Task :feature:mail:message:list:api:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:list:api:mergeDebugAssets
+> Task :feature:mail:message:list:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:list:internal:mergeDebugAssets
+> Task :feature:mail:message:reader:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:mail:message:reader:api:mergeAndroidMainAssets
+> Task :feature:mail:message:reader:impl:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:mail:message:reader:impl:mergeAndroidMainAssets
+> Task :app-thunderbird:mergeFossDebugAssets
+> Task :app-thunderbird:compressFossDebugAssets
+> Task :feature:mail:message:list:internal:compileDebugKotlin
+> Task :feature:mail:message:list:internal:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:mail:message:list:internal:bundleLibCompileToJarDebug
 
-> Task :app-thunderbird:minifyFossReleaseWithR8
-ERROR: Missing classes detected while running R8. Please add the missing classes or apply additional keep rules that are generated in /home/runner/work/plenty-mail/plenty-mail/app-thunderbird/build/outputs/mapping/fossRelease/missing_rules.txt.
-ERROR: R8: Missing class android.hardware.fingerprint.FingerprintManager$AuthenticationCallback (referenced from: void com.github.ajalt.reprint.module.marshmallow.MarshmallowReprintModule$AuthCallback.<init>(com.github.ajalt.reprint.module.marshmallow.MarshmallowReprintModule, int, com.github.ajalt.reprint.core.Reprint$RestartPredicate, androidx.core.os.CancellationSignal, com.github.ajalt.reprint.core.AuthenticationListener) and 2 other contexts)
-Missing class android.hardware.fingerprint.FingerprintManager$AuthenticationResult (referenced from: void com.github.ajalt.reprint.module.marshmallow.MarshmallowReprintModule$AuthCallback.onAuthenticationSucceeded(android.hardware.fingerprint.FingerprintManager$AuthenticationResult))
-Missing class android.hardware.fingerprint.FingerprintManager$CryptoObject (referenced from: void com.github.ajalt.reprint.module.marshmallow.MarshmallowReprintModule.authenticate(androidx.core.os.CancellationSignal, com.github.ajalt.reprint.core.AuthenticationListener, com.github.ajalt.reprint.core.Reprint$RestartPredicate, int))
-Missing class android.hardware.fingerprint.FingerprintManager (referenced from: void com.github.ajalt.reprint.module.marshmallow.MarshmallowReprintModule.authenticate(androidx.core.os.CancellationSignal, com.github.ajalt.reprint.core.AuthenticationListener, com.github.ajalt.reprint.core.Reprint$RestartPredicate, int) and 3 other contexts)
+> Task :legacy:ui:legacy:compileDebugKotlin FAILED
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:154:5 'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+fun onPrepareOptionsMenu(menu: Menu): Boolean
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:156:43 Argument type mismatch: actual type is 'Menu?', but 'Menu' was expected.
 
-> Task :app-thunderbird:minifyFossReleaseWithR8 FAILED
-> Task :legacy:storage:lintVitalAnalyzeRelease
-> Task :legacy:core:lintVitalAnalyzeRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796473361616.json
+> Task :app-thunderbird:generateFossDebugGlobalSynthetics
+> Task :app-thunderbird:l8DexDesugarLibFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796474350284.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':app-thunderbird:minifyFossReleaseWithR8' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing com.android.build.gradle.internal.tasks.R8Task$R8Runnable
-   > Compilation failed to complete
+Execution failed for task ':legacy:ui:legacy:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: NOTHING_TO_OVERRIDE
+       Kotlin compiler error
+         'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+         fun onPrepareOptionsMenu(menu: Menu): Boolean
+         Location: /home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt line 154
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -152,6 +153,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 5m 9s
-3298 actionable tasks: 2024 executed, 429 from cache, 845 up-to-date
+BUILD FAILED in 7m 54s
+1309 actionable tasks: 953 executed, 356 from cache
 Configuration cache entry stored.

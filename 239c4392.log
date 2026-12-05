@@ -1,0 +1,158 @@
+result=failure branch=dev commit=239c4392 key=true password=true alias=true
+
+> Task :legacy:ui:legacy:compileDebugKotlin FAILED
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:154:5 'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:156:43 Argument type mismatch: actual type is 'Menu?', but 'Menu' was expected.
+BUILD FAILED in 7m 54s
+
+---- last 120 lines ----
+> Task :feature:account:common:mergeDebugAssets
+> Task :feature:account:edit:generateDebugAssets UP-TO-DATE
+> Task :feature:account:edit:mergeDebugAssets
+> Task :feature:account:oauth:generateDebugAssets UP-TO-DATE
+> Task :feature:account:oauth:mergeDebugAssets
+> Task :feature:account:setup:generateDebugAssets UP-TO-DATE
+> Task :feature:account:setup:mergeDebugAssets
+> Task :feature:changelog:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:changelog:internal:mergeDebugAssets
+> Task :feature:funding:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:funding:api:mergeAndroidMainAssets
+> Task :feature:funding:noop:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:funding:noop:mergeAndroidMainAssets
+> Task :feature:migration:provider:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:provider:mergeDebugAssets
+> Task :feature:migration:qrcode:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:qrcode:mergeDebugAssets
+> Task :feature:notification:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:notification:api:mergeAndroidMainAssets
+> Task :feature:notification:impl:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:notification:impl:mergeAndroidMainAssets
+> Task :feature:onboarding:main:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:main:mergeDebugAssets
+> Task :feature:onboarding:permissions:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:permissions:mergeDebugAssets
+> Task :feature:onboarding:welcome:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:welcome:mergeDebugAssets
+> Task :feature:settings:import:generateDebugAssets UP-TO-DATE
+> Task :feature:settings:import:mergeDebugAssets
+> Task :feature:thundermail:api:generateDebugAssets UP-TO-DATE
+> Task :feature:thundermail:api:mergeDebugAssets
+> Task :feature:thundermail:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:thundermail:internal:mergeDebugAssets
+> Task :feature:widget:message-list:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:message-list:mergeDebugAssets
+> Task :feature:widget:message-list-glance:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:message-list-glance:mergeDebugAssets
+> Task :feature:widget:shortcut:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:shortcut:mergeDebugAssets
+> Task :feature:widget:unread:generateDebugAssets UP-TO-DATE
+> Task :feature:widget:unread:mergeDebugAssets
+> Task :legacy:ui:base:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:base:mergeDebugAssets
+> Task :legacy:ui:folder:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:folder:mergeDebugAssets
+> Task :legacy:ui:legacy:generateDebugAssets UP-TO-DATE
+> Task :legacy:ui:legacy:mergeDebugAssets
+> Task :plugins:openpgp-api-lib:openpgp-api:generateDebugAssets UP-TO-DATE
+> Task :plugins:openpgp-api-lib:openpgp-api:mergeDebugAssets
+> Task :core:ui:animation:manager:generateDebugAssets UP-TO-DATE
+> Task :core:ui:animation:manager:mergeDebugAssets
+> Task :core:ui:compose:common:generateDebugAssets UP-TO-DATE
+> Task :core:ui:compose:common:mergeDebugAssets
+> Task :core:ui:legacy:designsystem:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:designsystem:mergeDebugAssets
+> Task :core:ui:setting:api:generateAndroidMainAssets UP-TO-DATE
+> Task :core:ui:setting:api:mergeAndroidMainAssets
+> Task :core:ui:setting:component:generateDebugAssets UP-TO-DATE
+> Task :core:ui:setting:component:mergeDebugAssets
+> Task :core:ui:setting:impl-dialog:generateDebugAssets UP-TO-DATE
+> Task :core:ui:setting:impl-dialog:mergeDebugAssets
+> Task :core:ui:theme:api:generateAndroidMainAssets UP-TO-DATE
+> Task :core:ui:theme:api:mergeAndroidMainAssets
+> Task :core:ui:theme:manager:generateDebugAssets UP-TO-DATE
+> Task :core:ui:theme:manager:mergeDebugAssets
+> Task :feature:account:avatar:impl:generateDebugAssets UP-TO-DATE
+> Task :feature:account:avatar:impl:mergeDebugAssets
+> Task :feature:account:server:certificate:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:certificate:mergeDebugAssets
+> Task :feature:account:server:settings:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:settings:mergeDebugAssets
+> Task :feature:account:server:validation:generateDebugAssets UP-TO-DATE
+> Task :feature:account:server:validation:mergeDebugAssets
+> Task :feature:account:settings:api:generateDebugAssets UP-TO-DATE
+> Task :feature:account:settings:api:mergeDebugAssets
+> Task :feature:account:settings:impl:generateDebugAssets UP-TO-DATE
+> Task :feature:account:settings:impl:mergeDebugAssets
+> Task :feature:account:storage:legacy:generateDebugAssets UP-TO-DATE
+> Task :feature:account:storage:legacy:mergeDebugAssets
+> Task :feature:migration:launcher:api:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:launcher:api:mergeDebugAssets
+> Task :feature:migration:launcher:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :feature:migration:launcher:thunderbird:mergeDebugAssets
+> Task :feature:navigation:drawer:api:generateDebugAssets UP-TO-DATE
+> Task :feature:navigation:drawer:api:mergeDebugAssets
+> Task :feature:navigation:drawer:dropdown:generateDebugAssets UP-TO-DATE
+> Task :feature:navigation:drawer:dropdown:mergeDebugAssets
+> Task :feature:onboarding:migration:api:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:migration:api:mergeDebugAssets
+> Task :feature:onboarding:migration:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :feature:onboarding:migration:thunderbird:mergeDebugAssets
+> Task :core:ui:legacy:theme2:common:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:theme2:common:mergeDebugAssets
+> Task :core:ui:legacy:theme2:thunderbird:generateDebugAssets UP-TO-DATE
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugAssets
+> Task :feature:mail:message:composer:api:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:composer:api:mergeDebugAssets
+> Task :feature:mail:message:composer:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:composer:internal:mergeDebugAssets
+> Task :feature:mail:message:list:api:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:list:api:mergeDebugAssets
+> Task :feature:mail:message:list:internal:generateDebugAssets UP-TO-DATE
+> Task :feature:mail:message:list:internal:mergeDebugAssets
+> Task :feature:mail:message:reader:api:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:mail:message:reader:api:mergeAndroidMainAssets
+> Task :feature:mail:message:reader:impl:generateAndroidMainAssets UP-TO-DATE
+> Task :feature:mail:message:reader:impl:mergeAndroidMainAssets
+> Task :app-thunderbird:mergeFossDebugAssets
+> Task :app-thunderbird:compressFossDebugAssets
+> Task :feature:mail:message:list:internal:compileDebugKotlin
+> Task :feature:mail:message:list:internal:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:mail:message:list:internal:bundleLibCompileToJarDebug
+
+> Task :legacy:ui:legacy:compileDebugKotlin FAILED
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:154:5 'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+fun onPrepareOptionsMenu(menu: Menu): Boolean
+e: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt:156:43 Argument type mismatch: actual type is 'Menu?', but 'Menu' was expected.
+
+> Task :app-thunderbird:generateFossDebugGlobalSynthetics
+> Task :app-thunderbird:l8DexDesugarLibFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796474350284.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':legacy:ui:legacy:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: NOTHING_TO_OVERRIDE
+       Kotlin compiler error
+         'onPrepareOptionsMenu' overrides nothing. Potential signatures for overriding:
+         fun onPrepareOptionsMenu(menu: Menu): Boolean
+         Location: /home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/choosefolder/ChooseFolderActivity.kt line 154
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 7m 54s
+1309 actionable tasks: 953 executed, 356 from cache
+Configuration cache entry stored.
