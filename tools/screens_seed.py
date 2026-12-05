@@ -48,11 +48,11 @@ def tap(n):
 
 
 def find(root, *texts):
+    """The first of [texts] on screen, preferring something that can be tapped (a title can say the same words)."""
     for t in texts:
-        for n in nodes(root):
-            name = (n.get("text") or n.get("content-desc") or "").strip()
-            if name.lower() == t.lower():
-                return n
+        found = [n for n in nodes(root) if (n.get("text") or n.get("content-desc") or "").strip().lower() == t.lower()]
+        if found:
+            return next((n for n in found if n.get("clickable") == "true"), found[-1])
     return None
 
 
@@ -63,7 +63,7 @@ def main():
     for _ in range(20):
         root = dump()
         text = " ".join((n.get("text") or "") for n in nodes(root)).lower()
-        if "all inboxes" in text or "search mail" in text or "inbox" in text and "folders" in text:
+        if "search mail" in text or ("folders" in text and "accounts" in text and "settings" in text):
             print("seed: demo account added")
             return
         button = find(root, "Set up your first account")
@@ -85,6 +85,7 @@ def main():
             continue
         time.sleep(2)
     print("seed: couldn't add the demo account")
+    raise SystemExit(1)
 
 
 if __name__ == "__main__":
