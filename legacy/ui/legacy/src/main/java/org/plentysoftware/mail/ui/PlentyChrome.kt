@@ -37,5 +37,18 @@ object PlentyChrome {
         }
     }
 
+    /** The compose button: accent colour, rounded corners, its icon in white or black (whichever reads). */
+    fun fab(fab: com.google.android.material.floatingactionbutton.FloatingActionButton) {
+        val c = fab.context
+        val accent = PlentyTheme.buttonColor(c)
+        fab.backgroundTintList = android.content.res.ColorStateList.valueOf(accent)
+        fab.imageTintList = android.content.res.ColorStateList.valueOf(PlentyTheme.onColor(accent))
+        fab.shapeAppearanceModel = fab.shapeAppearanceModel.toBuilder()
+            .setAllCorners(com.google.android.material.shape.CornerFamily.ROUNDED, org.plentysoftware.ui.PlentyUi.dp(c, FAB_CORNER).toFloat())
+            .build()
+        fab.setImageResource(com.fsck.k9.ui.R.drawable.pm_ic_compose)
+    }
+
     private const val LIGHT_BAR = 0.4
+    private const val FAB_CORNER = 18
 }

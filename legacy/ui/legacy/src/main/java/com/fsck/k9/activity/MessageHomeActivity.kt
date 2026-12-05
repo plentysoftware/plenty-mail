@@ -113,7 +113,15 @@ open class MessageHomeActivity :
     MessageViewFragmentListener,
     MessageViewContainerListener,
     FragmentManager.OnBackStackChangedListener,
-    OnSwitchCompleteListener {
+    OnSwitchCompleteListener,
+    org.plentysoftware.mail.ui.PlentyMailHost {
+
+    /** Plenty Mail: the Plenty top bar, bottom bar, Folders page and account sheet (main screen only). */
+    private var plentyHome: org.plentysoftware.mail.ui.PlentyMailHome? = null
+
+    /** Plenty Mail: the search a filter (Unread, Starred, Attachments) was put on, and which filter. */
+    private var plentyBaseSearch: LocalMessageSearch? = null
+    private var plentyFilter: Int = 0
 
     private val accountManager: LegacyAccountManager by inject()
     private val defaultFolderProvider: DefaultFolderProvider by inject()
@@ -191,6 +199,9 @@ open class MessageHomeActivity :
 
         initializeActionBar()
         initializeDrawer()
+        if (isDrawerEnabled) {
+            plentyHome = org.plentysoftware.mail.ui.PlentyMailHome(this, this).also { it.install() }
+        }
 
         if (!decodeExtras(intent)) {
             return
@@ -645,6 +656,7 @@ open class MessageHomeActivity :
 
     public override fun onResume() {
         super.onResume()
+        plentyHome?.colour()
 
         if (messageListActivityConfig == null) {
             messageListActivityConfig = MessageListActivityConfig.create(generalSettingsManager)
@@ -832,6 +844,11 @@ open class MessageHomeActivity :
 
     @Suppress("NestedBlockDepth")
     private fun handleOnBackPressed(callback: OnBackPressedCallback) {
+        if (plentyHome?.handleBack() == true) return
+        if (plentyFilter != 0 && displayMode != DisplayMode.MESSAGE_VIEW && !isAdditionalMessageListDisplayed) {
+            applyPlentyFilter(0)
+            return
+        }
         val drawer = navigationDrawer
         val currentAccount = account
         val currentSearch = search
@@ -1064,7 +1081,10 @@ open class MessageHomeActivity :
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         val id = item.itemId
         if (id == android.R.id.home) {
-            if (displayMode != DisplayMode.MESSAGE_VIEW && !isAdditionalMessageListDisplayed) {
+            if (displayMode != DisplayMode.MESSAGE_VIEW && !isAdditionalMessageListDisplayed && plentyHome != null) {
+                // Plenty Mail: your account at the top left opens the account sheet
+                plentyHome?.openAccounts()
+            } else if (displayMode != DisplayMode.MESSAGE_VIEW && !isAdditionalMessageListDisplayed) {
                 if (isDrawerEnabled) {
                     if (navigationDrawer!!.isOpen) {
                         navigationDrawer!!.close()
@@ -1079,8 +1099,96 @@ open class MessageHomeActivity :
             }
             return true
         }
+        if (id == R.id.plenty_filter) {
+            showPlentyFilter()
+            return true
+        }
 
         return super.onOptionsItemSelected(item)
+    }
+
+    override fun onCreateOptionsMenu(menu: android.view.Menu): Boolean {
+        val result = super.onCreateOptionsMenu(menu)
+        plentyHome?.prepareMenu(menu)
+        return result
+    }
+
+    override fun onPrepareOptionsMenu(menu: android.view.Menu): Boolean {
+        val result = super.onPrepareOptionsMenu(menu)
+        plentyHome?.prepareMenu(menu)
+        return result
+    }
+
+    // ------------------------------------------------------------------ Plenty Mail
+
+    override val shownAccountId: AccountId?
+        get() = if (search?.searchAllAccounts() == true) null else account?.id
+
+    override fun showAccount(accountId: AccountId) {
+        plentyClearFilter()
+        popPlentyBackStack()
+        openRealAccount(accountId)
+    }
+
+    override fun showFolder(accountId: AccountId, folderId: Long) {
+        plentyClearFilter()
+        popPlentyBackStack()
+        if (displayMode == DisplayMode.MESSAGE_VIEW) showMessageList()
+        openFolderImmediately(accountId, folderId)
+    }
+
+    override fun showUnified(role: FolderRole) {
+        plentyClearFilter()
+        popPlentyBackStack()
+        openUnifiedFolder(role)
+    }
+
+    override fun addAnAccount() = launchAddAccountScreen()
+
+    override fun searchMail() {
+        onSearchRequested()
+    }
+
+    private fun popPlentyBackStack() {
+        if (supportFragmentManager.backStackEntryCount > 0) {
+            supportFragmentManager.popBackStackImmediate(null, FragmentManager.POP_BACK_STACK_INCLUSIVE)
+        }
+    }
+
+    private fun plentyClearFilter() {
+        plentyBaseSearch = null
+        plentyFilter = 0
+    }
+
+    /** Filter: All, Unread, Starred or With attachments, on whatever folder or account is showing. */
+    private fun showPlentyFilter() {
+        val anchor = findViewById<View>(R.id.plenty_filter) ?: findViewById(R.id.toolbar)
+        val popup = androidx.appcompat.widget.PopupMenu(this, anchor)
+        val labels = listOf(R.string.pm_chip_all, R.string.pm_chip_unread, R.string.pm_chip_starred, R.string.pm_chip_attachments)
+        labels.forEachIndexed { i, label -> popup.menu.add(0, i, i, label).isCheckable = true }
+        popup.menu.setGroupCheckable(0, true, true)
+        popup.menu.findItem(plentyFilter)?.isChecked = true
+        popup.setOnMenuItemClickListener { item ->
+            applyPlentyFilter(item.itemId)
+            true
+        }
+        popup.show()
+    }
+
+    private fun applyPlentyFilter(which: Int) {
+        val base = plentyBaseSearch ?: search ?: return
+        if (which == plentyFilter) return
+        popPlentyBackStack()
+        val filtered = LocalMessageSearchSerializer.deserialize(LocalMessageSearchSerializer.serialize(base))
+        when (which) {
+            PLENTY_FILTER_UNREAD -> filtered.and(MessageSearchField.READ, "0", SearchAttribute.EQUALS)
+            PLENTY_FILTER_STARRED -> filtered.and(MessageSearchField.FLAGGED, "1", SearchAttribute.EQUALS)
+            PLENTY_FILTER_ATTACHMENTS -> filtered.and(MessageSearchField.ATTACHMENT_COUNT, "0", SearchAttribute.NOT_EQUALS)
+        }
+        plentyBaseSearch = if (which == 0) null else base
+        plentyFilter = which
+        performSearch(if (which == 0) base else filtered)
+        commitOpenFolderTransaction()
     }
 
     private fun isSearchViewCollapsed(): Boolean {
@@ -1375,6 +1483,7 @@ open class MessageHomeActivity :
         viewSwitcher!!.showFirstView()
 
         setDrawerLockState()
+        plentyHome?.onListShown()
 
         showDefaultTitleView()
 
@@ -1406,6 +1515,7 @@ open class MessageHomeActivity :
         if (isDrawerEnabled) {
             lockDrawer()
         }
+        plentyHome?.onMessageShown()
 
         showMessageTitleView()
     }
@@ -1441,9 +1551,20 @@ open class MessageHomeActivity :
     private fun lockDrawer() {
         navigationDrawer!!.lock()
         actionBar.setHomeAsUpIndicator(Icons.Outlined.ArrowBack)
+        plentyHome?.colour()
     }
 
     private fun unlockDrawer() {
+        val home = plentyHome
+        if (home != null) {
+            // Plenty Mail: Folders and Accounts are in the bottom bar, so the drawer stays shut; the top left is your
+            // account (the account sheet)
+            navigationDrawer!!.lock()
+            actionBar.setHomeAsUpIndicator(home.accountIcon())
+            actionBar.setHomeActionContentDescription(R.string.pm_switch_account)
+            home.colour()
+            return
+        }
         navigationDrawer!!.unlock()
         actionBar.setHomeAsUpIndicator(Icons.Outlined.Menu)
     }
@@ -1752,3 +1873,8 @@ open class MessageHomeActivity :
 private fun Intent.hasByteArrayExtra(name: String): Boolean {
     return getByteArrayExtra(name) != null
 }
+
+// Plenty Mail: the filters in the top bar's Filter menu (0 is All)
+private const val PLENTY_FILTER_UNREAD = 1
+private const val PLENTY_FILTER_STARRED = 2
+private const val PLENTY_FILTER_ATTACHMENTS = 3

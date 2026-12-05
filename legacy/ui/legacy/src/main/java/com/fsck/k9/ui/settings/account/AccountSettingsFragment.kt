@@ -123,6 +123,8 @@ class AccountSettingsFragment : PreferenceFragmentCompat(), ConfirmationDialogFr
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        // Plenty Mail: groups of settings on Plenty cards
+        org.plentysoftware.mail.ui.PlentyPreferences.list(this)
 
         val menuHost: MenuHost = requireActivity()
         menuHost.addMenuProvider(
