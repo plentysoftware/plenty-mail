@@ -65,6 +65,17 @@ abstract class BaseActivity(
 
         setLayoutDirection()
         listenForAppLanguageChanges()
+
+        // Plenty Mail: the top bar's icons in white (or black on a light bar), whoever put them there
+        if (themeType == ThemeType.DEFAULT) {
+            addMenuProvider(
+                object : androidx.core.view.MenuProvider {
+                    override fun onCreateMenu(menu: android.view.Menu, menuInflater: android.view.MenuInflater) = Unit
+                    override fun onMenuItemSelected(menuItem: android.view.MenuItem) = false
+                    override fun onPrepareMenu(menu: android.view.Menu) = PlentyBar.tint(this@BaseActivity, menu)
+                },
+            )
+        }
     }
 
     // On Android 12+ the layout direction doesn't seem to be updated when recreating the activity. This is a problem
@@ -110,12 +121,6 @@ abstract class BaseActivity(
         }
     }
 
-    override fun onPrepareOptionsMenu(menu: android.view.Menu): Boolean {
-        val result = super.onPrepareOptionsMenu(menu)
-        // Plenty Mail: the top bar's icons in white (or black on a light bar)
-        if (themeType == ThemeType.DEFAULT) PlentyBar.tint(this, menu)
-        return result
-    }
 
     private fun initializePushController() {
         pushController.init()
