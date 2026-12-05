@@ -1,0 +1,156 @@
+result=failure branch=dev commit=c6e998bb key=true password=true alias=true
+
+> Task :app-thunderbird:checkFossDebugDuplicateClasses FAILED
+BUILD FAILED in 7m
+
+---- last 120 lines ----
+> Task :app-thunderbird:mergeFossDebugAssets
+> Task :feature:launcher:compileDebugKotlin
+> Task :feature:launcher:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:launcher:bundleLibCompileToJarDebug
+> Task :app-thunderbird:compressFossDebugAssets
+> Task :feature:mail:message:list:internal:compileDebugKotlin
+> Task :feature:mail:message:list:internal:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:mail:message:list:internal:bundleLibCompileToJarDebug
+> Task :app-thunderbird:generateFossDebugGlobalSynthetics
+> Task :app-thunderbird:l8DexDesugarLibFossDebug
+> Task :app-thunderbird:desugarFossDebugFileDependencies
+> Task :app-composition:compressAndroidMainJavaRes
+> Task :core:common:compressAndroidMainJavaRes
+> Task :core:featureflag:compressAndroidMainJavaRes
+> Task :core:file:compressAndroidMainJavaRes
+> Task :core:validation:compressAndroidMainJavaRes
+> Task :feature:debug-settings:compressDebugJavaRes
+> Task :feature:launcher:compressDebugJavaRes
+> Task :legacy:core:compressDebugJavaRes
+> Task :legacy:crypto-openpgp:compressDebugJavaRes
+> Task :legacy:di:compressDebugJavaRes
+> Task :legacy:logging:compressAndroidMainJavaRes
+> Task :legacy:mailstore:compressDebugJavaRes
+> Task :legacy:message:compressDebugJavaRes
+> Task :legacy:storage:compressDebugJavaRes
+> Task :library:token-auto-complete:compressDebugJavaRes NO-SOURCE
+> Task :ui-utils:item-touch-helper:compressDebugJavaRes NO-SOURCE
+> Task :ui-utils:linear-layout-manager:compressDebugJavaRes NO-SOURCE
+> Task :ui-utils:toolbar-bottom-sheet:compressDebugJavaRes
+> Task :core:android:account:compressDebugJavaRes
+> Task :core:android:common:compressDebugJavaRes
+> Task :core:android:contact:compressDebugJavaRes
+> Task :core:android:network:compressDebugJavaRes
+> Task :core:android:permissions:compressDebugJavaRes
+> Task :core:android:webkit:compressDebugJavaRes
+> Task :core:architecture:api:compressAndroidMainJavaRes
+> Task :core:configstore:api:compressAndroidMainJavaRes
+> Task :core:configstore:impl-backend:compressAndroidMainJavaRes
+> Task :core:logging:api:compressAndroidMainJavaRes
+> Task :core:logging:internal:compressAndroidMainJavaRes
+> Task :core:preference:api:compressAndroidMainJavaRes
+> Task :core:preference:impl:compressAndroidMainJavaRes
+> Task :core:ui:account:compressDebugJavaRes
+> Task :core:ui:contract:compressAndroidMainJavaRes
+> Task :core:ui:navigation:compressAndroidMainJavaRes
+> Task :feature:account:api:compressAndroidMainJavaRes
+> Task :feature:account:common:compressDebugJavaRes
+> Task :feature:account:core:compressAndroidMainJavaRes
+> Task :feature:account:edit:compressDebugJavaRes
+> Task :feature:account:fake:compressAndroidMainJavaRes
+> Task :feature:account:internal:compressAndroidMainJavaRes
+> Task :feature:account:oauth:compressDebugJavaRes
+> Task :feature:account:setup:compressDebugJavaRes
+> Task :feature:changelog:api:compressAndroidMainJavaRes
+> Task :feature:changelog:internal:compressDebugJavaRes
+> Task :feature:funding:api:compressAndroidMainJavaRes
+> Task :feature:funding:noop:compressAndroidMainJavaRes
+> Task :feature:migration:provider:compressDebugJavaRes
+> Task :feature:notification:api:compressAndroidMainJavaRes
+> Task :feature:notification:impl:compressAndroidMainJavaRes
+> Task :feature:onboarding:main:compressDebugJavaRes
+> Task :feature:onboarding:permissions:compressDebugJavaRes
+> Task :feature:onboarding:welcome:compressDebugJavaRes
+> Task :feature:search:impl-legacy:compressAndroidMainJavaRes
+> Task :feature:settings:import:compressDebugJavaRes
+> Task :feature:thundermail:api:compressDebugJavaRes
+> Task :feature:thundermail:internal:compressDebugJavaRes
+> Task :legacy:ui:base:compressDebugJavaRes
+> Task :legacy:ui:folder:compressDebugJavaRes
+> Task :library:pii-safe:annotations:compressAndroidMainJavaRes
+> Task :plugins:openpgp-api-lib:openpgp-api:compressDebugJavaRes
+> Task :core:ui:animation:manager:compressDebugJavaRes
+> Task :core:ui:compose:common:compressDebugJavaRes
+> Task :core:ui:legacy:designsystem:compressDebugJavaRes
+> Task :core:ui:setting:api:compressAndroidMainJavaRes
+> Task :core:ui:setting:component:compressDebugJavaRes
+> Task :core:ui:setting:impl-dialog:compressDebugJavaRes
+> Task :core:ui:theme:api:compressAndroidMainJavaRes
+> Task :core:ui:theme:manager:compressDebugJavaRes
+> Task :feature:account:avatar:api:compressAndroidMainJavaRes
+> Task :feature:account:avatar:impl:compressDebugJavaRes
+> Task :feature:account:profile:api:compressAndroidMainJavaRes
+> Task :feature:account:server:certificate:compressDebugJavaRes
+> Task :feature:account:server:settings:compressDebugJavaRes
+> Task :feature:account:server:validation:compressDebugJavaRes
+> Task :feature:account:settings:api:compressDebugJavaRes
+> Task :feature:account:storage:api:compressAndroidMainJavaRes
+> Task :feature:account:storage:legacy:compressDebugJavaRes
+> Task :feature:mail:account:api:compressAndroidMainJavaRes
+> Task :feature:mail:folder:api:compressAndroidMainJavaRes
+> Task :feature:mail:message:api:compressAndroidMainJavaRes
+> Task :feature:migration:launcher:api:compressDebugJavaRes
+> Task :feature:navigation:drawer:api:compressDebugJavaRes
+> Task :feature:navigation:drawer:dropdown:compressDebugJavaRes
+> Task :feature:onboarding:migration:api:compressDebugJavaRes
+> Task :feature:onboarding:migration:thunderbird:compressDebugJavaRes
+> Task :core:ui:legacy:theme2:common:compressDebugJavaRes NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:compressDebugJavaRes NO-SOURCE
+> Task :feature:mail:message:composer:api:compressDebugJavaRes
+> Task :feature:mail:message:composer:internal:compressDebugJavaRes
+> Task :feature:mail:message:export:api:compressAndroidMainJavaRes
+> Task :feature:mail:message:export:impl-eml:compressAndroidMainJavaRes
+> Task :feature:mail:message:list:api:compressDebugJavaRes
+> Task :feature:mail:message:list:internal:compressDebugJavaRes
+> Task :feature:mail:message:reader:api:compressAndroidMainJavaRes
+> Task :feature:mail:message:reader:impl:compressAndroidMainJavaRes
+> Task :app-composition:bundleLibRuntimeToDirAndroidMain
+> Task :feature:notification:impl:bundleLibRuntimeToDirAndroidMain
+> Task :feature:launcher:bundleLibRuntimeToDirDebug
+> Task :feature:thundermail:internal:bundleLibRuntimeToDirDebug
+> Task :app-thunderbird:checkFossDebugDuplicateClasses FAILED
+
+> Task :legacy:ui:legacy:compileDebugKotlin
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796471800360.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app-thunderbird:checkFossDebugDuplicateClasses' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckDuplicatesRunnable
+   > Duplicate class android.support.v4.app.INotificationSideChannel found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.app.INotificationSideChannel$Stub found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.app.INotificationSideChannel$Stub$Proxy found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.IResultReceiver found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.IResultReceiver$Stub found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.IResultReceiver$Stub$Proxy found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.ResultReceiver found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.ResultReceiver$1 found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.ResultReceiver$MyResultReceiver found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     Duplicate class android.support.v4.os.ResultReceiver$MyRunnable found in modules core-1.19.1.aar -> core-1.19.1-runtime (androidx.core:core:1.19.1) and support-compat-25.3.0.aar -> support-compat-25.3.0-runtime (com.android.support:support-compat:25.3.0)
+     
+     Learn how to fix dependency resolution errors at https://d.android.com/r/tools/classpath-sync-errors
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 7m
+1405 actionable tasks: 1051 executed, 354 from cache
+Configuration cache entry stored.
