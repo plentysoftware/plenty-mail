@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Plenty Mail: step-by-step help for providers that need something done on their website first. -->
 <resources>
-    <string name="account_setup_plenty_guide_paste">Come back here and paste that password into the Password box above (spaces don\'t matter). Use it instead of your normal password.</string>
+    <string name="account_setup_plenty_guide_paste">Come back here, tap Next and paste that password into the Password box. Use it instead of your normal password (spaces don\'t matter).</string>
 
     <string name="account_setup_plenty_guide_gmail_title">Gmail needs an app password</string>
     <string name="account_setup_plenty_guide_gmail_1">Turn on 2-Step Verification for your Google account, if it isn\'t on already (Google account › Security).</string>
