@@ -1,9 +1,9 @@
-result=failure branch=dev commit=1a98e35b key=true password=true alias=true
+result=failure branch=dev commit=7acd9343 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 12m 37s
+BUILD SUCCESSFUL in 13m 39s
 BUILD SUCCESSFUL in 1m 37s
 > Task :app-thunderbird:lintVitalFossRelease FAILED
-BUILD FAILED in 8m 17s
+BUILD FAILED in 9m 7s
 
 ---- last 120 lines ----
 > Task :backend:pop3:generateLintVitalJvmMainLintModel
@@ -109,7 +109,7 @@ Lint found 1 error. First failure:
 
 1 error
 
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796474945130.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796476089875.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -153,6 +153,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 8m 17s
+BUILD FAILED in 9m 7s
 3458 actionable tasks: 2171 executed, 429 from cache, 858 up-to-date
 Configuration cache entry stored.
