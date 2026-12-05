@@ -1,6 +1,12 @@
 package app.k9mail.feature.account.common.ui
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
@@ -13,11 +19,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import net.thunderbird.components.ui.bolt.atom.text.TextDisplayMediumAutoResize
-import net.thunderbird.components.ui.bolt.template.ResponsiveWidthContainer
 import net.thunderbird.components.ui.bolt.theme.BoltTheme
 import org.jetbrains.compose.resources.painterResource
 
-private const val TITLE_ICON_SIZE_DP = 56
+private const val TITLE_ICON_SIZE_DP = 48
 
 /**
  * Onboarding header containing the application logo image and title text arranged horizontally.
@@ -33,22 +38,23 @@ fun AppTitleTopHeader(
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit = {},
 ) {
-    ResponsiveWidthContainer(
+    // Plenty Mail: the Plenty top bar: the app colour with rounded bottom corners, the icon and title in white
+    Column(
         modifier = Modifier
             .fillMaxWidth()
+            .clip(RoundedCornerShape(bottomStart = HEADER_CORNER_DP.dp, bottomEnd = HEADER_CORNER_DP.dp))
+            .background(BoltTheme.colors.primaryContainer)
+            .windowInsetsPadding(WindowInsets.statusBars)
             .padding(
-                top = BoltTheme.spacings.quadruple,
-                bottom = BoltTheme.spacings.default,
+                top = BoltTheme.spacings.double,
+                bottom = BoltTheme.spacings.triple,
+                start = BoltTheme.spacings.double,
+                end = BoltTheme.spacings.double,
             )
             .then(modifier),
-    ) { contentPadding ->
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(contentPadding)
-                .padding(horizontal = BoltTheme.spacings.double),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        run {
             Column(modifier = Modifier.wrapContentWidth()) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Image(
@@ -60,10 +66,12 @@ fun AppTitleTopHeader(
                         contentDescription = null,
                     )
 
-                    TextDisplayMediumAutoResize(text = title)
+                    TextDisplayMediumAutoResize(text = title, color = BoltTheme.colors.onPrimaryContainer)
                 }
                 content()
             }
         }
     }
 }
+
+private const val HEADER_CORNER_DP = 28

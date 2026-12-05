@@ -73,7 +73,8 @@ def main():
     shell(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1")
     time.sleep(4)
     typed = False
-    for _ in range(20):
+    typed_password = False
+    for _ in range(24):
         shot()
         root = dump()
         text = " ".join((n.get("text") or "") for n in nodes(root)).lower()
@@ -84,13 +85,25 @@ def main():
         if button is not None:
             tap(button)
             continue
-        field = next((n for n in nodes(root) if n.get("class", "").endswith("EditText")), None)
+        fields = [n for n in nodes(root) if n.get("class", "").endswith("EditText")]
+        field = fields[0] if fields else None
         if field is not None and not typed:
             tap(field)
             shell("input text demo@example.com")
             time.sleep(1)
             typed = True
             shell("input keyevent KEYCODE_BACK")  # the keyboard away, so Next is reachable
+            time.sleep(1)
+            continue
+        # the demo server takes any password
+        password = next((n for n in fields if "password" in " ".join((c.get("text") or "") for c in n.iter("node")).lower()
+                         or (n.get("password") == "true" and not (n.get("text") or "").strip(" •")) ), None)
+        if password is not None and not typed_password:
+            tap(password)
+            shell("input text demo1234")
+            time.sleep(1)
+            typed_password = True
+            shell("input keyevent KEYCODE_BACK")
             time.sleep(1)
             continue
         step = find(root, "Next", "Continue", "Done", "Finish", "Sign in", "Allow", "Don't allow", "Not now", "Skip", "OK")
