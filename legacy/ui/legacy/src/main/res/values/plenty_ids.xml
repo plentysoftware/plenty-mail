@@ -5,4 +5,5 @@
     <item name="plenty_top_bar" type="id" />
     <item name="plenty_bottom_bar" type="id" />
     <item name="plenty_folders_page" type="id" />
+    <item name="plenty_filter" type="id" />
 </resources>

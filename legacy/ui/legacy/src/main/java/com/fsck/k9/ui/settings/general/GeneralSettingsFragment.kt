@@ -81,6 +81,10 @@ class GeneralSettingsFragment : PreferenceFragmentCompat() {
         preferenceManager.preferenceDataStore = dataStore
         this.rootKey = rootKey
         setPreferencesFromResource(R.xml.general_settings, rootKey)
+        // Plenty Mail: light or dark is set in Make it yours, and the app is in English like every Plenty app, so
+        // these two live in Settings > Look and feel instead
+        findPreference<Preference>("theme")?.remove()
+        findPreference<Preference>("language")?.remove()
 
         findPreference<Preference>("notification_actions_settings")?.onPreferenceClickListener =
             Preference.OnPreferenceClickListener {
@@ -143,6 +147,8 @@ class GeneralSettingsFragment : PreferenceFragmentCompat() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        // Plenty Mail: groups of settings on Plenty cards
+        org.plentysoftware.mail.ui.PlentyPreferences.list(this)
         activity?.title = preferenceScreen.title
 
         val menuHost = requireActivity()
