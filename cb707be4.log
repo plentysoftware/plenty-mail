@@ -1,10 +1,9 @@
-result=success branch=dev commit=cb707be4 key=true password=true alias=true
+result=success branch=main commit=cb707be4 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 1m 24s
-BUILD SUCCESSFUL in 5m 48s
+BUILD SUCCESSFUL in 1m
+BUILD SUCCESSFUL in 4m 12s
 
 ---- last 120 lines ----
-> Task :feature:migration:qrcode:writeReleaseLintModelMetadata
 > Task :feature:onboarding:main:lintVitalAnalyzeRelease
 > Task :feature:onboarding:permissions:lintVitalAnalyzeRelease FROM-CACHE
 > Task :feature:onboarding:welcome:lintVitalAnalyzeRelease FROM-CACHE
@@ -15,11 +14,12 @@ BUILD SUCCESSFUL in 5m 48s
 > Task :feature:thundermail:api:lintVitalAnalyzeRelease FROM-CACHE
 > Task :feature:thundermail:internal:lintVitalAnalyzeRelease FROM-CACHE
 > Task :feature:migration:qrcode:lintVitalAnalyzeRelease
+> Task :app-thunderbird:minifyFossReleaseWithR8
 > Task :feature:widget:message-list:lintVitalAnalyzeRelease
 > Task :feature:widget:message-list-glance:writeReleaseLintModelMetadata
-> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
-> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
 > Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
+> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
+> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
 > Task :legacy:ui:base:lintVitalAnalyzeRelease FROM-CACHE
 > Task :legacy:ui:folder:lintVitalAnalyzeRelease FROM-CACHE
 > Task :feature:widget:unread:lintVitalAnalyzeRelease
@@ -149,8 +149,8 @@ BUILD SUCCESSFUL in 5m 48s
 > Task :app-thunderbird:packageFossRelease
 > Task :app-thunderbird:assembleFossRelease
 > Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796434980090.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796435500940.json
 
-BUILD SUCCESSFUL in 5m 48s
+BUILD SUCCESSFUL in 4m 12s
 3426 actionable tasks: 1757 executed, 836 from cache, 833 up-to-date
 Configuration cache entry stored.
