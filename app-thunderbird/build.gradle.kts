@@ -243,6 +243,9 @@ dependencies {
 
     implementation(projects.core.featureflag)
 
+    // Plenty Mail: the first-open screens, settings, Plenty Connect and the rest of Plenty Apps' shared code
+    implementation(libs.fossify.commons)
+
     implementation(projects.feature.account.settings.impl)
     implementation(projects.feature.mail.message.list.api)
     implementation(projects.feature.mail.message.list.internal)
