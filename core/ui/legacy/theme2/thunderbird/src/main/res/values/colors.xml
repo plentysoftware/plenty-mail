@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Light Theme -->
-    <color name="lightPrimary">#006590</color>
+    <!-- Plenty Mail: buttons, switches and checkboxes in Mail's gold accent (a deeper gold on light pages, so
+         gold text still reads), like every Plenty app -->
+    <color name="lightPrimary">#9A6A00</color>
     <color name="lightOnPrimary">#FFFFFF</color>
     <color name="lightPrimaryContainer">#0B6E99</color>
     <color name="lightOnPrimaryContainer">#FFFFFF</color>
@@ -56,8 +58,8 @@
     <color name="lightOnTertiaryFixedVariant">#3D4852</color>
 
     <!-- Dark Theme -->
-    <color name="darkPrimary">#A2CCEB</color>
-    <color name="darkOnPrimary">#00344E</color>
+    <color name="darkPrimary">#F5B82E</color>
+    <color name="darkOnPrimary">#1F1600</color>
     <color name="darkPrimaryContainer">#004C6E</color>
     <color name="darkOnPrimaryContainer">#CCE6FB</color>
 
