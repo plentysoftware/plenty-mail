@@ -80,6 +80,9 @@ dependencies {
     implementation(libs.glide)
     annotationProcessor(libs.glide.compiler)
 
+    // Plenty Mail: the Plenty look (top and bottom bars, settings rows) from Plenty Apps' shared code
+    implementation(libs.fossify.commons)
+
     testImplementation(projects.core.android.account.fake)
     testImplementation(projects.feature.account.fake)
 
