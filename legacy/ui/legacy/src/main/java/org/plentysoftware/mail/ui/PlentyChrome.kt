@@ -49,6 +49,32 @@ object PlentyChrome {
         fab.setImageResource(com.fsck.k9.ui.R.drawable.pm_ic_compose)
     }
 
+    /** Messages as cards, like the mockups: a gap between them, rounded corners, the page colour around them. */
+    fun messageCards(list: androidx.recyclerview.widget.RecyclerView) {
+        val c = list.context
+        list.setBackgroundColor(c.getProperBackgroundColor())
+        list.clipToPadding = false
+        val side = org.plentysoftware.ui.PlentyUi.dp(c, CARD_SIDE)
+        list.setPadding(side, org.plentysoftware.ui.PlentyUi.dp(c, CARD_GAP * 2), side, list.paddingBottom)
+        val radius = org.plentysoftware.ui.PlentyUi.dp(c, CARD_RADIUS).toFloat()
+        val rounded = object : android.view.ViewOutlineProvider() {
+            override fun getOutline(view: View, outline: android.graphics.Outline) {
+                outline.setRoundRect(0, 0, view.width, view.height, radius)
+            }
+        }
+        list.addItemDecoration(object : androidx.recyclerview.widget.RecyclerView.ItemDecoration() {
+            override fun getItemOffsets(outRect: android.graphics.Rect, view: View, parent: androidx.recyclerview.widget.RecyclerView, state: androidx.recyclerview.widget.RecyclerView.State) {
+                outRect.bottom = org.plentysoftware.ui.PlentyUi.dp(c, CARD_GAP)
+                view.outlineProvider = rounded
+                view.clipToOutline = true
+                if (view.background == null) view.setBackgroundColor(org.plentysoftware.ui.PlentyUi.cardColor(c))
+            }
+        })
+    }
+
     private const val LIGHT_BAR = 0.4
     private const val FAB_CORNER = 18
+    private const val CARD_SIDE = 12
+    private const val CARD_GAP = 6
+    private const val CARD_RADIUS = 16
 }
