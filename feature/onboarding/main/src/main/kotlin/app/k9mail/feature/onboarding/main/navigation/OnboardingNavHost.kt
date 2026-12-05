@@ -64,7 +64,8 @@ fun OnboardingNavHost(
     ) {
         composable(route = NESTED_NAVIGATION_ROUTE_WELCOME) {
             WelcomeScreen(
-                onStartClick = { onFinish(OnboardingRoute.ThundermailAddAccount) },
+                // Plenty Mail: straight to adding an email account (no Thundermail choice first)
+                onStartClick = { navController.navigateToAccountSetup() },
                 onImportClick = { navController.navigateToSettingsImport() },
                 appNameProvider = koinInject(),
             )
