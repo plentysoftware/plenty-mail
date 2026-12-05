@@ -5,12 +5,6 @@ import android.content.res.Configuration
 import androidx.annotation.StyleRes
 import androidx.appcompat.app.AppCompatDelegate
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.launchIn
-import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.flow.onEach
-import kotlinx.coroutines.plus
 import net.thunderbird.core.preference.AppTheme
 import net.thunderbird.core.preference.GeneralSettings
 import net.thunderbird.core.preference.GeneralSettingsManager
@@ -31,11 +25,26 @@ class ThemeManager(
         get() = generalSettingsManager.getConfig()
 
     override val appTheme: Theme
-        get() = when (generalSettings.display.coreSettings.appTheme) {
+        get() = when (plentyAppTheme()) {
             AppTheme.LIGHT -> Theme.LIGHT
             AppTheme.DARK -> Theme.DARK
             AppTheme.FOLLOW_SYSTEM -> getSystemTheme()
         }
+
+    // Plenty Mail: light or dark comes from Make it yours (Settings > Look and feel), the same place as in every
+    // Plenty app. It's kept in the shared code's "Prefs" file under plenty_theme_mode: 0 follow the phone, 1 light,
+    // 2 dark.
+    private val plentyPrefs by lazy { context.getSharedPreferences(PLENTY_PREFS, Context.MODE_PRIVATE) }
+
+    private fun plentyAppTheme(): AppTheme = when (plentyPrefs.getInt(PLENTY_THEME_MODE, 0)) {
+        1 -> AppTheme.LIGHT
+        2 -> AppTheme.DARK
+        else -> AppTheme.FOLLOW_SYSTEM
+    }
+
+    private val plentyListener = android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+        if (key == PLENTY_THEME_MODE) updateAppTheme(plentyAppTheme())
+    }
 
     override val messageViewTheme: Theme
         get() = resolveTheme(generalSettings.display.coreSettings.messageViewTheme)
@@ -61,13 +70,8 @@ class ThemeManager(
     override val translucentDialogThemeResourceId: Int = themeProvider.translucentDialogThemeResourceId
 
     fun init() {
-        generalSettingsManager.getSettingsFlow()
-            .map { it.display.coreSettings.appTheme }
-            .distinctUntilChanged()
-            .onEach {
-                updateAppTheme(it)
-            }
-            .launchIn(appCoroutineScope + Dispatchers.Main.immediate)
+        updateAppTheme(plentyAppTheme())
+        plentyPrefs.registerOnSharedPreferenceChangeListener(plentyListener)
     }
 
     private fun updateAppTheme(appTheme: AppTheme) {
@@ -121,5 +125,10 @@ class ThemeManager(
             Configuration.UI_MODE_NIGHT_YES -> Theme.DARK
             else -> Theme.LIGHT
         }
+    }
+
+    private companion object {
+        const val PLENTY_PREFS = "Prefs"
+        const val PLENTY_THEME_MODE = "plenty_theme_mode"
     }
 }
