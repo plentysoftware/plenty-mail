@@ -41,6 +41,7 @@ class FirstAccountActivity : BaseSimpleActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        open.add(java.lang.ref.WeakReference(this))
         root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
@@ -215,7 +216,20 @@ class FirstAccountActivity : BaseSimpleActivity() {
         setOnClickListener { onClick() }
     }
 
+    override fun onDestroy() {
+        open.removeAll { it.get() == null || it.get() === this }
+        super.onDestroy()
+    }
+
     companion object {
+        private val open = java.util.concurrent.CopyOnWriteArrayList<java.lang.ref.WeakReference<FirstAccountActivity>>()
+
+        /** The mail is showing: this screen's job is done. */
+        fun finishAll() {
+            open.forEach { it.get()?.finish() }
+            open.clear()
+        }
+
         private const val LIGHT_PAGE = 0.5
         private const val DIVIDER = 0.88f
         private const val BUTTON_TEXT = 17f
