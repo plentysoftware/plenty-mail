@@ -56,11 +56,25 @@ def find(root, *texts):
     return None
 
 
+SHOTS = os.path.join(os.getcwd(), "out", "shots")
+shots = 0
+
+
+def shot():
+    """A screenshot of each step of adding the account (the setup screens aren't in the screen check otherwise)."""
+    global shots
+    shots += 1
+    os.makedirs(SHOTS, exist_ok=True)
+    with open(os.path.join(SHOTS, f"900-seed-step-{shots:02d}.png"), "wb") as f:
+        f.write(subprocess.run(["adb", "exec-out", "screencap", "-p"], capture_output=True, timeout=60).stdout)
+
+
 def main():
     shell(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1")
     time.sleep(4)
     typed = False
     for _ in range(20):
+        shot()
         root = dump()
         text = " ".join((n.get("text") or "") for n in nodes(root)).lower()
         if "search mail" in text or ("folders" in text and "accounts" in text and "settings" in text):
