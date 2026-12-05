@@ -106,7 +106,15 @@ abstract class BaseActivity(
         }
         if (themeType == ThemeType.DEFAULT) {
             maybeLaunchAppUnlockActivity(PLENTY_APP_UNLOCK)
+            PlentyBar.style(this)
         }
+    }
+
+    override fun onPrepareOptionsMenu(menu: android.view.Menu): Boolean {
+        val result = super.onPrepareOptionsMenu(menu)
+        // Plenty Mail: the top bar's icons in white (or black on a light bar)
+        if (themeType == ThemeType.DEFAULT) PlentyBar.tint(this, menu)
+        return result
     }
 
     private fun initializePushController() {

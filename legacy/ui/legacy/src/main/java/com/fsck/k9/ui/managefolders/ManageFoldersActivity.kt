@@ -14,12 +14,6 @@ import net.thunderbird.feature.account.AccountId
 class ManageFoldersActivity : BaseActivity() {
     private lateinit var navController: NavController
 
-    override fun onResume() {
-        super.onResume()
-        // Plenty Mail: the Plenty top bar
-        org.plentysoftware.mail.ui.PlentyPreferences.bar(this)
-    }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setLayout(R.layout.activity_manage_folders)
