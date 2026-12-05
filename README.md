@@ -34,6 +34,12 @@
 </p>
 
 
+<p align="center">
+  <img src="https://apps.plentysoftware.org/mail/shots/1.webp" width="200" alt="Plenty Mail: main screen">
+  <img src="https://apps.plentysoftware.org/mail/shots/2.webp" width="200" alt="Plenty Mail: Setting up a Gmail account">
+  <img src="https://apps.plentysoftware.org/mail/shots/3.webp" width="200" alt="Plenty Mail: main screen, dark">
+</p>
+
 Plenty Mail is Thunderbird for Android with the Plenty look: every Thunderbird feature, for every email account you have. It never signs up with Google or Microsoft, so nothing goes through them that doesn't have to, and setup shows you step by step what to do for the providers that make it harder.
 
 > **Testing.** Plenty Mail is in testing (versions 0.x; the badge above shows the newest). It works, but expect rough edges, and back up anything important. Releases marked "(testing)" may not have been tried on a phone yet.
