@@ -31,6 +31,8 @@
     <string name="pm_account_reading">Reading mail</string>
     <string name="pm_account_fetching">Incoming server</string>
     <string name="pm_account_sending">Outgoing server</string>
+    <string name="pm_account_fetching_mail">Fetching mail</string>
+    <string name="pm_account_sending_mail">Sending mail</string>
     <string name="pm_account_composition">Writing messages</string>
     <string name="pm_account_identities">Identities and signatures</string>
     <string name="pm_account_sync">Sync and notifications</string>

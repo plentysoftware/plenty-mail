@@ -35,6 +35,20 @@
 
         <!-- Plenty Mail -->
         <activity
+            android:name="org.plentysoftware.mail.FirstAccountActivity"
+            android:exported="false"
+            />
+        <activity
+            android:name="org.plentysoftware.mail.MailSettingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            />
+        <activity
+            android:name="org.plentysoftware.mail.MailRestoreActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            />
+        <activity
             android:name="org.plentysoftware.mail.ui.PlentyHostActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"

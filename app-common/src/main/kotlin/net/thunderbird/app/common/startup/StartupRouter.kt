@@ -1,9 +1,6 @@
 package net.thunderbird.app.common.startup
 
 import android.app.Activity
-import app.k9mail.feature.launcher.FeatureLauncherActivity
-import app.k9mail.feature.launcher.FeatureLauncherTarget
-import com.fsck.k9.activity.MessageHomeActivity
 import net.thunderbird.core.android.account.LegacyAccount
 import net.thunderbird.core.android.account.LegacyAccountManager
 import net.thunderbird.feature.account.settings.api.BackgroundAccountRemover
@@ -20,12 +17,8 @@ class DefaultStartupRouter(
         val accounts = accountManager.findAll()
         deleteIncompleteAccounts(accounts)
 
-        val hasAccountSetup = accounts.any { it.isFinishedSetup }
-        if (!hasAccountSetup) {
-            FeatureLauncherActivity.launch(activity, FeatureLauncherTarget.Onboarding)
-        } else {
-            MessageHomeActivity.launch(activity)
-        }
+        // Plenty Mail: the Plenty welcome (once), then "Set up your first account" until there's one, then the mail
+        org.plentysoftware.mail.PlentyMail.route(activity)
     }
 
     private fun deleteIncompleteAccounts(accounts: List<LegacyAccount>) {

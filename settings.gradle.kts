@@ -48,9 +48,9 @@ dependencyResolutionManagement {
                 includeGroup("com.github.ByteHamster")
                 includeGroup("com.github.cketti")
                 // Plenty Apps' shared code (Fossify Commons)
-                includeGroup("com.github.aritraroy")
-                includeGroup("com.github.tibbi")
-                includeGroup("com.github.naveensingh")
+                includeGroupAndSubgroups("com.github.aritraroy")
+                includeGroupAndSubgroups("com.github.tibbi")
+                includeGroupAndSubgroups("com.github.naveensingh")
             }
         }
         maven(url = "https://central.sonatype.com/repository/maven-snapshots/") {
