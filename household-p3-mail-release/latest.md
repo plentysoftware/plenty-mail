@@ -1,19 +1,48 @@
 # household-p3-mail-release: success
 
-- commit: 2a78ce72801d8922dc5ac82ea003bca329f20909
+- commit: d959814489deecaa61f93d4c7a5b7150bb1f8f85
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47656714131
-- time: 2026-12-06T16:08:36Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47693807397
+- time: 2026-12-06T21:18:27Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:436:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+
+> Task :plenty-apps:commons:compileReleaseJavaWithJavac
+> Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
+> Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
+> Task :plenty-apps:commons:compressReleaseJavaRes
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
+
+> Task :app:compileFossReleaseKotlin
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+
+> Task :app:compileFossReleaseJavaWithJavac
+> Task :app:mergeFossReleaseGeneratedProguardFiles
+> Task :app:compressFossReleaseJavaRes
+> Task :app:mergeFossReleaseJavaResource
+> Task :app:expandFossReleaseArtProfileWildcards
+> Task :app:minifyFossReleaseWithR8
+> Task :app:compileFossReleaseArtProfile
+> Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796571225005.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796590202941.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -23,7 +52,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 26s
+BUILD SUCCESSFUL in 4m 23s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -85,49 +114,20 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
-- Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
-- Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **crashed**
 - Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 - Settings > Backups > Scan from Thunderbird on your computer > OK: **crashed**
-- Settings > Backups > About Scan from Thunderbird on your computer: opened a dialog
-- Settings > Backups > Export settings: opened a new screen
-- Settings > Backups > Export settings > General settings: **nothing happened**
-- Settings > Backups > Export settings > Export: **nothing happened**
-- Settings > Backups > About Export settings: opened a dialog
-- Settings > Accounts: opened a new screen
-- Settings > Accounts > Add an account: opened a new screen
-- Settings > Accounts > Add an account > Next: changed something on the page
-- Settings > Display: opened a new screen
-- Settings > Display > Search: changed something on the page
-- Settings > Display > Fixed message theme: changed something on the page
-- Settings > Display > Message view theme: changed something on the page
-- Settings > Display > Composer theme: changed something on the page
-- Settings > Display > Animation: changed something on the page
-- Settings > Display > Expand Folders: changed something on the page
-- Settings > Display > Show Unified Inbox: changed something on the page
-- Settings > Display > Show starred count: changed something on the page
-- Settings > Display > Density: changed something on the page
-- Settings > Interaction: opened a new screen
-- Settings > Interaction > Search: changed something on the page
-- Settings > Interaction > Volume key navigation: changed something on the page
-- Settings > Interaction > After deleting or moving a message: changed something on the page
-- Settings > Interaction > After marking a message as unread: changed something on the page
-- Settings > Interaction > Confirm actions: changed something on the page
-- Settings > Interaction > Swipe actions: changed something on the page
-- Settings > Swipe actions: opened a new screen
-- Settings > Swipe actions > Search: opened a new screen
-- Settings > Swipe actions > Search > Collapse: opened a new screen
-- Settings > Swipe actions > Search > Show password: changed something on the page
-- Settings > Swipe actions > Search > Auto-detect IMAP namespace: **nothing happened**
-- Settings > Swipe actions > Search > Use compression: **nothing happened**
-- Settings > Swipe actions > Search > Send client information: **nothing happened**
-- Settings > Swipe actions > Search > Next: changed something on the page
+- Settings > Backups > Show password: changed something on the page
+- Settings > Backups > Auto-detect IMAP namespace: **nothing happened**
+- Settings > Backups > Use compression: **nothing happened**
+- Settings > Backups > Send client information: **nothing happened**
+- Settings > Backups > Next: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:hIJdVHYrHSfC34e62KRzWOZn_dwIysG2351yXUzDE53JzFEIMHUwzm0sY5HzKFnVdFvwh6qA", "dev_ojNlV4Jv.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:hIJdVHYrHSfC34e62KRzWOZn_dwIysG2351yXUzDE53JzFEIMHUwzm0sY5HzKFnVdFvwh6qA", "dev_ojNlV4Jv.", "removed", "dev_KXZM-6Yx0nFo"], ["s1:hIJdVHYrHSfC34e62KRzWOZn_dwIysG2351yXUzDE53JzFEIMHUwzm0sY5HzKFnVdFvwh6qA", "dev_KXZM-6Yx.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:hIJdVHYrHSfC34e62KRzWOZn_dwIysG2351yXUzDE53JzFEIMHUwzm0sY5HzKFnVdFvwh6qA", "dev_ojNlV4Jv.", "removed", "dev_KXZM-6Yx0nFo"], ["s1:hIJdVHYrHSfC34e62KRzWOZn_dwIysG2351yXUzDE53JzFEIMHUwzm0sY5HzKFnVdFvwh6qA", "dev_KXZM-6Yx.", "on", null]], "records": {}}
-10 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "removed", "dev_hzLOBLJgEAPa"], ["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_hzLOBLJg.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "removed", "dev_hzLOBLJgEAPa"], ["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_hzLOBLJg.", "on", null]], "records": {}}
+7 problems
 ```
