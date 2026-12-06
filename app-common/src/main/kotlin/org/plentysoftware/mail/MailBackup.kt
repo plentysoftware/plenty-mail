@@ -158,7 +158,9 @@ object MailBackup {
             val record = seal(key, salt, p.getInt(P_ITER, ITERATIONS), payload, Connect.deviceName(), accountCount())
             val result = ConnectPush(app, client).push(KIND, mapOf(RECORD to record), "private")
             // the server turned it down (it's sent again next time): not counted as backed up
-            if (result.failed > 0) return app.getString(R.string.pm_backup_refused)
+            // with the server's reason when it gave one (your space is full, say)
+            if (result.failed > 0) return result.problems.firstOrNull()?.let { app.getString(R.string.pm_backup_refused_why, it.words) }
+                ?: app.getString(R.string.pm_backup_refused)
             val at = System.currentTimeMillis()
             p.edit().putString(P_HASH, hash).putLong(P_AT, at).apply()
             Connect.setLastSync(app, at)
