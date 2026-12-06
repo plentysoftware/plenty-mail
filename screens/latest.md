@@ -1,127 +1,127 @@
 # screens: success
 
-- commit: 09fec170fb8c998a9b84ad5903ee81da3b1222a1
+- commit: 07ea5c336f581c65408ad36bbe2e35d8d3fa0718
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47538651863
-- time: 2026-12-05T16:40:07Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47641525665
+- time: 2026-12-06T12:03:57Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-
-## light
-
-- test data from tools/screens_seed.sh: added
-- light: tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen or dialog
-- Settings > Display: opened a new screen or dialog
-- Settings > Display > Search: opened a new screen or dialog
-- Settings > Display > Fixed message theme: opened a new screen or dialog
-- Settings > Display > Message view theme: opened a new screen or dialog
-- Settings > Display > Composer theme: opened a new screen or dialog
-- Settings > Display > Animation: opened a new screen or dialog
-- Settings > Display > Expand Folders: **nothing happened**
-- Settings > Display > Show Unified Inbox: **nothing happened**
-- Settings > Display > Show starred count: **nothing happened**
-- Settings > Display > Density: opened a new screen or dialog
-- Settings > Display > Use system default: opened a new screen or dialog
-- Settings > Display > Preview lines: opened a new screen or dialog
-- Settings > Display > Date/Time Format: opened a new screen or dialog
-- Settings > Display > Show stars: **nothing happened**
-- Settings > Display > Show correspondent names: **nothing happened**
-- Settings > Display > Correspondent above subject: **nothing happened**
-- Settings > Display > Show contact names: **nothing happened**
-- Settings > Display > Colorize contacts: **nothing happened**
-- Settings > Display > Contact name color: **nothing happened**
-- Settings > Display > Show contact pictures: **nothing happened**
-- Settings > Display > Show correspondent names rather than their email addresses: **nothing happened**
-- Settings > Display > Colorize contact pictures: **nothing happened**
-- Settings > Display > Change colour when read: **nothing happened**
-- Settings > Display > Threaded view: **nothing happened**
-- Settings > Display > Show floating compose button: **nothing happened**
-- Settings > Display > Show split-screen: opened a new screen or dialog
-- Settings > Display > Fixed-width fonts: **nothing happened**
-- Settings > Display > Visible message actions: opened a new screen or dialog
-- Settings > Display > Auto-fit messages: **nothing happened**
-- Settings > Display > Body Content-Type: opened a new screen or dialog
-- Settings > Interaction: opened a new screen or dialog
-- Settings > Interaction > Search: opened a new screen or dialog
-- Settings > Interaction > Volume key navigation: opened a new screen or dialog
-- Settings > Interaction > After deleting or moving a message: opened a new screen or dialog
-- Settings > Interaction > After marking a message as unread: opened a new screen or dialog
-- Settings > Interaction > Confirm actions: opened a new screen or dialog
-- Settings > Interaction > Swipe actions: opened a new screen or dialog
-- Settings > Swipe actions: opened a new screen or dialog
-- Settings > Swipe actions > Search: opened a new screen or dialog
-- Settings > Swipe actions > Right swipe: opened a new screen or dialog
-- Settings > Swipe actions > Left swipe: opened a new screen or dialog
-- Settings > Background sync: opened a new screen or dialog
-- Settings > Background sync > Search: opened a new screen or dialog
-- Settings > Background sync > Background sync: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Notifications > Mail notifications: opened a new screen or dialog
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
+- Settings > Notifications > About Notification settings: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
+- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Notifications: opened a new screen or dialog
+- Settings > Permissions > Contacts, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Contacts: opened a new screen or dialog
+- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Camera: opened a new screen or dialog
+- Settings > Permissions > Alarms and reminders, Not allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Alarms and reminders: opened a new screen or dialog
+- Settings > Permissions > App permissions: opened another app (com.android.settings)
+- Settings > Permissions > About App permissions: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
+- Settings > Make it yours > About Style: opened a new screen or dialog
+- Settings > Make it yours > True black in dark mode: changed something on the page
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
+- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
+- Settings > Make it yours > About Use the Plenty Apps colours: opened a new screen or dialog
+- Settings > Make it yours > Accent colour, Yellow #F5B82E: opened a new screen or dialog
+- Settings > Make it yours > About Accent colour: opened a new screen or dialog
+- Settings > Make it yours > Theme colour, Blue #0B6E99: opened a new screen or dialog
+- Settings > Make it yours > About Theme colour: opened a new screen or dialog
+- Settings > Make it yours > Corners, Round: opened a new screen or dialog
+- Settings > Make it yours > About Corners: opened a new screen or dialog
+- Settings > Make it yours > Spacing, Normal: opened a new screen or dialog
+- Settings > Make it yours > About Spacing: opened a new screen or dialog
+- Settings > Make it yours > Names under the tabs, Always: opened a new screen or dialog
+- Settings > Make it yours > About Names under the tabs: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
+- Settings > Accessibility > Bold text: changed something on the page
+- Settings > Accessibility > About Bold text: opened a new screen or dialog
+- Settings > Accessibility > High contrast: changed something on the page
+- Settings > Accessibility > About High contrast: opened a new screen or dialog
+- Settings > Accessibility > Easier reading spacing: changed something on the page
+- Settings > Accessibility > About Easier reading spacing: opened a new screen or dialog
+- Settings > Accessibility > Show ticks on switches: changed something on the page
+- Settings > Accessibility > About Show ticks on switches: opened a new screen or dialog
+- Settings > Accessibility > Bigger buttons: changed something on the page
+- Settings > Accessibility > About Bigger buttons: opened a new screen or dialog
+- Settings > Accessibility > No swiping: changed something on the page
+- Settings > Accessibility > About No swiping: opened a new screen or dialog
+- Settings > Accessibility > Less motion: changed something on the page
+- Settings > Accessibility > About Less motion: opened a new screen or dialog
+- Settings > Accessibility > Messages stay longer: changed something on the page
+- Settings > Accessibility > About Messages stay longer: opened a new screen or dialog
+- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Mail notifications: opened a new screen or dialog
-- Settings > Mail notifications > Search: opened a new screen or dialog
-- Settings > Mail notifications > Quiet Time: opened a new screen or dialog
-- Settings > Mail notifications > Disable notifications: **nothing happened**
-- Settings > Mail notifications > Quiet Time starts: **nothing happened**
-- Settings > Mail notifications > Quiet Time ends: **nothing happened**
-- Settings > Mail notifications > Lock Screen Notifications: opened a new screen or dialog
-- Settings > Mail notifications > Notification actions: opened a new screen or dialog
-- Settings > Mail notifications > Show contact pictures in notifications: **nothing happened**
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Back up accounts and settings: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
-- Settings > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
-- Settings > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer > Make it yours: **crashed**
-- Settings > Light or dark, Follow phone: opened a new screen or dialog
-- Settings > About Light or dark: opened a new screen or dialog
-- Settings > Style, Plenty: opened a new screen or dialog
-- Settings > About Style: opened a new screen or dialog
-- Settings > True black in dark mode: changed something on the page
-- Settings > About True black in dark mode: opened a new screen or dialog
-- Settings > Use the Plenty Apps colours: opened a new screen or dialog
-- Settings > About Export settings: opened a new screen or dialog
+- Settings > Language and region > Language, English: opened a new screen or dialog
+- Settings > Language and region > About Language: opened a new screen or dialog
+- Settings > Language and region > Region, As the phone: United States: opened a new screen or dialog
+- Settings > Language and region > About Region: opened a new screen or dialog
+- Settings > Language and region > Format: opened a new screen or dialog
+- Settings > Format: opened a new screen or dialog
+- Settings > Format > Units, Region default: Imperial: opened a new screen or dialog
+- Settings > Format > About Units: opened a new screen or dialog
+- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a new screen or dialog
+- Settings > Format > About Temperature: opened a new screen or dialog
+- Settings > Format > Currency, Region default: US Dollar (USD): opened a new screen or dialog
+- Settings > Format > About Currency: opened a new screen or dialog
+- Settings > Format > Date format, Region default: 12/06/2026: opened a new screen or dialog
+- Settings > Format > About Date format: opened a new screen or dialog
+- Settings > Format > Time format, Region default: 12-hour: opened a new screen or dialog
+- Settings > Format > About Time format: opened a new screen or dialog
+- Settings > Format > First day of the week, Region default: Sunday: opened a new screen or dialog
+- Settings > Format > About First day of the week: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security > App lock, Off: opened a new screen or dialog
+- Settings > Privacy and security > About App lock: opened a new screen or dialog
+- Settings > Privacy and security > Hide from screenshots: changed something on the page
+- Settings > Privacy and security > About Hide from screenshots: opened a new screen or dialog
+- Settings > Privacy and security > Mail privacy: opened a new screen or dialog
+- Settings > Privacy and security > End-to-end encryption: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
+- Settings > Advanced > Logs and debugging: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
+- Settings > About > Thunderbird's own About page: opened a new screen or dialog
+- Settings > About > About Thunderbird's own About page: opened a new screen or dialog
+- Settings > About > Version, 0.20.0-SNAPSHOT (6): **nothing happened**
+- Settings > About > About Version: opened a new screen or dialog
+- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
+- Settings > About > What's new: opened another app (com.android.chrome)
+- Settings > About > Fossify: opened another app (com.android.chrome)
+- Settings > About > About Fossify: opened a new screen or dialog
+- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
+- Settings > About > K-9 Mail: opened another app (com.android.chrome)
 
 ## dark (true black)
 
 - test data from tools/screens_seed.sh: added
 - dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Backups: opened a new screen or dialog
+- Settings > Accounts: opened a new screen or dialog
 - Settings > Display: opened a new screen or dialog
 - Settings > Interaction: opened a new screen or dialog
 - Settings > Swipe actions: opened a new screen or dialog
 - Settings > Background sync: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Mail notifications: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Back up accounts and settings: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > About Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > Export settings: opened a new screen or dialog
-- Settings > About Export settings: opened a new screen or dialog
+- Settings > Format: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-24 problems
+17 problems
 ```
