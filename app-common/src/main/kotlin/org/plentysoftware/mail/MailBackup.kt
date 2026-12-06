@@ -156,7 +156,9 @@ object MailBackup {
             }
             val salt = b64(p.getString(P_SALT, null) ?: return app.getString(R.string.pm_backup_need_passphrase))
             val record = seal(key, salt, p.getInt(P_ITER, ITERATIONS), payload, Connect.deviceName(), accountCount())
-            ConnectPush(app, client).push(KIND, mapOf(RECORD to record), "private")
+            val result = ConnectPush(app, client).push(KIND, mapOf(RECORD to record), "private")
+            // the server turned it down (it's sent again next time): not counted as backed up
+            if (result.failed > 0) return app.getString(R.string.pm_backup_refused)
             val at = System.currentTimeMillis()
             p.edit().putString(P_HASH, hash).putLong(P_AT, at).apply()
             Connect.setLastSync(app, at)
@@ -165,6 +167,59 @@ object MailBackup {
             key.fill(0)
         }
     }
+
+    // ------------------------------------------------------------------ your other phone (Other ways to sync)
+
+    /**
+     * This phone's backup, locked, for Other ways to sync (your other phone, a shared folder): the same record as the
+     * Plenty Connect backup, never the settings themselves. Null until a passphrase is set. Locked again only when the
+     * settings (or the passphrase) changed, so an unchanged backup isn't sent again. Call from a background thread.
+     */
+    fun sealedForPeers(context: Context): JsonObject? {
+        val app = context.applicationContext
+        val p = prefs(app)
+        val saltText = p.getString(P_SALT, null) ?: return null
+        val key = storedKey(app) ?: return null
+        try {
+            val payload = payload(app)
+            val hash = ConnectProtocol.b64u(ConnectProtocol.sha256(payload + saltText.toByteArray(Charsets.UTF_8)))
+            if (hash == p.getString(P_PEER_HASH, null)) {
+                p.getString(P_PEER_SEALED, null)?.let { cached ->
+                    try {
+                        return kotlinx.serialization.json.Json.parseToJsonElement(cached).jsonObject
+                    } catch (_: Exception) {
+                        // locked again below
+                    }
+                }
+            }
+            val record = seal(key, b64(saltText), p.getInt(P_ITER, ITERATIONS), payload, Connect.deviceName(), accountCount())
+            p.edit().putString(P_PEER_HASH, hash).putString(P_PEER_SEALED, record.toString()).apply()
+            return record
+        } finally {
+            key.fill(0)
+        }
+    }
+
+    /** Whether [data] looks like a locked Mail backup (and isn't too big to keep). */
+    fun isSealedBackup(data: JsonObject): Boolean = try {
+        fun has(k: String) = data[k]?.jsonPrimitive?.contentOrNull?.isNotEmpty() == true
+        data.toString().length <= MAX_RECORD &&
+            data["v"]?.jsonPrimitive?.intOrNull == MailBackupFormat.VERSION &&
+            data["at"]?.jsonPrimitive?.longOrNull != null &&
+            has("salt") && has("iv") && has("box") && data["iter"]?.jsonPrimitive?.intOrNull != null
+    } catch (_: IllegalArgumentException) {
+        // a field that isn't a plain value
+        false
+    }
+
+    /** A backup that came from your other phone, as [Backup] for the restore screen. */
+    fun fromPeer(id: String, d: JsonObject) = Backup(
+        id = id,
+        device = d["device"]?.jsonPrimitive?.contentOrNull ?: "",
+        at = d["at"]?.jsonPrimitive?.longOrNull ?: 0,
+        accounts = d["accounts"]?.jsonPrimitive?.intOrNull ?: 0,
+        data = d,
+    )
 
     /** After leaving the server: forget what was sent (the passphrase stays, for joining again). */
     fun forget(context: Context) {
@@ -284,6 +339,9 @@ object MailBackup {
     private const val P_ITER = "iter"
     private const val P_HASH = "hash"
     private const val P_AT = "at"
+    private const val P_PEER_HASH = "peer_hash"
+    private const val P_PEER_SEALED = "peer_sealed"
+    private const val MAX_RECORD = 4 * 1024 * 1024
     private const val MAX_PAGES = 20
 }
 

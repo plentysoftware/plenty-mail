@@ -24,12 +24,6 @@ android {
         buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Plenty Mail\"")
     }
 
-    lint {
-        // Plenty Mail: the shared code's PinNumberStyle and PinNumberStyle.Base name each other (passed on to the
-        // Plenty Connect chat to fix in plenty-apps); every other check still runs
-        disable += "ResourceCycle"
-    }
-
     androidResources {
         // Plenty Mail: English, like every Plenty app (the Plenty screens and settings are only in English)
         localeFilters += listOf(

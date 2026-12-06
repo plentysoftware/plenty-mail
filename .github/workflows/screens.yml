@@ -1,12 +1,13 @@
 name: Screens
 # Goes through first open, every tab, and every settings page and button on an Android emulator, using plenty-apps'
 # screen check (tools/screens.py), with the debug build's demo account added (tools/screens_seed.sh). Screenshots and a
-# report go to the ci-results branch ("screens", and "screens-dim-dark" for dark without true black). Mail builds
+# report go to the ci-results branch ("screens", and "screens-dim-dark" for dark without true black; on a p2-...
+# work branch "screens-<branch>" and "screens-<branch>-<variant>"). Mail builds
 # with Java 21 and a memory cap, so it has its own build job instead of the shared workflow's.
 on:
   workflow_dispatch:
   push:
-    branches: [main, dev]
+    branches: [main, dev, 'p2-*']
 concurrency:
   group: screens-${{ github.ref }}
   cancel-in-progress: true
@@ -81,5 +82,5 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           [ -f out/report.md ] && cp out/report.md report.md
-          kind='screens${{ matrix.variant != 'normal' && format('-{0}', matrix.variant) || '' }}'
+          kind='screens${{ github.ref_name != 'main' && github.ref_name != 'dev' && format('-{0}', github.ref_name) || '' }}${{ matrix.variant != 'normal' && format('-{0}', matrix.variant) || '' }}'
           bash .screens/plenty-apps/tools/publish_ci_result.sh "$kind" "${{ job.status }}" build.log report.md out/shots

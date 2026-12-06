@@ -142,9 +142,14 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
         toolbar.navigationIcon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
         toolbar.overflowIcon?.let { DrawableCompat.setTint(DrawableCompat.wrap(it.mutate()), on) }
         tintMenu(toolbar.menu)
-        searchPill.background = PlentyUi.rounded(activity, PlentyTheme.mix(bar, if (PlentyTheme.luminance(bar) > BAR_LIGHT) android.graphics.Color.BLACK else android.graphics.Color.WHITE, PILL_MIX), 24)
+        val pill = PlentyTheme.mix(bar, if (PlentyTheme.luminance(bar) > BAR_LIGHT) android.graphics.Color.BLACK else android.graphics.Color.WHITE, PILL_MIX)
+        searchPill.background = PlentyUi.rounded(activity, pill, 24)
         (searchPill.getChildAt(0) as ImageView).imageTintList = ColorStateList.valueOf(on)
-        (searchPill.getChildAt(1) as TextView).setTextColor((on and RGB) or HINT_ALPHA)
+        // the search words as a hint, readable on the field (WCAG 4.5:1), the same way as every Plenty search box
+        (searchPill.getChildAt(1) as TextView).let { hint ->
+            hint.setTextColor(on)
+            PlentyUi.readableHint(hint, pill)
+        }
         bottom.colour()
         folders.colour()
         PlentyChrome.statusIcons(activity)
@@ -201,7 +206,7 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
     private fun searchPill() = LinearLayout(activity).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
-        minimumHeight = dp(46)
+        minimumHeight = dp(48)
         setPadding(dp(14), 0, dp(14), 0)
         isClickable = true
         isFocusable = true
@@ -210,7 +215,8 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
             setImageResource(R.drawable.pm_ic_search)
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
         }, LinearLayout.LayoutParams(dp(20), dp(20)))
-        addView(PlentyUi.text(activity, s(R.string.pm_search_hint), 1f).apply {
+        addView(PlentyUi.text(activity, "", 1f).apply {
+            hint = s(R.string.pm_search_hint)
             setPadding(dp(10), 0, 0, 0)
             maxLines = 1
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
@@ -308,8 +314,6 @@ class PlentyMailHome(private val activity: AppCompatActivity, private val host: 
         private const val SUBTITLE_ALPHA = 0.85f
         private const val PILL_MIX = 0.16f
         private const val BAR_LIGHT = 0.4
-        private const val RGB = 0x00FFFFFF
-        private const val HINT_ALPHA = 0xD9000000.toInt()
         private const val FILTER_ORDER = 1
     }
 }

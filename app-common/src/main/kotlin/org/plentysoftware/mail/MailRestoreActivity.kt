@@ -24,13 +24,15 @@ import org.plentysoftware.connect.Connect
 import org.plentysoftware.mail.ui.PlentyChrome
 import org.plentysoftware.mail.ui.PlentyHostActivity
 import org.plentysoftware.share.PlentyScanActivity
+import org.plentysoftware.sync.PlentySync
 import org.plentysoftware.theme.PlentyTheme
 import org.plentysoftware.ui.PlentyTopBar
 import org.plentysoftware.ui.PlentyUi
 
 /**
- * Restore your accounts: your Mail backups on Plenty Connect (one per phone), newest first. Pick one, type its
- * passphrase, and Mail's import screen opens with its accounts, where you type each account's password.
+ * Restore your accounts: the locked backups your other phone sent (Other ways to sync), and your Mail backups on
+ * Plenty Connect (one per phone), newest first. Pick one, type its passphrase, and Mail's import screen opens with its
+ * accounts, where you type each account's password.
  */
 class MailRestoreActivity : BaseSimpleActivity() {
     override fun getAppIconIDs() = arrayListOf<Int>()
@@ -113,6 +115,13 @@ class MailRestoreActivity : BaseSimpleActivity() {
     private fun draw() {
         page.removeAllViews()
         page.addView(PlentyUi.text(this, getString(R.string.pm_restore_page_body), 1f).apply { alpha = 0.85f; setPadding(dp(4), 0, dp(4), dp(12)) })
+        // backups your other phone sent (Other ways to sync): no server needed
+        val peers = MailSync.received(this)
+        if (peers.isNotEmpty() || PlentySync.isSetUp(this)) {
+            label(getString(R.string.pm_restore_peers))
+            if (peers.isEmpty()) note(getString(R.string.pm_restore_peers_none)) else peers.forEach { backupCard(it) }
+            label(getString(R.string.pm_restore_server))
+        }
         val joined = Connect.client(this).isJoined
         val list = backups
         when {
@@ -122,7 +131,13 @@ class MailRestoreActivity : BaseSimpleActivity() {
             }
             list == null -> {
                 note(getString(R.string.pm_restore_loading))
-                page.addView(ProgressBar(this).apply { isIndeterminate = true }, LinearLayout.LayoutParams(dp(40), dp(40)).apply { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(8) })
+                page.addView(
+                    ProgressBar(this).apply {
+                        isIndeterminate = true
+                        contentDescription = getString(R.string.pm_restore_loading)
+                    },
+                    LinearLayout.LayoutParams(dp(40), dp(40)).apply { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(8) },
+                )
             }
             problem != null -> note(problem!!)
             list.isEmpty() -> note(getString(R.string.pm_restore_none))
@@ -130,6 +145,15 @@ class MailRestoreActivity : BaseSimpleActivity() {
         }
         action(getString(R.string.pm_restore_file)) { PlentyHostActivity.start(this, PlentyHostActivity.IMPORT) }
         page.addView(PlentyUi.text(this, getString(R.string.pm_backup_no_passwords), 0.9f).apply { alpha = 0.75f; setPadding(dp(4), dp(16), dp(4), 0) })
+    }
+
+    private fun label(text: String) {
+        page.addView(
+            PlentyUi.text(this, text, 0.9f, PlentyTheme.textAccent(this), bold = true).apply {
+                setPadding(dp(8), dp(10), 0, dp(8))
+                ViewCompat.setAccessibilityHeading(this, true)
+            },
+        )
     }
 
     private fun note(text: String) {
@@ -168,6 +192,8 @@ class MailRestoreActivity : BaseSimpleActivity() {
             PlentyUi.card(this, 20)
             isClickable = true
             isFocusable = true
+            minimumHeight = dp(56)
+            isSelected = open
             setOnClickListener {
                 if (working) return@setOnClickListener
                 picked = if (open) null else b.id
@@ -186,10 +212,13 @@ class MailRestoreActivity : BaseSimpleActivity() {
         if (open) {
             val field = EditText(this).apply {
                 hint = getString(R.string.pm_restore_passphrase_hint)
+                contentDescription = getString(R.string.pm_restore_passphrase_hint)
                 inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
                 imeOptions = EditorInfo.IME_ACTION_DONE
                 setTextColor(getProperTextColor())
+                PlentyUi.readableHint(this)
                 isSingleLine = true
+                minHeight = dp(52)
                 importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_YES
             }
             card.addView(field, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(10) })

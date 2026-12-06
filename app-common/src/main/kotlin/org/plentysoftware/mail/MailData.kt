@@ -36,6 +36,14 @@ object MailData : PlentyDataSource {
         return PlentyExport(name, "application/octet-stream", out.toByteArray())
     }
 
+    /** "2 accounts" on the card in Choose what to export (their settings, never email or passwords). */
+    override fun partLine(context: Context, part: String): String? = try {
+        val n = GlobalContext.get().get<LegacyAccountManager>().findAll().count { it.isFinishedSetup }
+        context.resources.getQuantityString(R.plurals.pm_restore_accounts, n, n)
+    } catch (_: Exception) {
+        null
+    }
+
     /** A settings file: opens Mail's import screen with it, where you pick the accounts and type their passwords. */
     override fun import(context: Context, bytes: ByteArray, name: String?): String? {
         val text = bytes.copyOfRange(0, minOf(bytes.size, HEAD)).toString(Charsets.UTF_8)
