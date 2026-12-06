@@ -1,99 +1,133 @@
-# household-p2-mail: failure
+# household-p2-mail: success
 
-- commit: 8c62cbb458eeeaf7720e9b3c9788ecb998a30d26
+- commit: ba44a4388f141dc62695d52d06a3a5e478ee3505
 - ref: p2-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47620844669
-- time: 2026-12-06T07:15:04Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47625978471
+- time: 2026-12-06T08:32:59Z
 
 ## Errors
 ```
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Could not determine the dependencies of task ':plenty-apps:commons:bundleLibCompileToJarRelease'.
-> Could not create task ':plenty-apps:commons:kspReleaseKotlin'.
-   > Project ':plenty-apps:commons' cannot access task dependencies directly
-
 ```
 ## End of the log
 ```
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
-Daemon will be stopped at the end of the build 
-Isolated Projects is an incubating feature.
-Calculating task graph as no cached configuration is available for tasks: :app-thunderbird:assembleFossDebug
-Type-safe project accessors is an incubating feature.
-> Task :build-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :build-plugin:plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :build-plugin:extractPrecompiledScriptPluginPlugins FROM-CACHE
-> Task :build-plugin:generateScriptPluginAdapters FROM-CACHE
-> Task :build-plugin:pluginDescriptors
-> Task :build-plugin:processResources
-> Task :build-plugin:plugin:compileKotlin FROM-CACHE
-> Task :build-plugin:plugin:compileJava NO-SOURCE
-> Task :build-plugin:plugin:pluginDescriptors
-> Task :build-plugin:plugin:processResources
-> Task :build-plugin:plugin:classes
-> Task :build-plugin:plugin:jar
-> Task :build-plugin:generateExternalPluginSpecBuilders FROM-CACHE
-> Task :build-plugin:compilePluginsBlocks FROM-CACHE
-> Task :build-plugin:generatePrecompiledScriptPluginAccessors FROM-CACHE
-> Task :build-plugin:compileKotlin FROM-CACHE
-> Task :build-plugin:compileJava NO-SOURCE
-> Task :build-plugin:classes
-> Task :build-plugin:jar
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:266:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/FamilyContacts.kt:301:24 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:54:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:137:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:480:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:589:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:390:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
-> Configure project :app-common
-WARNING: The option setting 'android.enableJetifier=true' is deprecated.
-The current default is 'false'.
-It will be removed in version 10.0 of the Android Gradle plugin.
-Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+> Task :plenty-apps:commons:compileDebugJavaWithJavac
+> Task :plenty-apps:commons:compressDebugJavaRes
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
+> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
-> Configure project :app-k9mail
-Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/k9.release.signing.properties
-Signing config not created for release
+> Task :app:compileFossDebugKotlin
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
-> Configure project :app-thunderbird
-Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.release.upload.properties
-Signing config not created for release
-Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.beta.upload.properties
-Signing config not created for beta
-Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.daily.upload.properties
-Signing config not created for daily
+> Task :app:mergeLibDexFossDebug
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:dexBuilderFossDebug
+> Task :app:mergeProjectDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796544677434.json
 
-> Configure project :plenty-apps:commons
-WARNING: The option setting 'android.enableJetifier=true' is deprecated.
-The current default is 'false'.
-It will be removed in version 10.0 of the Android Gradle plugin.
-Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796541264361.json
-
-1 problem was found storing the configuration cache.
-- Plugin 'com.android.internal.library': Project ':plenty-apps:commons' cannot access task dependencies directly
-
-See the complete report at file:///home/runner/work/plenty-mail/plenty-mail/build/reports/configuration-cache/9sjun6uvr26kj50xxyp5ioane/68dhlraiq9vuweu9hygdz12ii/configuration-cache-report.html
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Could not determine the dependencies of task ':plenty-apps:commons:bundleLibCompileToJarRelease'.
-> Could not create task ':plenty-apps:commons:kspReleaseKotlin'.
-   > Project ':plenty-apps:commons' cannot access task dependencies directly
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-> Get more help at https://help.gradle.org.
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
 You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
 
-For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 41s
-13 actionable tasks: 6 executed, 7 from cache
-Configuration cache entry discarded with 1 problem.
+BUILD SUCCESSFUL in 5m 3s
+62 actionable tasks: 62 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+/home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:396: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  tap(find(name) or n)          # change it back
+Screen: normal, 1080x2400
+
+## Plenty Connect app first
+
+- the Plenty Connect app joined the test household
+
+## light
+
+- test data from tools/screens_seed.sh: added
+- light: tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Plenty Connect > Sync now: opened a new screen or dialog
+- Settings > Plenty Connect > Switch account: opened a new screen or dialog
+- Settings > Plenty Connect > Sort by…: opened a new screen or dialog
+- Settings > Plenty Connect > Filter: opened a new screen or dialog
+- Settings > Plenty Connect > Search mail, people, attachments: opened a new screen or dialog
+- Settings > Plenty Connect > Select: opened a new screen or dialog
+- Settings > Plenty Connect > Add star: changed something on the page
+- Settings > Plenty Connect > Mail, tab 1 of 4: **nothing happened**
+- Settings > Plenty Connect > Folders, tab 2 of 4: opened a new screen or dialog
+- Settings > Plenty Connect > Accounts, tab 3 of 4: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Plenty Connect: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Other ways to sync: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Your data: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Backups: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Accounts: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Display: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Interaction: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Swipe actions: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Background sync: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Notifications: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Permissions: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Make it yours: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Accessibility: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Language and region: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Format: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Privacy and security: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Advanced: opened a new screen or dialog
+- Settings > Plenty Connect > Settings, tab 4 of 4 > Help: opened another app (com.android.chrome)
+- Settings > Plenty Connect > Settings, tab 4 of 4 > About: opened a new screen or dialog
+
+## Scenarios (checked on the server)
+
+- first install, after the Plenty Connect app: {"devices": [["s1:pMSyO9Qq-n1AdQ6V497Mh5CeRw2wVwwvk0zea0g11FEv4FDt_2L_tfjuW9yLog4tGMvMgYSa", "dev_iTwl0EIe.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:pMSyO9Qq-n1AdQ6V497Mh5CeRw2wVwwvk0zea0g11FEv4FDt_2L_tfjuW9yLog4tGMvMgYSa", "dev_iTwl0EIe.", "removed", "dev_2ujevWoihuEv"], ["s1:pMSyO9Qq-n1AdQ6V497Mh5CeRw2wVwwvk0zea0g11FEv4FDt_2L_tfjuW9yLog4tGMvMgYSa", "dev_2ujevWoi.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:pMSyO9Qq-n1AdQ6V497Mh5CeRw2wVwwvk0zea0g11FEv4FDt_2L_tfjuW9yLog4tGMvMgYSa", "dev_iTwl0EIe.", "removed", "dev_2ujevWoihuEv"], ["s1:pMSyO9Qq-n1AdQ6V497Mh5CeRw2wVwwvk0zea0g11FEv4FDt_2L_tfjuW9yLog4tGMvMgYSa", "dev_2ujevWoi.", "on", null]], "records": {}}
+1 problems
 ```
