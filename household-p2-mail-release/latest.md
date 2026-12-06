@@ -1,9 +1,9 @@
 # household-p2-mail-release: success
 
-- commit: ba44a4388f141dc62695d52d06a3a5e478ee3505
+- commit: 07ea5c336f581c65408ad36bbe2e35d8d3fa0718
 - ref: p2-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47625978471
-- time: 2026-12-06T08:37:50Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47632197295
+- time: 2026-12-06T09:47:55Z
 
 ## Errors
 ```
@@ -56,8 +56,8 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -69,13 +69,13 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
 > Task :app:optimizeFossReleaseResources
+> Task :app:compileFossReleaseArtProfile
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796545083109.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796549378564.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -85,7 +85,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 5m 27s
+BUILD SUCCESSFUL in 4m 17s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-mail/plenty-mail/.household/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:keHUqxvjgLOILsLO5OYJjG0UwbK3mR_Zqx0YLdwB1C8uFVtWb976jH4rGVOpMKrg00pBkBtE", "dev_KqFuvBRd.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:keHUqxvjgLOILsLO5OYJjG0UwbK3mR_Zqx0YLdwB1C8uFVtWb976jH4rGVOpMKrg00pBkBtE", "dev_KqFuvBRd.", "removed", "dev_1HtA5dydihui"], ["s1:keHUqxvjgLOILsLO5OYJjG0UwbK3mR_Zqx0YLdwB1C8uFVtWb976jH4rGVOpMKrg00pBkBtE", "dev_1HtA5dyd.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:keHUqxvjgLOILsLO5OYJjG0UwbK3mR_Zqx0YLdwB1C8uFVtWb976jH4rGVOpMKrg00pBkBtE", "dev_KqFuvBRd.", "removed", "dev_1HtA5dydihui"], ["s1:keHUqxvjgLOILsLO5OYJjG0UwbK3mR_Zqx0YLdwB1C8uFVtWb976jH4rGVOpMKrg00pBkBtE", "dev_1HtA5dyd.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:xOBy3Y8lm0TVMFLxZEpVzMdcDKJRe8JVHT4eoXxV0Vquo6TCHAJdRI4rp1KdLpeA-BMZd_6l", "dev_p2_DjBpT.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:xOBy3Y8lm0TVMFLxZEpVzMdcDKJRe8JVHT4eoXxV0Vquo6TCHAJdRI4rp1KdLpeA-BMZd_6l", "dev_p2_DjBpT.", "removed", "dev_e4WmfX1XCb-p"], ["s1:xOBy3Y8lm0TVMFLxZEpVzMdcDKJRe8JVHT4eoXxV0Vquo6TCHAJdRI4rp1KdLpeA-BMZd_6l", "dev_e4WmfX1X.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:xOBy3Y8lm0TVMFLxZEpVzMdcDKJRe8JVHT4eoXxV0Vquo6TCHAJdRI4rp1KdLpeA-BMZd_6l", "dev_p2_DjBpT.", "removed", "dev_e4WmfX1XCb-p"], ["s1:xOBy3Y8lm0TVMFLxZEpVzMdcDKJRe8JVHT4eoXxV0Vquo6TCHAJdRI4rp1KdLpeA-BMZd_6l", "dev_e4WmfX1X.", "on", null]], "records": {}}
 6 problems
 ```
