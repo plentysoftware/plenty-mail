@@ -8,47 +8,32 @@ seed: couldn't add the demo account
 
 ```
 - Nothing happened after tapping **Settings > Plenty Connect > Sync now, Synced**
-- CRASH after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
-```
-FATAL EXCEPTION: main
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: Process: org.plentysoftware.mail, PID: 4892
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:536)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at androidx.camera.core.Preview$$ExternalSyntheticLambda2.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:378)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@72231a0, androidx.compose.runtime.BroadcastFrameClock@66e1159, androidx.compose.runtime.LaunchedEffectImpl@dd1cb60, StandaloneCoroutine{Cancelling}@9fcb11e, AndroidUiDispatcher@9c2bdff]
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:533)
-12-06 21:12:39.269  4892  4892 E AndroidRuntime: 	... 7 more
-
-```
+- Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app**
+- Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
 - CRASH after tapping **Settings > Backups > Scan from Thunderbird on your computer > OK**
 ```
 FATAL EXCEPTION: main
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: Process: org.plentysoftware.mail, PID: 16699
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:536)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at androidx.camera.core.Preview$$ExternalSyntheticLambda2.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:378)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@dee76df, androidx.compose.runtime.BroadcastFrameClock@63abf2c, androidx.compose.runtime.LaunchedEffectImpl@aba4000, StandaloneCoroutine{Cancelling}@54afdf5, AndroidUiDispatcher@accf78a]
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:533)
-12-06 21:13:17.296 16699 16699 E AndroidRuntime: 	... 7 more
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: Process: org.plentysoftware.mail, PID: 4631
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:536)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at androidx.camera.core.Preview$$ExternalSyntheticLambda2.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:378)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@430e76f, androidx.compose.runtime.BroadcastFrameClock@e308c7c, androidx.compose.runtime.LaunchedEffectImpl@e1306cc, StandaloneCoroutine{Cancelling}@961c905, AndroidUiDispatcher@8c04d5a]
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda3.run(r8-map-id-56af91d58ccb74efded43d1e5df8235a841f10242170c4ab7454ec4c3ac1505f:533)
+12-06 23:35:26.920  4631  4631 E AndroidRuntime: 	... 7 more
 
 ```
-- Nothing happened after tapping **Settings > Backups > Auto-detect IMAP namespace**
-- Nothing happened after tapping **Settings > Backups > Use compression**
-- Nothing happened after tapping **Settings > Backups > Send client information**
+- Nothing happened after tapping **Settings > Backups > Export settings > General settings**
+- Nothing happened after tapping **Settings > Backups > Export settings > Export**
+- Nothing happened after tapping **Settings > Swipe actions > Search > Auto-detect IMAP namespace**
+- Nothing happened after tapping **Settings > Swipe actions > Search > Use compression**
+- Nothing happened after tapping **Settings > Swipe actions > Search > Send client information**
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 
@@ -325,7 +310,9 @@ Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
 
-- Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **crashed**
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
 
 ![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/055-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > About Import from K-9 Mail or Thunderbird
@@ -339,58 +326,192 @@ Settings > Backups > Scan from Thunderbird on your computer
 
 - Settings > Backups > Scan from Thunderbird on your computer > OK: **crashed**
 
-- Settings > Backups > Show password: changed something on the page
+![Settings > Backups > About Scan from Thunderbird on your computer](shots/057-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
+Settings > Backups > About Scan from Thunderbird on your computer
 
-![Settings > Backups > Show password (changed)](shots/057-settings-backups-show-password-changed.png)  
-Settings > Backups > Show password (changed)
+- Settings > Backups > About Scan from Thunderbird on your computer: opened a dialog
 
-- Settings > Backups > Auto-detect IMAP namespace: **nothing happened**
+![Settings > Backups > Export settings](shots/058-settings-backups-export-settings.png)  
+Settings > Backups > Export settings
 
-- Settings > Backups > Use compression: **nothing happened**
+- Settings > Backups > Export settings: opened a new screen
 
-- Settings > Backups > Send client information: **nothing happened**
+- Settings > Backups > Export settings > General settings: **nothing happened**
 
-- Settings > Backups > Next: changed something on the page
+- Settings > Backups > Export settings > Export: **nothing happened**
 
-![Settings > Backups > Next (changed)](shots/058-settings-backups-next-changed.png)  
-Settings > Backups > Next (changed)
+![Settings > Backups > About Export settings](shots/059-settings-backups-about-export-settings.png)  
+Settings > Backups > About Export settings
+
+- Settings > Backups > About Export settings: opened a dialog
+
+![Settings > Accounts](shots/060-settings-accounts.png)  
+Settings > Accounts
+
+- Settings > Accounts: opened a new screen
+
+![Settings > Accounts > Add an account](shots/061-settings-accounts-add-an-account.png)  
+Settings > Accounts > Add an account
+
+- Settings > Accounts > Add an account: opened a new screen
+
+- Settings > Accounts > Add an account > Next: changed something on the page
+
+![Settings > Accounts > Add an account > Next (changed)](shots/062-settings-accounts-add-an-account-next-changed.png)  
+Settings > Accounts > Add an account > Next (changed)
+
+![Settings > Display](shots/063-settings-display.png)  
+Settings > Display
+
+- Settings > Display: opened a new screen
+
+- Settings > Display > Search: changed something on the page
+
+![Settings > Display > Search (changed)](shots/064-settings-display-search-changed.png)  
+Settings > Display > Search (changed)
+
+- Settings > Display > Fixed message theme: changed something on the page
+
+![Settings > Display > Fixed message theme (changed)](shots/065-settings-display-fixed-message-theme-changed.png)  
+Settings > Display > Fixed message theme (changed)
+
+- Settings > Display > Message view theme: changed something on the page
+
+![Settings > Display > Message view theme (changed)](shots/066-settings-display-message-view-theme-changed.png)  
+Settings > Display > Message view theme (changed)
+
+- Settings > Display > Composer theme: changed something on the page
+
+![Settings > Display > Composer theme (changed)](shots/067-settings-display-composer-theme-changed.png)  
+Settings > Display > Composer theme (changed)
+
+- Settings > Display > Animation: changed something on the page
+
+![Settings > Display > Animation (changed)](shots/068-settings-display-animation-changed.png)  
+Settings > Display > Animation (changed)
+
+- Settings > Display > Expand Folders: changed something on the page
+
+![Settings > Display > Expand Folders (changed)](shots/069-settings-display-expand-folders-changed.png)  
+Settings > Display > Expand Folders (changed)
+
+- Settings > Display > Show Unified Inbox: changed something on the page
+
+![Settings > Display > Show Unified Inbox (changed)](shots/070-settings-display-show-unified-inbox-changed.png)  
+Settings > Display > Show Unified Inbox (changed)
+
+- Settings > Display > Show starred count: changed something on the page
+
+![Settings > Display > Show starred count (changed)](shots/071-settings-display-show-starred-count-changed.png)  
+Settings > Display > Show starred count (changed)
+
+- Settings > Display > Density: changed something on the page
+
+![Settings > Display > Density (changed)](shots/072-settings-display-density-changed.png)  
+Settings > Display > Density (changed)
+
+![Settings > Interaction](shots/073-settings-interaction.png)  
+Settings > Interaction
+
+- Settings > Interaction: opened a new screen
+
+- Settings > Interaction > Search: changed something on the page
+
+![Settings > Interaction > Search (changed)](shots/074-settings-interaction-search-changed.png)  
+Settings > Interaction > Search (changed)
+
+- Settings > Interaction > Volume key navigation: changed something on the page
+
+![Settings > Interaction > Volume key navigation (changed)](shots/075-settings-interaction-volume-key-navigation-changed.png)  
+Settings > Interaction > Volume key navigation (changed)
+
+- Settings > Interaction > After deleting or moving a message: changed something on the page
+
+![Settings > Interaction > After deleting or moving a message (changed)](shots/076-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
+Settings > Interaction > After deleting or moving a message (changed)
+
+- Settings > Interaction > After marking a message as unread: changed something on the page
+
+![Settings > Interaction > After marking a message as unread (changed)](shots/077-settings-interaction-after-marking-a-message-as-unread-chang.png)  
+Settings > Interaction > After marking a message as unread (changed)
+
+- Settings > Interaction > Confirm actions: changed something on the page
+
+![Settings > Interaction > Confirm actions (changed)](shots/078-settings-interaction-confirm-actions-changed.png)  
+Settings > Interaction > Confirm actions (changed)
+
+- Settings > Interaction > Swipe actions: changed something on the page
+
+![Settings > Interaction > Swipe actions (changed)](shots/079-settings-interaction-swipe-actions-changed.png)  
+Settings > Interaction > Swipe actions (changed)
+
+![Settings > Swipe actions](shots/080-settings-swipe-actions.png)  
+Settings > Swipe actions
+
+- Settings > Swipe actions: opened a new screen
+
+![Settings > Swipe actions > Search](shots/081-settings-swipe-actions-search.png)  
+Settings > Swipe actions > Search
+
+- Settings > Swipe actions > Search: opened a new screen
+
+![Settings > Swipe actions > Search > Collapse](shots/082-settings-swipe-actions-search-collapse.png)  
+Settings > Swipe actions > Search > Collapse
+
+- Settings > Swipe actions > Search > Collapse: opened a new screen
+
+- Settings > Swipe actions > Search > Show password: changed something on the page
+
+![Settings > Swipe actions > Search > Show password (changed)](shots/083-settings-swipe-actions-search-show-password-changed.png)  
+Settings > Swipe actions > Search > Show password (changed)
+
+- Settings > Swipe actions > Search > Auto-detect IMAP namespace: **nothing happened**
+
+- Settings > Swipe actions > Search > Use compression: **nothing happened**
+
+- Settings > Swipe actions > Search > Send client information: **nothing happened**
+
+- Settings > Swipe actions > Search > Next: changed something on the page
+
+![Settings > Swipe actions > Search > Next (changed)](shots/084-settings-swipe-actions-search-next-changed.png)  
+Settings > Swipe actions > Search > Next (changed)
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/059-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/085-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/060-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/086-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/061-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/087-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/062-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/088-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/063-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/089-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "removed", "dev_hzLOBLJgEAPa"], ["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_hzLOBLJg.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "removed", "dev_gJhdGolZRnNk"], ["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_gJhdGolZ.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/064-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/090-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/065-plenty-connect-page.png)  
+![Plenty Connect page](shots/091-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/066-left-plenty-connect.png)  
+![left Plenty Connect](shots/092-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/067-join-screen.png)  
+![join screen](shots/093-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_1tz3aM9B.", "removed", "dev_hzLOBLJgEAPa"], ["s1:lwdFWab3__siyr3kozl0ygAyh0QVj9_GGSGMKVOXTVADrhrKWzvEPYhRF2Rdg48yutlkKKzk", "dev_hzLOBLJg.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "removed", "dev_gJhdGolZRnNk"], ["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_gJhdGolZ.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -408,5 +529,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-69SHGS
+Plenty Connect 0.20.2 on port 8787, data in /tmp/household-rbS2U3
 ```
