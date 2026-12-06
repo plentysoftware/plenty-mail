@@ -2,51 +2,50 @@ package org.plentysoftware.mail
 
 import android.content.Context
 import org.json.JSONObject
+import org.plentysoftware.settings.PlentySettingsFile
 
 /**
- * Make it yours, Accessibility and the rest of the Plenty look (the shared code keeps them in the "Prefs" file under
- * plenty_ names), for the Plenty Connect backup. App lock and anything secret are never included.
+ * The Plenty settings (Make it yours, Accessibility, Format, App lock's timing and the rest of the shared settings)
+ * for Mail's locked backup: the same settings file every Plenty app makes ([PlentySettingsFile]), so the same rules
+ * apply both ways: never anything secret (App lock codes, passwords, keys) or about this phone only, and only known
+ * settings with values the app can use come back. Mail's own settings (Thunderbird's) travel in Thunderbird's
+ * settings file beside it.
  */
 object PlentyLook {
-    private const val PREFS = "Prefs"
+    private const val MAIN = PlentySettingsFile.MAIN_FILE
     private const val PREFIX = "plenty_"
-    private val SECRET = Regex("(?i)(password|hash|lock|secret|token|key_)")
     private const val MAX_KEYS = 200
 
-    fun export(context: Context): JSONObject {
-        val out = JSONObject()
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).all.forEach { (k, v) ->
-            if (!k.startsWith(PREFIX) || SECRET.containsMatchIn(k) || v == null) return@forEach
-            val typed = when (v) {
-                is Boolean -> JSONObject().put("t", "b").put("v", v)
-                is Int -> JSONObject().put("t", "i").put("v", v)
-                is Long -> JSONObject().put("t", "l").put("v", v)
-                is Float -> JSONObject().put("t", "f").put("v", v.toDouble())
-                is String -> JSONObject().put("t", "s").put("v", v)
-                else -> null
-            }
-            if (typed != null) out.put(k, typed)
-        }
-        return out
+    fun export(context: Context): JSONObject = PlentySettingsFile.toJson(context)
+
+    /**
+     * Puts a backup's Plenty settings back. Backups from Mail 0.2.0 kept them as `{key: {t, v}}`; those are turned into
+     * a settings file first, so they go through the same checks.
+     */
+    fun import(context: Context, look: JSONObject): Int = try {
+        PlentySettingsFile.fromJson(context, if (look.has("plenty_settings")) look else fromOld(context, look))
+    } catch (_: Exception) {
+        0
     }
 
-    /** Puts a backup's look back (only plenty_ settings that aren't secret, and only the expected types). */
-    fun import(context: Context, look: JSONObject) {
-        val e = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
+    /** A Mail 0.2.0 backup's look as a settings file (only plenty_ settings, as the expected kinds). */
+    internal fun fromOld(context: Context, look: JSONObject): JSONObject {
+        val values = JSONObject()
         var n = 0
         look.keys().forEach { k ->
-            if (n++ >= MAX_KEYS || !k.startsWith(PREFIX) || SECRET.containsMatchIn(k)) return@forEach
+            if (n++ >= MAX_KEYS || !k.startsWith(PREFIX)) return@forEach
             val o = look.optJSONObject(k) ?: return@forEach
             when (o.optString("t")) {
-                "b" -> e.putBoolean(k, o.optBoolean("v"))
-                "i" -> e.putInt(k, o.optInt("v"))
-                "l" -> e.putLong(k, o.optLong("v"))
-                "f" -> e.putFloat(k, o.optDouble("v").toFloat())
-                "s" -> o.optString("v").takeIf { it.length < MAX_STRING }?.let { e.putString(k, it) }
+                "b" -> values.put(k, o.optBoolean("v"))
+                "i" -> values.put(k, o.optInt("v"))
+                "l" -> values.put(k, o.optLong("v"))
+                "f" -> values.put(k, o.optDouble("v"))
+                "s" -> values.put(k, o.optString("v"))
             }
         }
-        e.apply()
+        return JSONObject()
+            .put("plenty_settings", PlentySettingsFile.VERSION)
+            .put("app", context.packageName)
+            .put(MAIN, values)
     }
-
-    private const val MAX_STRING = 2000
 }

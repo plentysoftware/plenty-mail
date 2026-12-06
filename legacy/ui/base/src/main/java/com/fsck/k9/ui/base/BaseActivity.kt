@@ -100,6 +100,8 @@ abstract class BaseActivity(
             ThemeType.DIALOG -> themeManager.translucentDialogThemeResourceId
         }
         setTheme(theme)
+        // Plenty Mail: ⋮ menus and pop-ups as the Plenty card (white in light mode, the card colour in dark)
+        if (themeType == ThemeType.DEFAULT) org.plentysoftware.ui.PlentyMenu.applyTheme(this)
     }
 
     override fun onResume() {

@@ -1162,17 +1162,15 @@ open class MessageHomeActivity :
 
     /** Filter: All, Unread, Starred or With attachments, on whatever folder or account is showing. */
     private fun showPlentyFilter() {
-        val anchor = findViewById<View>(R.id.plenty_filter) ?: findViewById(R.id.toolbar)
-        val popup = androidx.appcompat.widget.PopupMenu(this, anchor)
+        val anchor = findViewById<View>(R.id.plenty_filter) ?: findViewById(R.id.toolbar) ?: return
         val labels = listOf(R.string.pm_chip_all, R.string.pm_chip_unread, R.string.pm_chip_starred, R.string.pm_chip_attachments)
-        labels.forEachIndexed { i, label -> popup.menu.add(0, i, i, label).isCheckable = true }
-        popup.menu.setGroupCheckable(0, true, true)
-        popup.menu.findItem(plentyFilter)?.isChecked = true
-        popup.setOnMenuItemClickListener { item ->
-            applyPlentyFilter(item.itemId)
-            true
-        }
-        popup.show()
+        // the shared Plenty menu: a card under the bar, a tick on the filter that's on
+        org.plentysoftware.ui.PlentyMenu.show(
+            anchor,
+            labels.mapIndexed { i, label ->
+                org.plentysoftware.ui.PlentyListItem(getString(label), picked = i == plentyFilter) { applyPlentyFilter(i) }
+            },
+        )
     }
 
     private fun applyPlentyFilter(which: Int) {

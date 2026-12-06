@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/plentysoftware/plenty-mail/releases"><img alt="Testing version" src="https://img.shields.io/github/v/release/plentysoftware/plenty-mail?include_prereleases&label=testing&color=ffcd00"></a>
+  <a href="https://github.com/plentysoftware/plenty-mail/releases"><img alt="Beta version" src="https://img.shields.io/github/v/release/plentysoftware/plenty-mail?include_prereleases&label=beta&color=ffcd00"></a>
   <img alt="Android 8.0 or newer" src="https://img.shields.io/badge/Android-8.0%2B-0B6E4F">
   <img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-0F1F3A">
   <img alt="No account, no ads, no tracking" src="https://img.shields.io/badge/no%20account%20·%20no%20ads%20·%20no%20tracking-grey">
@@ -42,7 +42,7 @@
 
 Plenty Mail is Thunderbird for Android made to look and work like the rest of Plenty Apps: every Thunderbird feature and setting, for every email account you have, in Plenty's screens and menus. It never signs up with Google or Microsoft, so nothing goes through them that doesn't have to, and setup shows you step by step what to do for the providers that make it harder.
 
-> **Testing.** Plenty Mail is in testing (versions 0.x; the badge above shows the newest). It works, but expect rough edges, and back up anything important. Releases marked "(testing)" may not have been tried on a phone yet.
+> **Beta.** Plenty Mail is in beta (versions 0.x; the badge above shows the newest). It works and people use it every day, but expect the odd rough edge, and back up anything important.
 
 ## What it does
 
@@ -50,7 +50,7 @@ Plenty Mail is Thunderbird for Android made to look and work like the rest of Pl
 - **The Plenty look**: the Plenty top and bottom bars (Mail, Folders, Accounts, Settings), Filter and Sort at the top, messages on cards, an account sheet to switch accounts, and Make it yours for the colours.
 - **Help where it's needed**: Type a Gmail, iCloud, Yahoo, AOL or Fastmail address and setup shows how to make an app password, step by step. Outlook and Hotmail addresses get a guide to forwarding that mail to one that works.
 - **Everything Thunderbird does**: Threads, search, swipe actions, identities and signatures, OpenPGP encryption with OpenKeychain, and Import from K-9 Mail or Thunderbird.
-- **Plenty Connect backup**: your accounts and settings (never your email, never passwords), locked with your passphrase before they leave the phone, so a new phone is set up in a minute.
+- **Locked settings backup**: your accounts and settings (never your email, never passwords), locked with your passphrase before they leave the phone, on your Plenty Connect server or your other phone (Other ways to sync), so a new phone is set up in a minute.
 - **Private**: No telemetry, no Thundermail sign-up, no donation prompts, and none of Thunderbird's remote settings. App lock and Hide from screenshots, like every Plenty app. Your mail goes only between your phone and your mail server.
 
 ## Install
@@ -99,7 +99,7 @@ Yes. Most servers are found and set up by themselves; if not, tap Edit configura
 <details>
 <summary><b>Can I bring my accounts across from Thunderbird or K-9 Mail?</b></summary>
 
-Yes: in Thunderbird or K-9 Mail, Settings › Export settings, then in Plenty Mail, Settings › Import settings. Plenty Mail installs alongside Thunderbird, so you can try it first.
+Yes: in Thunderbird or K-9 Mail, Settings › Export settings, then in Plenty Mail, Settings › Backups › Import from K-9 Mail or Thunderbird. Plenty Mail installs alongside Thunderbird, so you can try it first.
 
 </details>
 
@@ -136,9 +136,9 @@ If you installed from the [Plenty F-Droid repo](https://apps.plentysoftware.org/
 </details>
 
 <details>
-<summary><b>Why is it called "testing"?</b></summary>
+<summary><b>Why is it called "beta"?</b></summary>
 
-Versions starting with 0 (like 0.9.0) are testing releases: they work, and people use them every day, but expect the odd rough edge and keep a backup of anything important. Version 1.0 means the app is finished and checked on real phones.
+Versions starting with 0 (like 0.20.0) are beta releases: they work, and people use them every day, but expect the odd rough edge and keep a backup of anything important. Version 1.0 means the app is finished and checked on real phones.
 
 </details>
 
@@ -188,7 +188,7 @@ And the libraries in every Plenty app (Android Jetpack, Material Components, Gli
 
 No ads, no analytics, no tracking. Your mail goes only between your phone and your own mail servers, and your passwords stay on your phone. When you add an account, setup looks up the settings for the part after the @ (like `example.com`) in Thunderbird's public list of mail providers, and asks that domain itself; nothing else about you goes with it.
 
-If your phone is joined to your household's Plenty Connect server, Mail backs up its settings there: your accounts, servers, identities, signatures and every setting, never your email and never a password or sign-in. The backup is locked on the phone with your passphrase (AES-256-GCM, with a key made from it by PBKDF2-HMAC-SHA256), so the server only keeps a box it can't open. You can turn it off in Settings, Plenty Connect.
+If your phone is joined to your household's Plenty Connect server, Mail backs up its settings there: your accounts, servers, identities, signatures and every setting, never your email and never a password or sign-in. The backup is locked on the phone with your passphrase (AES-256-GCM, with a key made from it by PBKDF2-HMAC-SHA256), so the server only keeps a box it can't open. You can turn it off in Settings, Backups. If you pair your other phone (Settings, Plenty Connect, Other ways to sync), the same locked backup goes to it over your Wi-Fi, encrypted on the way too, and nothing goes in on its own: you bring it in with your passphrase.
 
 ## Part of Plenty Apps
 

@@ -22,12 +22,11 @@
 
     <!-- Settings -->
     <string name="pm_settings_label">Mail settings</string>
-    <string name="pm_settings_desc">Your accounts, how Mail looks and works, and its Plenty Connect backup. Every Thunderbird setting is here.</string>
+    <string name="pm_settings_desc">Your accounts, how Mail looks and works, and its locked settings backup. Every Thunderbird setting is here.</string>
     <string name="pm_section_mail">Mail</string>
     <string name="pm_accounts">Accounts</string>
     <string name="pm_accounts_desc">Each email account\'s settings: its name and colour, servers, folders, sync, notifications and encryption.</string>
     <string name="pm_add_account">Add an account</string>
-    <string name="pm_account_desc">Everything about this account.</string>
     <string name="pm_account_general">Name and colour</string>
     <string name="pm_account_reading">Reading mail</string>
     <string name="pm_account_fetching">Incoming server</string>
@@ -64,22 +63,29 @@
     <string name="pm_export">Export settings</string>
     <string name="pm_export_info">Saves your accounts and settings as a file that K-9 Mail, Thunderbird and Plenty Mail can import. Passwords are left out.</string>
     <string name="pm_logs">Logs and debugging</string>
-    <string name="pm_about_tb">Thunderbird and K-9 Mail</string>
-    <string name="pm_about_desc">Plenty Mail, its version, and the people whose work it\'s built on.</string>
-    <string name="pm_about_built_on">Built on Thunderbird for Android</string>
+    <string name="pm_about_tb">Thunderbird\'s own About page</string>
+    <string name="pm_credit_thunderbird">Thunderbird for Android</string>
+    <string name="pm_credit_k9">K-9 Mail</string>
     <string name="pm_about_built_on_info">Plenty Mail is Thunderbird for Android (Apache 2.0) with the Plenty look. Thank you to the Thunderbird team and everyone who worked on K-9 Mail before them.</string>
-    <string name="pm_version">Version</string>
-    <string name="pm_source">Source code</string>
     <string name="pm_website">Website</string>
     <string name="pm_privacy_policy">Privacy policy</string>
 
+    <string name="pm_files_section">Settings files</string>
+    <string name="pm_data_note">Plenty Connect and your other phone get only Mail\'s settings, locked with your passphrase: never your email, never passwords. Your email stays on your mail server.</string>
+
+    <!-- Permissions: what Mail uses each one for -->
+    <string name="pm_perm_notifications_why">To tell you about new mail, and when sending or signing in to an account has a problem.</string>
+    <string name="pm_perm_contacts_why">To suggest names and addresses from your contacts as you write. Nothing from your contacts leaves the phone.</string>
+    <string name="pm_perm_camera_why">To scan a QR code: your accounts from Thunderbird on a computer, a Plenty Connect join code, or another phone\'s code.</string>
+    <string name="pm_perm_exact_alarms_why">To check for new mail at the times you chose, even when the phone is resting.</string>
+
     <!-- Plenty Connect backup -->
-    <string name="pm_backup">Back up accounts and settings</string>
+    <string name="pm_backup">Locked settings backup</string>
     <string name="pm_backup_desc">A copy of your accounts and settings on your Plenty Connect server, so a new or reset phone gets everything back in a minute.</string>
     <string name="pm_backup_not_mail">This doesn\'t back up your email. Your email stays on your mail server, which is where every email app reads it from. Plenty Connect keeps your accounts, servers, identities, signatures, colours, layout and every Mail setting, so moving to a new phone is quick.</string>
     <string name="pm_backup_no_passwords">Passwords and sign-ins are never backed up. Keep them in a password manager: Mail asks for each one after a restore.</string>
     <string name="pm_backup_on">Back up to Plenty Connect</string>
-    <string name="pm_backup_on_info">Mail backs up its settings whenever they change, at the same times every Plenty app syncs. The backup is locked with your passphrase before it leaves the phone: your server can\'t read it.</string>
+    <string name="pm_backup_on_info">Mail backs up its settings whenever they change, at the same times every Plenty app syncs. The backup is locked with your passphrase before it leaves the phone: your server can\'t read it. The same locked backup goes to your other phone if you set one up in Plenty Connect, Other ways to sync.</string>
     <string name="pm_backup_passphrase">Backup passphrase</string>
     <string name="pm_backup_passphrase_info">Locks your backup. You type it to restore on a new phone. Nobody can get it back for you, so keep it in your password manager.</string>
     <string name="pm_backup_passphrase_set">Set</string>
@@ -90,22 +96,25 @@
     <string name="pm_backup_passphrase_short">Use at least 10 characters.</string>
     <string name="pm_backup_passphrase_mismatch">Those don\'t match.</string>
     <string name="pm_backup_now">Back up now</string>
-    <string name="pm_backup_last">Last backup</string>
     <string name="pm_backup_never">Not backed up yet</string>
     <string name="pm_backup_restore">Restore from a backup</string>
     <string name="pm_backup_restore_info">Brings back the accounts and settings from one of your backups. Mail then asks for each account\'s password.</string>
-    <string name="pm_backup_need_join">Join Plenty Connect first (Settings, Plenty Connect).</string>
+    <string name="pm_backup_need_join">To back up to your household\'s server, join Plenty Connect first (Settings, Plenty Connect). Your other phone can still get the locked backup through Other ways to sync once a passphrase is set.</string>
     <string name="pm_backup_need_passphrase">Set a backup passphrase first.</string>
     <string name="pm_backup_server_update">Your Plenty Connect server needs an update before Mail can back up there. Everything stays on this phone until then.</string>
     <string name="pm_backup_done">Backed up.</string>
+    <string name="pm_backup_refused">Your Plenty Connect server didn\'t take the backup. Mail tries again at the next sync; if it keeps happening, check the server is on 0.20.0.</string>
     <string name="pm_backup_working">Backing up…</string>
 
     <!-- Restore -->
     <string name="pm_restore_page_title">Restore your accounts</string>
     <string name="pm_restore_page_body">Pick a backup, then type its passphrase. Your email isn\'t in the backup: it comes from your mail server once each account is back.</string>
     <string name="pm_restore_loading">Looking for your backups…</string>
-    <string name="pm_restore_none">No backups on your Plenty Connect server yet. Back up from Mail on your old phone (Settings, Plenty Connect), or use a settings file.</string>
-    <string name="pm_restore_not_joined">This phone isn\'t joined to a Plenty Connect server yet. Join it to see your backups, or bring in a settings file instead.</string>
+    <string name="pm_restore_none">No backups on your Plenty Connect server yet. Back up from Mail on your old phone (Settings, Backups), or use a settings file.</string>
+    <string name="pm_restore_server">On your Plenty Connect server</string>
+    <string name="pm_restore_peers">From your other phone</string>
+    <string name="pm_restore_peers_none">Nothing from your other phone yet. Pair it in Settings, Plenty Connect, Other ways to sync, and set the same passphrase there.</string>
+    <string name="pm_restore_not_joined">This phone isn\'t joined to a Plenty Connect server yet. Join it to see the backups there, or use a backup from your other phone or a settings file instead.</string>
     <string name="pm_restore_backup_line">%1$s · %2$s</string>
     <string name="pm_restore_passphrase_hint">Backup passphrase</string>
     <string name="pm_restore_button">Restore</string>
@@ -119,7 +128,5 @@
     </plurals>
 
     <!-- Your data (Move your data, Export everything) -->
-    <string name="pm_data_name">Plenty Mail</string>
     <string name="pm_data_not_mail">That file isn\'t a Mail settings file.</string>
-    <string name="pm_data_imported">Settings file ready to import.</string>
 </resources>
