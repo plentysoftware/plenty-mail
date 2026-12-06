@@ -257,6 +257,8 @@ class MailSettingsActivity : BaseSimpleActivity() {
         syncNow = { backUpNow() },
         redraw = { redraw() },
         note = s(R.string.pm_backup_not_mail),
+        // nothing goes until there's a passphrase: the status card says so instead of "Synced"
+        waitingFor = { if (MailBackup.hasPassphrase(this)) null else s(R.string.pm_waiting_passphrase) },
     )
 
     /**

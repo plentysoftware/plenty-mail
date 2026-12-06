@@ -1,0 +1,32 @@
+# Plenty Mail: status
+
+## Version
+
+0.20.1 (beta), December 2026. Shared code: plenty-apps 807f0c0.
+
+## What it does now
+
+Thunderbird for Android with the Plenty look: every account, unified inbox, filters and sorting; settings in the shared Settings order; a locked backup of Mail's settings on Plenty Connect (never email, never passwords).
+
+## In 0.20.1
+
+- Connect page: `waitingFor` says "Set a passphrase to back up" until there is one.
+- A refused backup gives the server's reason.
+- `org.gradle.unsafe.isolated-projects=true` with `plenty.commons.prebuiltRoom=true`.
+- Shared code 807f0c0; Screens and Household run on p3-* branches.
+
+## Held (waiting for Declan's go)
+
+- Nothing.
+
+## Known issues
+
+- The Sort tick: the handover asked for "the Sort submenu tick"; not done. Thunderbird's newer sort dropdown is Compose (`MessageListFragment.prepareSortMenu`), so check on the phone which menu shows no tick first.
+
+## Click-test first
+
+- Settings › Plenty Connect with no passphrase: the card says "Set a passphrase to back up".
+
+## For the Plenty Connect chat
+
+- Nothing.
