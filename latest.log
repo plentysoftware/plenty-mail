@@ -1,150 +1,77 @@
-result=success branch=main commit=09fec170 key=true password=true alias=true
+result=failure branch=p2-mail commit=8c62cbb4 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 11m 24s
-BUILD SUCCESSFUL in 1m 39s
-BUILD SUCCESSFUL in 8m 12s
+BUILD FAILED in 44s
 
 ---- last 120 lines ----
-> Task :feature:thundermail:api:lintVitalAnalyzeRelease
-> Task :feature:thundermail:internal:lintVitalAnalyzeRelease
-> Task :feature:settings:import:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list-glance:writeReleaseLintModelMetadata
-> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
-> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
-> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
-> Task :feature:widget:unread:lintVitalAnalyzeRelease
-> Task :legacy:ui:base:lintVitalAnalyzeRelease
-> Task :legacy:ui:folder:lintVitalAnalyzeRelease
-> Task :plugins:openpgp-api-lib:openpgp-api:lintVitalAnalyzeRelease
-> Task :core:ui:animation:manager:lintVitalAnalyzeRelease
-> Task :core:ui:compose:common:lintVitalAnalyzeRelease
-> Task :core:ui:legacy:designsystem:lintVitalAnalyzeRelease
-> Task :core:ui:setting:component:lintVitalAnalyzeRelease
-> Task :core:ui:setting:impl-dialog:lintVitalAnalyzeRelease
-> Task :core:ui:theme:manager:lintVitalAnalyzeRelease
-> Task :feature:account:avatar:impl:lintVitalAnalyzeRelease
-> Task :feature:account:server:certificate:lintVitalAnalyzeRelease
-> Task :feature:account:server:settings:lintVitalAnalyzeRelease
-> Task :feature:account:server:validation:lintVitalAnalyzeRelease
-> Task :feature:account:settings:api:lintVitalAnalyzeRelease
-> Task :feature:account:settings:impl:lintVitalAnalyzeRelease
-> Task :feature:account:settings:impl:writeReleaseLintModelMetadata
-> Task :feature:account:storage:legacy:lintVitalAnalyzeRelease
-> Task :feature:migration:launcher:api:lintVitalAnalyzeRelease
-> Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease
-> Task :feature:migration:launcher:thunderbird:writeReleaseLintModelMetadata
-> Task :feature:navigation:drawer:api:lintVitalAnalyzeRelease
-> Task :feature:navigation:drawer:dropdown:lintVitalAnalyzeRelease
-> Task :feature:onboarding:migration:api:lintVitalAnalyzeRelease
-> Task :feature:onboarding:migration:thunderbird:lintVitalAnalyzeRelease
-> Task :feature:onboarding:migration:thunderbird:writeReleaseLintModelMetadata
-> Task :core:ui:legacy:theme2:common:lintVitalAnalyzeRelease
-> Task :core:ui:legacy:theme2:thunderbird:lintVitalAnalyzeRelease
-> Task :core:ui:legacy:theme2:thunderbird:writeReleaseLintModelMetadata
-> Task :feature:mail:message:composer:api:lintVitalAnalyzeRelease
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
-> Task :feature:mail:message:composer:internal:lintVitalAnalyzeRelease
-> Task :feature:mail:message:list:api:lintVitalAnalyzeRelease
-> Task :feature:mail:message:list:internal:lintVitalAnalyzeRelease
-> Task :feature:mail:message:list:internal:writeReleaseLintModelMetadata
-> Task :backend:api:generateLintVitalJvmMainLintModel
-> Task :backend:imap:generateLintVitalJvmMainLintModel
-> Task :backend:pop3:generateLintVitalJvmMainLintModel
-> Task :feature:debug-settings:generateReleaseLintVitalModel
-> Task :feature:launcher:generateReleaseLintVitalModel
-> Task :legacy:common:generateReleaseLintVitalModel
-> Task :legacy:core:generateReleaseLintVitalModel
-> Task :legacy:crypto-openpgp:generateReleaseLintVitalModel
-> Task :legacy:di:generateReleaseLintVitalModel
-> Task :legacy:mailstore:generateReleaseLintVitalModel
-> Task :legacy:message:generateReleaseLintVitalModel
-> Task :legacy:storage:generateReleaseLintVitalModel
-> Task :library:html-cleaner:generateLintVitalJvmMainLintModel
-> Task :library:token-auto-complete:generateReleaseLintVitalModel
-> Task :mail:common:generateLintVitalJvmMainLintModel
-> Task :ui-utils:item-touch-helper:generateReleaseLintVitalModel
-> Task :ui-utils:linear-layout-manager:generateReleaseLintVitalModel
-> Task :ui-utils:toolbar-bottom-sheet:generateReleaseLintVitalModel
-> Task :core:android:account:generateReleaseLintVitalModel
-> Task :core:android:common:generateReleaseLintVitalModel
-> Task :core:android:contact:generateReleaseLintVitalModel
-> Task :core:android:network:generateReleaseLintVitalModel
-> Task :core:android:permissions:generateReleaseLintVitalModel
-> Task :core:android:webkit:generateReleaseLintVitalModel
-> Task :core:mail:mailserver:generateLintVitalJvmMainLintModel
-> Task :core:ui:account:generateReleaseLintVitalModel
-> Task :feature:account:common:generateReleaseLintVitalModel
-> Task :feature:account:edit:generateReleaseLintVitalModel
-> Task :feature:account:oauth:generateReleaseLintVitalModel
-> Task :feature:account:setup:generateReleaseLintVitalModel
-> Task :feature:autodiscovery:api:generateLintVitalJvmMainLintModel
-> Task :feature:autodiscovery:autoconfig:generateLintVitalJvmMainLintModel
-> Task :feature:autodiscovery:demo:generateLintVitalJvmMainLintModel
-> Task :feature:autodiscovery:service:generateLintVitalJvmMainLintModel
-> Task :feature:changelog:internal:generateReleaseLintVitalModel
-> Task :feature:migration:provider:generateReleaseLintVitalModel
-> Task :feature:migration:qrcode:generateReleaseLintVitalModel
-> Task :feature:onboarding:main:generateReleaseLintVitalModel
-> Task :feature:onboarding:permissions:generateReleaseLintVitalModel
-> Task :feature:onboarding:welcome:generateReleaseLintVitalModel
-> Task :feature:settings:import:generateReleaseLintVitalModel
-> Task :feature:telemetry:api:generateLintVitalJvmMainLintModel
-> Task :feature:telemetry:noop:generateLintVitalJvmMainLintModel
-> Task :feature:thundermail:api:generateReleaseLintVitalModel
-> Task :feature:thundermail:internal:generateReleaseLintVitalModel
-> Task :feature:widget:message-list:generateReleaseLintVitalModel
-> Task :feature:widget:message-list-glance:generateReleaseLintVitalModel
-> Task :feature:widget:shortcut:generateReleaseLintVitalModel
-> Task :feature:widget:unread:generateReleaseLintVitalModel
-> Task :legacy:ui:base:generateReleaseLintVitalModel
-> Task :legacy:ui:folder:generateReleaseLintVitalModel
-> Task :legacy:ui:legacy:generateReleaseLintVitalModel
-> Task :mail:protocols:imap:generateLintVitalJvmMainLintModel
-> Task :mail:protocols:pop3:generateLintVitalJvmMainLintModel
-> Task :mail:protocols:smtp:generateLintVitalJvmMainLintModel
-> Task :plugins:openpgp-api-lib:openpgp-api:generateReleaseLintVitalModel
-> Task :core:ui:animation:manager:generateReleaseLintVitalModel
-> Task :core:ui:compose:common:generateReleaseLintVitalModel
-> Task :core:ui:legacy:designsystem:generateReleaseLintVitalModel
-> Task :core:ui:setting:component:generateReleaseLintVitalModel
-> Task :core:ui:setting:impl-dialog:generateReleaseLintVitalModel
-> Task :core:ui:theme:manager:generateReleaseLintVitalModel
-> Task :feature:account:avatar:impl:generateReleaseLintVitalModel
-> Task :feature:account:server:certificate:generateReleaseLintVitalModel
-> Task :feature:account:server:settings:generateReleaseLintVitalModel
-> Task :feature:account:server:validation:generateReleaseLintVitalModel
-> Task :feature:account:settings:api:generateReleaseLintVitalModel
-> Task :feature:account:settings:impl:generateReleaseLintVitalModel
-> Task :feature:account:storage:legacy:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:api:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintVitalModel
-> Task :feature:navigation:drawer:api:generateReleaseLintVitalModel
-> Task :feature:navigation:drawer:dropdown:generateReleaseLintVitalModel
-> Task :feature:onboarding:migration:api:generateReleaseLintVitalModel
-> Task :feature:onboarding:migration:thunderbird:generateReleaseLintVitalModel
-> Task :core:ui:legacy:theme2:common:generateReleaseLintVitalModel
-> Task :core:ui:legacy:theme2:thunderbird:generateReleaseLintVitalModel
-> Task :feature:mail:message:composer:api:generateReleaseLintVitalModel
-> Task :feature:mail:message:composer:internal:generateReleaseLintVitalModel
-> Task :feature:mail:message:list:api:generateReleaseLintVitalModel
-> Task :feature:mail:message:list:internal:generateReleaseLintVitalModel
-> Task :app-thunderbird:writeFossReleaseAppMetadata
-> Task :app-thunderbird:writeFossReleaseSigningConfigVersions
-> Task :app-thunderbird:lintVitalAnalyzeFossRelease
-> Task :app-thunderbird:lintVitalReportFossRelease
-> Task :app-thunderbird:lintVitalFossRelease
-> Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease
-> Task :app-thunderbird:optimizeFossReleaseResources
-> Task :app-thunderbird:l8DexDesugarLibFossRelease
-> Task :app-thunderbird:mergeFossReleaseComposeMapping
-> Task :app-thunderbird:compileFossReleaseArtProfile
-> Task :app-thunderbird:packageFossRelease
-> Task :app-thunderbird:assembleFossRelease
-> Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796487060098.json
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Isolated Projects is an incubating feature.
+Calculating task graph as no cached configuration is available for tasks: :app-thunderbird:assembleFossDebug :feature:account:setup:testDebugUnitTest
+Type-safe project accessors is an incubating feature.
+> Task :build-plugin:plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :build-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :build-plugin:extractPrecompiledScriptPluginPlugins FROM-CACHE
+> Task :build-plugin:generateScriptPluginAdapters FROM-CACHE
+> Task :build-plugin:pluginDescriptors
+> Task :build-plugin:processResources
+> Task :build-plugin:plugin:compileKotlin FROM-CACHE
+> Task :build-plugin:plugin:compileJava NO-SOURCE
+> Task :build-plugin:plugin:pluginDescriptors
+> Task :build-plugin:plugin:processResources
+> Task :build-plugin:plugin:classes
+> Task :build-plugin:plugin:jar
+> Task :build-plugin:generateExternalPluginSpecBuilders FROM-CACHE
+> Task :build-plugin:compilePluginsBlocks FROM-CACHE
+> Task :build-plugin:generatePrecompiledScriptPluginAccessors FROM-CACHE
+> Task :build-plugin:compileKotlin FROM-CACHE
+> Task :build-plugin:compileJava NO-SOURCE
+> Task :build-plugin:classes
+> Task :build-plugin:jar
+
+> Configure project :app-common
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+
+> Configure project :app-k9mail
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/k9.release.signing.properties
+Signing config not created for release
+
+> Configure project :app-thunderbird
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.release.upload.properties
+Signing config not created for release
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.beta.upload.properties
+Signing config not created for beta
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.daily.upload.properties
+Signing config not created for daily
+
+> Configure project :plenty-apps:commons
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796541071569.json
+
+1 problem was found storing the configuration cache.
+- Plugin 'com.android.internal.library': Project ':plenty-apps:commons' cannot access task dependencies directly
+
+See the complete report at file:///home/runner/work/plenty-mail/plenty-mail/build/reports/configuration-cache/2seti847pa06vzj63sdxodk84/ey5s0zesmdx0r3ga4zhcs6zsi/configuration-cache-report.html
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Could not determine the dependencies of task ':plenty-apps:commons:bundleLibCompileToJarRelease'.
+> Could not create task ':plenty-apps:commons:kspReleaseKotlin'.
+   > Project ':plenty-apps:commons' cannot access task dependencies directly
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -152,6 +79,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 8m 12s
-3465 actionable tasks: 2178 executed, 429 from cache, 858 up-to-date
-Configuration cache entry stored.
+BUILD FAILED in 44s
+13 actionable tasks: 6 executed, 7 from cache
+Configuration cache entry discarded with 1 problem.
