@@ -9,10 +9,11 @@
 - Nothing happened after tapping **Settings > Display > Show correspondent names**
 - Nothing happened after tapping **Settings > Display > Correspondent above subject**
 - Nothing happened after tapping **Settings > Display > Show contact names**
+- Nothing happened after tapping **Settings > Display > Stars indicate flagged messages**
 - Nothing happened after tapping **Settings > Display > Colorize contacts**
-- Nothing happened after tapping **Settings > Display > Show correspondent names rather than their email addresses**
 - Nothing happened after tapping **Settings > Display > Contact name color**
 - Nothing happened after tapping **Settings > Display > Show contact pictures**
+- Nothing happened after tapping **Settings > Display > Use recipient names from Contacts when available**
 - Nothing happened after tapping **Settings > Display > Colorize contact pictures**
 - Nothing happened after tapping **Settings > Display > Change colour when read**
 - Nothing happened after tapping **Settings > Display > Threaded view**
@@ -20,33 +21,7 @@
 - Nothing happened after tapping **Settings > Display > Fixed-width fonts**
 - Nothing happened after tapping **Settings > Display > Group messages by conversation**
 - Nothing happened after tapping **Settings > Display > Auto-fit messages**
-- Nothing happened after tapping **Settings > Mail notifications > Disable notifications**
-- Nothing happened after tapping **Settings > Mail notifications > Quiet Time starts**
-- Nothing happened after tapping **Settings > Mail notifications > Quiet Time ends**
-- Nothing happened after tapping **Settings > Mail notifications > Completely disable notifications during Quiet Time**
-- Nothing happened after tapping **Settings > Mail notifications > Show contact pictures in notifications**
-- Nothing happened after tapping **Settings > Import from K-9 Mail or Thunderbird > Import from app**
-- Nothing happened after tapping **Settings > Import from K-9 Mail or Thunderbird > Import**
-- CRASH after tapping **Settings > About Scan from Thunderbird on your computer**
-```
-FATAL EXCEPTION: main
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 4514
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@f7d75ec, androidx.compose.runtime.BroadcastFrameClock@2e14db5, androidx.compose.runtime.LaunchedEffectImpl@972491f, StandaloneCoroutine{Cancelling}@e996c4a, AndroidUiDispatcher@18dd7bb]
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-05 16:40:33.733  4514  4514 E AndroidRuntime: 	... 10 more
-
-```
+- Nothing happened after tapping **Settings > Make it yours > Mail, tab 1 of 4**
 Screen: large-text, 1080x2400, text 1.5x
 
 
@@ -73,93 +48,266 @@ light: first open 5
 ![light: main screen](shots/006-light-main-screen.png)  
 light: main screen
 
-![light: tab Mail, tab 1 of 4](shots/007-light-tab-mail-tab-1-of-4.png)  
+![light: main screen: Select](shots/007-light-main-screen-select.png)  
+light: main screen: Select
+
+- light: main screen: opened Select
+
+![light: main screen: Select > Switch account (changed)](shots/008-light-main-screen-select-switch-account-changed.png)  
+light: main screen: Select > Switch account (changed)
+
+![light: tab Mail, tab 1 of 4](shots/009-light-tab-mail-tab-1-of-4.png)  
 light: tab Mail, tab 1 of 4
 
-![light: tab Folders, tab 2 of 4](shots/008-light-tab-folders-tab-2-of-4.png)  
+![light: tab Mail, tab 1 of 4: Select](shots/010-light-tab-mail-tab-1-of-4-select.png)  
+light: tab Mail, tab 1 of 4: Select
+
+- light: tab Mail, tab 1 of 4: opened Select
+
+![light: tab Mail, tab 1 of 4: Select > Switch account (changed)](shots/011-light-tab-mail-tab-1-of-4-select-switch-account-changed.png)  
+light: tab Mail, tab 1 of 4: Select > Switch account (changed)
+
+![light: tab Folders, tab 2 of 4](shots/012-light-tab-folders-tab-2-of-4.png)  
 light: tab Folders, tab 2 of 4
 
-![light: tab Accounts, tab 3 of 4](shots/009-light-tab-accounts-tab-3-of-4.png)  
+![light: tab Accounts, tab 3 of 4](shots/013-light-tab-accounts-tab-3-of-4.png)  
 light: tab Accounts, tab 3 of 4
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread](shots/010-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread](shots/014-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread
 
-- light: tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
+- light: tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 6 unread
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)](shots/011-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Switch account (changed)](shots/015-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Switch account (changed)
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)](shots/012-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Sort by… (changed)](shots/016-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Sort by… (changed)
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)](shots/013-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Filter (changed)](shots/017-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Filter (changed)
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)](shots/014-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > More options (changed)](shots/018-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > More options (changed)
 
-![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)](shots/015-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
-light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)
+![light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Inbox, 6 unread (changed)](shots/019-light-tab-accounts-tab-3-of-4-demo-example-com-demo-example-.png)  
+light: tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Inbox, 6 unread (changed)
 
-![light: tab Settings, tab 4 of 4](shots/016-light-tab-settings-tab-4-of-4.png)  
+![light: tab Settings, tab 4 of 4](shots/020-light-tab-settings-tab-4-of-4.png)  
 light: tab Settings, tab 4 of 4
 
-![light: top bar Switch account](shots/017-light-top-bar-switch-account.png)  
+![light: top bar Switch account](shots/021-light-top-bar-switch-account.png)  
 light: top bar Switch account
 
-![light: top bar Sort by…](shots/018-light-top-bar-sort-by.png)  
+![light: top bar Sort by…](shots/022-light-top-bar-sort-by.png)  
 light: top bar Sort by…
 
-![light: top bar Filter](shots/019-light-top-bar-filter.png)  
+![light: top bar Filter](shots/023-light-top-bar-filter.png)  
 light: top bar Filter
 
-![light: top bar More options](shots/020-light-top-bar-more-options.png)  
+![light: top bar More options](shots/024-light-top-bar-more-options.png)  
 light: top bar More options
 
-![light: top bar Search mail, people, attachments](shots/021-light-top-bar-search-mail-people-attachments.png)  
+![light: top bar Search mail, people, attachments](shots/025-light-top-bar-search-mail-people-attachments.png)  
 light: top bar Search mail, people, attachments
 
-![light: top bar Select](shots/022-light-top-bar-select.png)  
+![light: top bar Select](shots/026-light-top-bar-select.png)  
 light: top bar Select
 
-![light: top bar Add star](shots/023-light-top-bar-add-star.png)  
+![light: top bar Add star](shots/027-light-top-bar-add-star.png)  
 light: top bar Add star
 
-![light: settings](shots/024-light-settings.png)  
+![light: settings](shots/028-light-settings.png)  
 light: settings
 
-![Settings > Accounts, 1 account](shots/025-settings-accounts-1-account.png)  
-Settings > Accounts, 1 account
+![Settings > Plenty Connect](shots/029-settings-plenty-connect.png)  
+Settings > Plenty Connect
 
-- Settings > Accounts, 1 account: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Display](shots/026-settings-display.png)  
+![Settings > Plenty Connect > Scan the QR code](shots/030-settings-plenty-connect-scan-the-qr-code.png)  
+Settings > Plenty Connect > Scan the QR code
+
+- Settings > Plenty Connect > Scan the QR code: opened a new screen or dialog
+
+![Settings > Plenty Connect > About Scan the QR code](shots/031-settings-plenty-connect-about-scan-the-qr-code.png)  
+Settings > Plenty Connect > About Scan the QR code
+
+- Settings > Plenty Connect > About Scan the QR code: opened a new screen or dialog
+
+![Settings > Plenty Connect > Paste a join link](shots/032-settings-plenty-connect-paste-a-join-link.png)  
+Settings > Plenty Connect > Paste a join link
+
+- Settings > Plenty Connect > Paste a join link: opened a new screen or dialog
+
+![Settings > Other ways to sync](shots/033-settings-other-ways-to-sync.png)  
+Settings > Other ways to sync
+
+- Settings > Other ways to sync: opened a new screen or dialog
+
+![Settings > Other ways to sync > Sync with your other phone, Off](shots/034-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
+Settings > Other ways to sync > Sync with your other phone, Off
+
+- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen or dialog
+
+![Settings > Other ways to sync > About Sync with your other phone](shots/035-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
+Settings > Other ways to sync > About Sync with your other phone
+
+- Settings > Other ways to sync > About Sync with your other phone: opened a new screen or dialog
+
+![Settings > Other ways to sync > Sync through a folder, Off](shots/036-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
+Settings > Other ways to sync > Sync through a folder, Off
+
+- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen or dialog
+
+![Settings > Other ways to sync > About Sync through a folder](shots/037-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
+Settings > Other ways to sync > About Sync through a folder
+
+- Settings > Other ways to sync > About Sync through a folder: opened a new screen or dialog
+
+![Settings > Your data](shots/038-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen or dialog
+
+![Settings > Your data > Choose what to export](shots/039-settings-your-data-choose-what-to-export.png)  
+Settings > Your data > Choose what to export
+
+- Settings > Your data > Choose what to export: opened a new screen or dialog
+
+![Settings > Your data > About Choose what to export](shots/040-settings-your-data-about-choose-what-to-export.png)  
+Settings > Your data > About Choose what to export
+
+- Settings > Your data > About Choose what to export: opened a new screen or dialog
+
+- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
+
+![Settings > Your data > About Choose what to import](shots/041-settings-your-data-about-choose-what-to-import.png)  
+Settings > Your data > About Choose what to import
+
+- Settings > Your data > About Choose what to import: opened a new screen or dialog
+
+![Settings > Your data > Move to a new phone](shots/042-settings-your-data-move-to-a-new-phone.png)  
+Settings > Your data > Move to a new phone
+
+- Settings > Your data > Move to a new phone: opened a new screen or dialog
+
+![Settings > Your data > About Move to a new phone](shots/043-settings-your-data-about-move-to-a-new-phone.png)  
+Settings > Your data > About Move to a new phone
+
+- Settings > Your data > About Move to a new phone: opened a new screen or dialog
+
+![Settings > Your data > What's stored](shots/044-settings-your-data-what-s-stored.png)  
+Settings > Your data > What's stored
+
+- Settings > Your data > What's stored: opened a new screen or dialog
+
+![Settings > Your data > About What's stored](shots/045-settings-your-data-about-what-s-stored.png)  
+Settings > Your data > About What's stored
+
+- Settings > Your data > About What's stored: opened a new screen or dialog
+
+![Settings > Backups](shots/046-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
+
+![Settings > Backups > Plenty Connect](shots/047-settings-backups-plenty-connect.png)  
+Settings > Backups > Plenty Connect
+
+- Settings > Backups > Plenty Connect: opened a new screen or dialog
+
+![Settings > Backups > Backup passphrase, Not set](shots/048-settings-backups-backup-passphrase-not-set.png)  
+Settings > Backups > Backup passphrase, Not set
+
+- Settings > Backups > Backup passphrase, Not set: opened a new screen or dialog
+
+![Settings > Backups > About Backup passphrase](shots/049-settings-backups-about-backup-passphrase.png)  
+Settings > Backups > About Backup passphrase
+
+- Settings > Backups > About Backup passphrase: opened a new screen or dialog
+
+![Settings > Backups > Restore from a backup](shots/050-settings-backups-restore-from-a-backup.png)  
+Settings > Backups > Restore from a backup
+
+- Settings > Backups > Restore from a backup: opened a new screen or dialog
+
+![Settings > Backups > About Restore from a backup](shots/051-settings-backups-about-restore-from-a-backup.png)  
+Settings > Backups > About Restore from a backup
+
+- Settings > Backups > About Restore from a backup: opened a new screen or dialog
+
+![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/052-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
+Settings > Backups > Import from K-9 Mail or Thunderbird
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+
+![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/053-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
+Settings > Backups > About Import from K-9 Mail or Thunderbird
+
+- Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+
+![Settings > Backups > Scan from Thunderbird on your computer](shots/054-settings-backups-scan-from-thunderbird-on-your-computer.png)  
+Settings > Backups > Scan from Thunderbird on your computer
+
+- Settings > Backups > Scan from Thunderbird on your computer: opened a new screen or dialog
+
+![Settings > Backups > About Scan from Thunderbird on your computer](shots/055-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
+Settings > Backups > About Scan from Thunderbird on your computer
+
+- Settings > Backups > About Scan from Thunderbird on your computer: opened a new screen or dialog
+
+![Settings > Backups > Export settings](shots/056-settings-backups-export-settings.png)  
+Settings > Backups > Export settings
+
+- Settings > Backups > Export settings: opened a new screen or dialog
+
+![Settings > Backups > About Export settings](shots/057-settings-backups-about-export-settings.png)  
+Settings > Backups > About Export settings
+
+- Settings > Backups > About Export settings: opened a new screen or dialog
+
+![Settings > Accounts](shots/058-settings-accounts.png)  
+Settings > Accounts
+
+- Settings > Accounts: opened a new screen or dialog
+
+![Settings > Accounts > demo@example.com](shots/059-settings-accounts-demo-example-com.png)  
+Settings > Accounts > demo@example.com
+
+- Settings > Accounts > demo@example.com: opened a new screen or dialog
+
+![Settings > Accounts > Add an account](shots/060-settings-accounts-add-an-account.png)  
+Settings > Accounts > Add an account
+
+- Settings > Accounts > Add an account: opened a new screen or dialog
+
+![Settings > Display](shots/061-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen or dialog
 
-![Settings > Display > Search](shots/027-settings-display-search.png)  
+![Settings > Display > Search](shots/062-settings-display-search.png)  
 Settings > Display > Search
 
 - Settings > Display > Search: opened a new screen or dialog
 
-![Settings > Display > Fixed message theme](shots/028-settings-display-fixed-message-theme.png)  
+![Settings > Display > Fixed message theme](shots/063-settings-display-fixed-message-theme.png)  
 Settings > Display > Fixed message theme
 
 - Settings > Display > Fixed message theme: opened a new screen or dialog
 
-![Settings > Display > Message view theme](shots/029-settings-display-message-view-theme.png)  
+![Settings > Display > Message view theme](shots/064-settings-display-message-view-theme.png)  
 Settings > Display > Message view theme
 
 - Settings > Display > Message view theme: opened a new screen or dialog
 
-![Settings > Display > Composer theme](shots/030-settings-display-composer-theme.png)  
+![Settings > Display > Composer theme](shots/065-settings-display-composer-theme.png)  
 Settings > Display > Composer theme
 
 - Settings > Display > Composer theme: opened a new screen or dialog
 
-![Settings > Display > Animation](shots/031-settings-display-animation.png)  
+![Settings > Display > Animation](shots/066-settings-display-animation.png)  
 Settings > Display > Animation
 
 - Settings > Display > Animation: opened a new screen or dialog
@@ -170,17 +318,17 @@ Settings > Display > Animation
 
 - Settings > Display > Show starred count: **nothing happened**
 
-![Settings > Display > Density](shots/032-settings-display-density.png)  
+![Settings > Display > Density](shots/067-settings-display-density.png)  
 Settings > Display > Density
 
 - Settings > Display > Density: opened a new screen or dialog
 
-![Settings > Display > Preview lines](shots/033-settings-display-preview-lines.png)  
+![Settings > Display > Preview lines](shots/068-settings-display-preview-lines.png)  
 Settings > Display > Preview lines
 
 - Settings > Display > Preview lines: opened a new screen or dialog
 
-![Settings > Display > Date/Time Format](shots/034-settings-display-date-time-format.png)  
+![Settings > Display > Date/Time Format](shots/069-settings-display-date-time-format.png)  
 Settings > Display > Date/Time Format
 
 - Settings > Display > Date/Time Format: opened a new screen or dialog
@@ -193,13 +341,15 @@ Settings > Display > Date/Time Format
 
 - Settings > Display > Show contact names: **nothing happened**
 
-- Settings > Display > Colorize contacts: **nothing happened**
+- Settings > Display > Stars indicate flagged messages: **nothing happened**
 
-- Settings > Display > Show correspondent names rather than their email addresses: **nothing happened**
+- Settings > Display > Colorize contacts: **nothing happened**
 
 - Settings > Display > Contact name color: **nothing happened**
 
 - Settings > Display > Show contact pictures: **nothing happened**
+
+- Settings > Display > Use recipient names from Contacts when available: **nothing happened**
 
 - Settings > Display > Colorize contact pictures: **nothing happened**
 
@@ -209,14 +359,14 @@ Settings > Display > Date/Time Format
 
 - Settings > Display > Show floating compose button: **nothing happened**
 
-![Settings > Display > Show split-screen](shots/035-settings-display-show-split-screen.png)  
+![Settings > Display > Show split-screen](shots/070-settings-display-show-split-screen.png)  
 Settings > Display > Show split-screen
 
 - Settings > Display > Show split-screen: opened a new screen or dialog
 
 - Settings > Display > Fixed-width fonts: **nothing happened**
 
-![Settings > Display > Visible message actions](shots/036-settings-display-visible-message-actions.png)  
+![Settings > Display > Visible message actions](shots/071-settings-display-visible-message-actions.png)  
 Settings > Display > Visible message actions
 
 - Settings > Display > Visible message actions: opened a new screen or dialog
@@ -225,371 +375,434 @@ Settings > Display > Visible message actions
 
 - Settings > Display > Auto-fit messages: **nothing happened**
 
-![Settings > Display > Body Content-Type](shots/037-settings-display-body-content-type.png)  
+![Settings > Display > Body Content-Type](shots/072-settings-display-body-content-type.png)  
 Settings > Display > Body Content-Type
 
 - Settings > Display > Body Content-Type: opened a new screen or dialog
 
-![Settings > Interaction](shots/038-settings-interaction.png)  
+![Settings > Interaction](shots/073-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen or dialog
 
-![Settings > Interaction > Search](shots/039-settings-interaction-search.png)  
+![Settings > Interaction > Search](shots/074-settings-interaction-search.png)  
 Settings > Interaction > Search
 
 - Settings > Interaction > Search: opened a new screen or dialog
 
-![Settings > Interaction > Volume key navigation](shots/040-settings-interaction-volume-key-navigation.png)  
+![Settings > Interaction > Volume key navigation](shots/075-settings-interaction-volume-key-navigation.png)  
 Settings > Interaction > Volume key navigation
 
 - Settings > Interaction > Volume key navigation: opened a new screen or dialog
 
-![Settings > Interaction > After deleting or moving a message](shots/041-settings-interaction-after-deleting-or-moving-a-message.png)  
+![Settings > Interaction > After deleting or moving a message](shots/076-settings-interaction-after-deleting-or-moving-a-message.png)  
 Settings > Interaction > After deleting or moving a message
 
 - Settings > Interaction > After deleting or moving a message: opened a new screen or dialog
 
-![Settings > Interaction > After marking a message as unread](shots/042-settings-interaction-after-marking-a-message-as-unread.png)  
+![Settings > Interaction > After marking a message as unread](shots/077-settings-interaction-after-marking-a-message-as-unread.png)  
 Settings > Interaction > After marking a message as unread
 
 - Settings > Interaction > After marking a message as unread: opened a new screen or dialog
 
-![Settings > Interaction > Confirm actions](shots/043-settings-interaction-confirm-actions.png)  
+![Settings > Interaction > Confirm actions](shots/078-settings-interaction-confirm-actions.png)  
 Settings > Interaction > Confirm actions
 
 - Settings > Interaction > Confirm actions: opened a new screen or dialog
 
-![Settings > Interaction > Swipe actions](shots/044-settings-interaction-swipe-actions.png)  
+![Settings > Interaction > Swipe actions](shots/079-settings-interaction-swipe-actions.png)  
 Settings > Interaction > Swipe actions
 
 - Settings > Interaction > Swipe actions: opened a new screen or dialog
 
-![Settings > Swipe actions](shots/045-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/080-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen or dialog
 
-![Settings > Swipe actions > Search](shots/046-settings-swipe-actions-search.png)  
+![Settings > Swipe actions > Search](shots/081-settings-swipe-actions-search.png)  
 Settings > Swipe actions > Search
 
 - Settings > Swipe actions > Search: opened a new screen or dialog
 
-![Settings > Swipe actions > Right swipe](shots/047-settings-swipe-actions-right-swipe.png)  
+![Settings > Swipe actions > Right swipe](shots/082-settings-swipe-actions-right-swipe.png)  
 Settings > Swipe actions > Right swipe
 
 - Settings > Swipe actions > Right swipe: opened a new screen or dialog
 
-![Settings > Swipe actions > Left swipe](shots/048-settings-swipe-actions-left-swipe.png)  
+![Settings > Swipe actions > Left swipe](shots/083-settings-swipe-actions-left-swipe.png)  
 Settings > Swipe actions > Left swipe
 
 - Settings > Swipe actions > Left swipe: opened a new screen or dialog
 
-![Settings > Background sync](shots/049-settings-background-sync.png)  
+![Settings > Background sync](shots/084-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen or dialog
 
-![Settings > Background sync > Search](shots/050-settings-background-sync-search.png)  
+![Settings > Background sync > Search](shots/085-settings-background-sync-search.png)  
 Settings > Background sync > Search
 
 - Settings > Background sync > Search: opened a new screen or dialog
 
-![Settings > Background sync > Background sync](shots/051-settings-background-sync-background-sync.png)  
+![Settings > Background sync > Background sync](shots/086-settings-background-sync-background-sync.png)  
 Settings > Background sync > Background sync
 
 - Settings > Background sync > Background sync: opened a new screen or dialog
 
-![Settings > Make it yours](shots/052-settings-make-it-yours.png)  
+![Settings > Notifications](shots/087-settings-notifications.png)  
+Settings > Notifications
+
+- Settings > Notifications: opened a new screen or dialog
+
+![Settings > Notifications > Mail notifications](shots/088-settings-notifications-mail-notifications.png)  
+Settings > Notifications > Mail notifications
+
+- Settings > Notifications > Mail notifications: opened a new screen or dialog
+
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
+
+![Settings > Notifications > About Notification settings](shots/089-settings-notifications-about-notification-settings.png)  
+Settings > Notifications > About Notification settings
+
+- Settings > Notifications > About Notification settings: opened a new screen or dialog
+
+![Settings > Permissions](shots/090-settings-permissions.png)  
+Settings > Permissions
+
+- Settings > Permissions: opened a new screen or dialog
+
+- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
+
+![Settings > Permissions > About Notifications](shots/091-settings-permissions-about-notifications.png)  
+Settings > Permissions > About Notifications
+
+- Settings > Permissions > About Notifications: opened a new screen or dialog
+
+- Settings > Permissions > Contacts, Allowed: opened another app (com.android.settings)
+
+![Settings > Permissions > About Contacts](shots/092-settings-permissions-about-contacts.png)  
+Settings > Permissions > About Contacts
+
+- Settings > Permissions > About Contacts: opened a new screen or dialog
+
+- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
+
+![Settings > Permissions > About Camera](shots/093-settings-permissions-about-camera.png)  
+Settings > Permissions > About Camera
+
+- Settings > Permissions > About Camera: opened a new screen or dialog
+
+- Settings > Permissions > Alarms and reminders, Not allowed: opened another app (com.android.settings)
+
+![Settings > Permissions > About Alarms and reminders](shots/094-settings-permissions-about-alarms-and-reminders.png)  
+Settings > Permissions > About Alarms and reminders
+
+- Settings > Permissions > About Alarms and reminders: opened a new screen or dialog
+
+- Settings > Permissions > App permissions: opened another app (com.android.settings)
+
+![Settings > Permissions > About App permissions](shots/095-settings-permissions-about-app-permissions.png)  
+Settings > Permissions > About App permissions
+
+- Settings > Permissions > About App permissions: opened a new screen or dialog
+
+![Settings > Make it yours](shots/096-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/053-settings-accessibility.png)  
-Settings > Accessibility
+![Settings > Make it yours > Light or dark, Follow phone](shots/097-settings-make-it-yours-light-or-dark-follow-phone.png)  
+Settings > Make it yours > Light or dark, Follow phone
 
-- Settings > Accessibility: opened a new screen or dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
 
-![Settings > Language and region](shots/054-settings-language-and-region.png)  
-Settings > Language and region
+![Settings > Make it yours > About Light or dark](shots/098-settings-make-it-yours-about-light-or-dark.png)  
+Settings > Make it yours > About Light or dark
 
-- Settings > Language and region: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
 
-![Settings > Mail notifications](shots/055-settings-mail-notifications.png)  
-Settings > Mail notifications
+![Settings > Make it yours > Style, Plenty](shots/099-settings-make-it-yours-style-plenty.png)  
+Settings > Make it yours > Style, Plenty
 
-- Settings > Mail notifications: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
 
-![Settings > Mail notifications > Search](shots/056-settings-mail-notifications-search.png)  
-Settings > Mail notifications > Search
+![Settings > Make it yours > About Style](shots/100-settings-make-it-yours-about-style.png)  
+Settings > Make it yours > About Style
 
-- Settings > Mail notifications > Search: opened a new screen or dialog
+- Settings > Make it yours > About Style: opened a new screen or dialog
 
-![Settings > Mail notifications > Quiet Time](shots/057-settings-mail-notifications-quiet-time.png)  
-Settings > Mail notifications > Quiet Time
+- Settings > Make it yours > True black in dark mode: changed something on the page
 
-- Settings > Mail notifications > Quiet Time: opened a new screen or dialog
+![Settings > Make it yours > True black in dark mode (changed)](shots/101-settings-make-it-yours-true-black-in-dark-mode-changed.png)  
+Settings > Make it yours > True black in dark mode (changed)
 
-- Settings > Mail notifications > Disable notifications: **nothing happened**
+![Settings > Make it yours > About True black in dark mode](shots/102-settings-make-it-yours-about-true-black-in-dark-mode.png)  
+Settings > Make it yours > About True black in dark mode
 
-- Settings > Mail notifications > Quiet Time starts: **nothing happened**
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
 
-- Settings > Mail notifications > Quiet Time ends: **nothing happened**
+![Settings > Make it yours > Use the Plenty Apps colours](shots/103-settings-make-it-yours-use-the-plenty-apps-colours.png)  
+Settings > Make it yours > Use the Plenty Apps colours
 
-![Settings > Mail notifications > Lock Screen Notifications](shots/058-settings-mail-notifications-lock-screen-notifications.png)  
-Settings > Mail notifications > Lock Screen Notifications
+- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
 
-- Settings > Mail notifications > Lock Screen Notifications: opened a new screen or dialog
+![Settings > Make it yours > Switch account](shots/104-settings-make-it-yours-switch-account.png)  
+Settings > Make it yours > Switch account
 
-![Settings > Mail notifications > Notification actions](shots/059-settings-mail-notifications-notification-actions.png)  
-Settings > Mail notifications > Notification actions
+- Settings > Make it yours > Switch account: opened a new screen or dialog
 
-- Settings > Mail notifications > Notification actions: opened a new screen or dialog
+![Settings > Make it yours > Sort by…](shots/105-settings-make-it-yours-sort-by.png)  
+Settings > Make it yours > Sort by…
 
-- Settings > Mail notifications > Completely disable notifications during Quiet Time: **nothing happened**
+- Settings > Make it yours > Sort by…: opened a new screen or dialog
 
-- Settings > Mail notifications > Show contact pictures in notifications: **nothing happened**
+![Settings > Make it yours > Compose](shots/106-settings-make-it-yours-compose.png)  
+Settings > Make it yours > Compose
 
-- Settings > Notification settings: opened another app (com.android.settings)
+- Settings > Make it yours > Compose: opened a new screen or dialog
 
-![Settings > About Notification settings](shots/060-settings-about-notification-settings.png)  
-Settings > About Notification settings
+![Settings > Make it yours > Filter](shots/107-settings-make-it-yours-filter.png)  
+Settings > Make it yours > Filter
 
-- Settings > About Notification settings: opened a new screen or dialog
+- Settings > Make it yours > Filter: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/061-settings-plenty-connect.png)  
-Settings > Plenty Connect
+![Settings > Make it yours > Search mail, people, attachments](shots/108-settings-make-it-yours-search-mail-people-attachments.png)  
+Settings > Make it yours > Search mail, people, attachments
 
-- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Make it yours > Search mail, people, attachments: opened a new screen or dialog
 
-![Settings > Back up accounts and settings](shots/062-settings-back-up-accounts-and-settings.png)  
-Settings > Back up accounts and settings
+![Settings > Make it yours > Localpart of email address exceeds 64 characters – You should still be able to read this message.](shots/109-settings-make-it-yours-localpart-of-email-address-exceeds-64.png)  
+Settings > Make it yours > Localpart of email address exceeds 64 characters – You should still be able to read this message.
 
-- Settings > Back up accounts and settings: opened a new screen or dialog
+- Settings > Make it yours > Localpart of email address exceeds 64 characters – You should still be able to read this message.: opened a new screen or dialog
 
-![Settings > Your data](shots/063-settings-your-data.png)  
-Settings > Your data
+![Settings > Make it yours > data@example.com](shots/110-settings-make-it-yours-data-example-com.png)  
+Settings > Make it yours > data@example.com
 
-- Settings > Your data: opened a new screen or dialog
+- Settings > Make it yours > data@example.com: opened a new screen or dialog
 
-![Settings > Import from K-9 Mail or Thunderbird](shots/064-settings-import-from-k-9-mail-or-thunderbird.png)  
-Settings > Import from K-9 Mail or Thunderbird
+- Settings > Make it yours > Add star: changed something on the page
 
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+![Settings > Make it yours > Add star (changed)](shots/111-settings-make-it-yours-add-star-changed.png)  
+Settings > Make it yours > Add star (changed)
 
-- Settings > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
+![Settings > Make it yours > bob@example.com](shots/112-settings-make-it-yours-bob-example-com.png)  
+Settings > Make it yours > bob@example.com
 
-![Settings > Import from K-9 Mail or Thunderbird > Scan QR code](shots/065-settings-import-from-k-9-mail-or-thunderbird-scan-qr-code.png)  
-Settings > Import from K-9 Mail or Thunderbird > Scan QR code
+- Settings > Make it yours > bob@example.com: opened a new screen or dialog
 
-- Settings > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen or dialog
+![Settings > Make it yours > from1@example.com](shots/113-settings-make-it-yours-from1-example-com.png)  
+Settings > Make it yours > from1@example.com
 
-- Settings > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
+- Settings > Make it yours > from1@example.com: opened a new screen or dialog
 
-- Settings > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
+![Settings > Make it yours > thunderbird@example.com](shots/114-settings-make-it-yours-thunderbird-example-com.png)  
+Settings > Make it yours > thunderbird@example.com
 
-![Settings > About Import from K-9 Mail or Thunderbird](shots/066-settings-about-import-from-k-9-mail-or-thunderbird.png)  
-Settings > About Import from K-9 Mail or Thunderbird
+- Settings > Make it yours > thunderbird@example.com: opened a new screen or dialog
 
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+- Settings > Make it yours > Mail, tab 1 of 4: **nothing happened**
 
-![Settings > Scan from Thunderbird on your computer](shots/067-settings-scan-from-thunderbird-on-your-computer.png)  
-Settings > Scan from Thunderbird on your computer
+![Settings > Make it yours > Folders, tab 2 of 4](shots/115-settings-make-it-yours-folders-tab-2-of-4.png)  
+Settings > Make it yours > Folders, tab 2 of 4
 
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
+- Settings > Make it yours > Folders, tab 2 of 4: opened a new screen or dialog
 
-- Settings > About Scan from Thunderbird on your computer: **crashed**
+![Settings > Make it yours > Accounts, tab 3 of 4](shots/116-settings-make-it-yours-accounts-tab-3-of-4.png)  
+Settings > Make it yours > Accounts, tab 3 of 4
+
+- Settings > Make it yours > Accounts, tab 3 of 4: opened a new screen or dialog
+
+![Settings > Make it yours > Settings, tab 4 of 4](shots/117-settings-make-it-yours-settings-tab-4-of-4.png)  
+Settings > Make it yours > Settings, tab 4 of 4
+
+- Settings > Make it yours > Settings, tab 4 of 4: opened a new screen or dialog
 
 
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/068-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/118-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/069-dark-true-black-first-open-2.png)  
+![dark (true black): first open 2](shots/119-dark-true-black-first-open-2.png)  
 dark (true black): first open 2
 
-![dark (true black): first open 3](shots/070-dark-true-black-first-open-3.png)  
+![dark (true black): first open 3](shots/120-dark-true-black-first-open-3.png)  
 dark (true black): first open 3
 
-![dark (true black): first open 4](shots/071-dark-true-black-first-open-4.png)  
+![dark (true black): first open 4](shots/121-dark-true-black-first-open-4.png)  
 dark (true black): first open 4
 
-![dark (true black): first open 5](shots/072-dark-true-black-first-open-5.png)  
+![dark (true black): first open 5](shots/122-dark-true-black-first-open-5.png)  
 dark (true black): first open 5
 
 - test data from tools/screens_seed.sh: added
 
-![dark (true black): main screen](shots/073-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/123-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): tab Mail, tab 1 of 4](shots/074-dark-true-black-tab-mail-tab-1-of-4.png)  
+![dark (true black): main screen: Select](shots/124-dark-true-black-main-screen-select.png)  
+dark (true black): main screen: Select
+
+- dark (true black): main screen: opened Select
+
+![dark (true black): main screen: Select > Switch account (changed)](shots/125-dark-true-black-main-screen-select-switch-account-changed.png)  
+dark (true black): main screen: Select > Switch account (changed)
+
+![dark (true black): tab Mail, tab 1 of 4](shots/126-dark-true-black-tab-mail-tab-1-of-4.png)  
 dark (true black): tab Mail, tab 1 of 4
 
-![dark (true black): tab Folders, tab 2 of 4](shots/075-dark-true-black-tab-folders-tab-2-of-4.png)  
+![dark (true black): tab Mail, tab 1 of 4: Select](shots/127-dark-true-black-tab-mail-tab-1-of-4-select.png)  
+dark (true black): tab Mail, tab 1 of 4: Select
+
+- dark (true black): tab Mail, tab 1 of 4: opened Select
+
+![dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)](shots/128-dark-true-black-tab-mail-tab-1-of-4-select-switch-account-ch.png)  
+dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)
+
+![dark (true black): tab Folders, tab 2 of 4](shots/129-dark-true-black-tab-folders-tab-2-of-4.png)  
 dark (true black): tab Folders, tab 2 of 4
 
-![dark (true black): tab Accounts, tab 3 of 4](shots/076-dark-true-black-tab-accounts-tab-3-of-4.png)  
+![dark (true black): tab Accounts, tab 3 of 4](shots/130-dark-true-black-tab-accounts-tab-3-of-4.png)  
 dark (true black): tab Accounts, tab 3 of 4
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread](shots/077-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread](shots/131-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread
 
-- dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
+- dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 6 unread
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)](shots/078-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Switch account (changed)](shots/132-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Switch account (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)](shots/079-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Sort by… (changed)](shots/133-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Sort by… (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)](shots/080-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Filter (changed)](shots/134-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Filter (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)](shots/081-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > More options (changed)](shots/135-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > More options (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)](shots/082-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
-dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Inbox, 6 unread (changed)](shots/136-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 6 unread > Inbox, 6 unread (changed)
 
-![dark (true black): tab Settings, tab 4 of 4](shots/083-dark-true-black-tab-settings-tab-4-of-4.png)  
+![dark (true black): tab Settings, tab 4 of 4](shots/137-dark-true-black-tab-settings-tab-4-of-4.png)  
 dark (true black): tab Settings, tab 4 of 4
 
-![dark (true black): top bar Switch account](shots/084-dark-true-black-top-bar-switch-account.png)  
+![dark (true black): top bar Switch account](shots/138-dark-true-black-top-bar-switch-account.png)  
 dark (true black): top bar Switch account
 
-![dark (true black): top bar Sort by…](shots/085-dark-true-black-top-bar-sort-by.png)  
+![dark (true black): top bar Sort by…](shots/139-dark-true-black-top-bar-sort-by.png)  
 dark (true black): top bar Sort by…
 
-![dark (true black): top bar Filter](shots/086-dark-true-black-top-bar-filter.png)  
+![dark (true black): top bar Filter](shots/140-dark-true-black-top-bar-filter.png)  
 dark (true black): top bar Filter
 
-![dark (true black): top bar More options](shots/087-dark-true-black-top-bar-more-options.png)  
+![dark (true black): top bar More options](shots/141-dark-true-black-top-bar-more-options.png)  
 dark (true black): top bar More options
 
-![dark (true black): top bar Search mail, people, attachments](shots/088-dark-true-black-top-bar-search-mail-people-attachments.png)  
+![dark (true black): top bar Search mail, people, attachments](shots/142-dark-true-black-top-bar-search-mail-people-attachments.png)  
 dark (true black): top bar Search mail, people, attachments
 
-![dark (true black): top bar Select](shots/089-dark-true-black-top-bar-select.png)  
+![dark (true black): top bar Select](shots/143-dark-true-black-top-bar-select.png)  
 dark (true black): top bar Select
 
-![dark (true black): top bar Add star](shots/090-dark-true-black-top-bar-add-star.png)  
+![dark (true black): top bar Add star](shots/144-dark-true-black-top-bar-add-star.png)  
 dark (true black): top bar Add star
 
-![dark (true black): settings](shots/091-dark-true-black-settings.png)  
+![dark (true black): settings](shots/145-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Accounts, 1 account](shots/092-settings-accounts-1-account.png)  
-Settings > Accounts, 1 account
-
-- Settings > Accounts, 1 account: opened a new screen or dialog
-
-![Settings > Display](shots/093-settings-display.png)  
-Settings > Display
-
-- Settings > Display: opened a new screen or dialog
-
-![Settings > Interaction](shots/094-settings-interaction.png)  
-Settings > Interaction
-
-- Settings > Interaction: opened a new screen or dialog
-
-![Settings > Swipe actions](shots/095-settings-swipe-actions.png)  
-Settings > Swipe actions
-
-- Settings > Swipe actions: opened a new screen or dialog
-
-![Settings > Background sync](shots/096-settings-background-sync.png)  
-Settings > Background sync
-
-- Settings > Background sync: opened a new screen or dialog
-
-![Settings > Make it yours](shots/097-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/098-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/099-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-![Settings > Mail notifications](shots/100-settings-mail-notifications.png)  
-Settings > Mail notifications
-
-- Settings > Mail notifications: opened a new screen or dialog
-
-- Settings > Notification settings: opened another app (com.android.settings)
-
-![Settings > About Notification settings](shots/101-settings-about-notification-settings.png)  
-Settings > About Notification settings
-
-- Settings > About Notification settings: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/102-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/146-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Back up accounts and settings](shots/103-settings-back-up-accounts-and-settings.png)  
-Settings > Back up accounts and settings
+![Settings > Other ways to sync](shots/147-settings-other-ways-to-sync.png)  
+Settings > Other ways to sync
 
-- Settings > Back up accounts and settings: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen or dialog
 
-![Settings > Your data](shots/104-settings-your-data.png)  
+![Settings > Your data](shots/148-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Import from K-9 Mail or Thunderbird](shots/105-settings-import-from-k-9-mail-or-thunderbird.png)  
-Settings > Import from K-9 Mail or Thunderbird
+![Settings > Backups](shots/149-settings-backups.png)  
+Settings > Backups
 
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+- Settings > Backups: opened a new screen or dialog
 
-![Settings > About Import from K-9 Mail or Thunderbird](shots/106-settings-about-import-from-k-9-mail-or-thunderbird.png)  
-Settings > About Import from K-9 Mail or Thunderbird
+![Settings > Accounts](shots/150-settings-accounts.png)  
+Settings > Accounts
 
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
+- Settings > Accounts: opened a new screen or dialog
 
-![Settings > Scan from Thunderbird on your computer](shots/107-settings-scan-from-thunderbird-on-your-computer.png)  
-Settings > Scan from Thunderbird on your computer
+![Settings > Display](shots/151-settings-display.png)  
+Settings > Display
 
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
+- Settings > Display: opened a new screen or dialog
 
-![Settings > About Scan from Thunderbird on your computer](shots/108-settings-about-scan-from-thunderbird-on-your-computer.png)  
-Settings > About Scan from Thunderbird on your computer
+![Settings > Interaction](shots/152-settings-interaction.png)  
+Settings > Interaction
 
-- Settings > About Scan from Thunderbird on your computer: opened a new screen or dialog
+- Settings > Interaction: opened a new screen or dialog
 
-![Settings > Export settings](shots/109-settings-export-settings.png)  
-Settings > Export settings
+![Settings > Swipe actions](shots/153-settings-swipe-actions.png)  
+Settings > Swipe actions
 
-- Settings > Export settings: opened a new screen or dialog
+- Settings > Swipe actions: opened a new screen or dialog
 
-![Settings > About Export settings](shots/110-settings-about-export-settings.png)  
-Settings > About Export settings
+![Settings > Background sync](shots/154-settings-background-sync.png)  
+Settings > Background sync
 
-- Settings > About Export settings: opened a new screen or dialog
+- Settings > Background sync: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/111-settings-privacy-and-security.png)  
+![Settings > Notifications](shots/155-settings-notifications.png)  
+Settings > Notifications
+
+- Settings > Notifications: opened a new screen or dialog
+
+![Settings > Permissions](shots/156-settings-permissions.png)  
+Settings > Permissions
+
+- Settings > Permissions: opened a new screen or dialog
+
+![Settings > Make it yours](shots/157-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/158-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/159-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+![Settings > Format](shots/160-settings-format.png)  
+Settings > Format
+
+- Settings > Format: opened a new screen or dialog
+
+![Settings > Privacy and security](shots/161-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/112-settings-advanced.png)  
+![Settings > Advanced](shots/162-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/113-settings-about.png)  
+![Settings > About](shots/163-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -598,5 +811,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/114-app-drawer.png)  
+![app drawer](shots/164-app-drawer.png)  
 app drawer

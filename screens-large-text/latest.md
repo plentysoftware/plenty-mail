@@ -1,32 +1,22 @@
 # screens-large-text: success
 
-- commit: 09fec170fb8c998a9b84ad5903ee81da3b1222a1
+- commit: 07ea5c336f581c65408ad36bbe2e35d8d3fa0718
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47538651863
-- time: 2026-12-05T16:50:43Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47641525665
+- time: 2026-12-06T12:16:04Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-/home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-/home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  n = find(name, clickable_only=True) or n
-Screen: large-text, 1080x2400, text 1.5x
-
-## light
-
-- test data from tools/screens_seed.sh: added
-- light: tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen or dialog
+- Settings > Backups > Scan from Thunderbird on your computer: opened a new screen or dialog
+- Settings > Backups > About Scan from Thunderbird on your computer: opened a new screen or dialog
+- Settings > Backups > Export settings: opened a new screen or dialog
+- Settings > Backups > About Export settings: opened a new screen or dialog
+- Settings > Accounts: opened a new screen or dialog
+- Settings > Accounts > demo@example.com: opened a new screen or dialog
+- Settings > Accounts > Add an account: opened a new screen or dialog
 - Settings > Display: opened a new screen or dialog
 - Settings > Display > Search: opened a new screen or dialog
 - Settings > Display > Fixed message theme: opened a new screen or dialog
@@ -43,10 +33,11 @@ Screen: large-text, 1080x2400, text 1.5x
 - Settings > Display > Show correspondent names: **nothing happened**
 - Settings > Display > Correspondent above subject: **nothing happened**
 - Settings > Display > Show contact names: **nothing happened**
+- Settings > Display > Stars indicate flagged messages: **nothing happened**
 - Settings > Display > Colorize contacts: **nothing happened**
-- Settings > Display > Show correspondent names rather than their email addresses: **nothing happened**
 - Settings > Display > Contact name color: **nothing happened**
 - Settings > Display > Show contact pictures: **nothing happened**
+- Settings > Display > Use recipient names from Contacts when available: **nothing happened**
 - Settings > Display > Colorize contact pictures: **nothing happened**
 - Settings > Display > Change colour when read: **nothing happened**
 - Settings > Display > Threaded view: **nothing happened**
@@ -71,57 +62,66 @@ Screen: large-text, 1080x2400, text 1.5x
 - Settings > Background sync: opened a new screen or dialog
 - Settings > Background sync > Search: opened a new screen or dialog
 - Settings > Background sync > Background sync: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Notifications > Mail notifications: opened a new screen or dialog
+- Settings > Notifications > Notification settings: opened another app (com.android.settings)
+- Settings > Notifications > About Notification settings: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
+- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Notifications: opened a new screen or dialog
+- Settings > Permissions > Contacts, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Contacts: opened a new screen or dialog
+- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Camera: opened a new screen or dialog
+- Settings > Permissions > Alarms and reminders, Not allowed: opened another app (com.android.settings)
+- Settings > Permissions > About Alarms and reminders: opened a new screen or dialog
+- Settings > Permissions > App permissions: opened another app (com.android.settings)
+- Settings > Permissions > About App permissions: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Mail notifications: opened a new screen or dialog
-- Settings > Mail notifications > Search: opened a new screen or dialog
-- Settings > Mail notifications > Quiet Time: opened a new screen or dialog
-- Settings > Mail notifications > Disable notifications: **nothing happened**
-- Settings > Mail notifications > Quiet Time starts: **nothing happened**
-- Settings > Mail notifications > Quiet Time ends: **nothing happened**
-- Settings > Mail notifications > Lock Screen Notifications: opened a new screen or dialog
-- Settings > Mail notifications > Notification actions: opened a new screen or dialog
-- Settings > Mail notifications > Completely disable notifications during Quiet Time: **nothing happened**
-- Settings > Mail notifications > Show contact pictures in notifications: **nothing happened**
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Back up accounts and settings: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
-- Settings > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
-- Settings > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > About Scan from Thunderbird on your computer: **crashed**
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > Make it yours > About Light or dark: opened a new screen or dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen or dialog
+- Settings > Make it yours > About Style: opened a new screen or dialog
+- Settings > Make it yours > True black in dark mode: changed something on the page
+- Settings > Make it yours > About True black in dark mode: opened a new screen or dialog
+- Settings > Make it yours > Use the Plenty Apps colours: opened a new screen or dialog
+- Settings > Make it yours > Switch account: opened a new screen or dialog
+- Settings > Make it yours > Sort by…: opened a new screen or dialog
+- Settings > Make it yours > Compose: opened a new screen or dialog
+- Settings > Make it yours > Filter: opened a new screen or dialog
+- Settings > Make it yours > Search mail, people, attachments: opened a new screen or dialog
+- Settings > Make it yours > Localpart of email address exceeds 64 characters – You should still be able to read this message.: opened a new screen or dialog
+- Settings > Make it yours > data@example.com: opened a new screen or dialog
+- Settings > Make it yours > Add star: changed something on the page
+- Settings > Make it yours > bob@example.com: opened a new screen or dialog
+- Settings > Make it yours > from1@example.com: opened a new screen or dialog
+- Settings > Make it yours > thunderbird@example.com: opened a new screen or dialog
+- Settings > Make it yours > Mail, tab 1 of 4: **nothing happened**
+- Settings > Make it yours > Folders, tab 2 of 4: opened a new screen or dialog
+- Settings > Make it yours > Accounts, tab 3 of 4: opened a new screen or dialog
+- Settings > Make it yours > Settings, tab 4 of 4: opened a new screen or dialog
 
 ## dark (true black)
 
 - test data from tools/screens_seed.sh: added
-- dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen or dialog
+- dark (true black): main screen: opened Select
+- dark (true black): tab Mail, tab 1 of 4: opened Select
+- dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 6 unread
+- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Backups: opened a new screen or dialog
+- Settings > Accounts: opened a new screen or dialog
 - Settings > Display: opened a new screen or dialog
 - Settings > Interaction: opened a new screen or dialog
 - Settings > Swipe actions: opened a new screen or dialog
 - Settings > Background sync: opened a new screen or dialog
+- Settings > Notifications: opened a new screen or dialog
+- Settings > Permissions: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Mail notifications: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Back up accounts and settings: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > About Import from K-9 Mail or Thunderbird: opened a new screen or dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > About Scan from Thunderbird on your computer: opened a new screen or dialog
-- Settings > Export settings: opened a new screen or dialog
-- Settings > About Export settings: opened a new screen or dialog
+- Settings > Format: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
@@ -129,5 +129,5 @@ Screen: large-text, 1080x2400, text 1.5x
 
 ## The icon on the home screen
 
-26 problems
+20 problems
 ```
