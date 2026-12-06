@@ -1,9 +1,9 @@
 # screens-p2-mail-large-text: success
 
-- commit: ba44a4388f141dc62695d52d06a3a5e478ee3505
+- commit: 07ea5c336f581c65408ad36bbe2e35d8d3fa0718
 - ref: p2-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47625978450
-- time: 2026-12-06T09:01:52Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47632197320
+- time: 2026-12-06T10:12:13Z
 
 ## Errors
 ```
@@ -45,8 +45,8 @@
 - Settings > Display > Show floating compose button: **nothing happened**
 - Settings > Display > Show split-screen: opened a new screen or dialog
 - Settings > Display > Fixed-width fonts: **nothing happened**
-- Settings > Display > Visible message actions: opened a new screen or dialog
 - Settings > Display > Group messages by conversation: **nothing happened**
+- Settings > Display > Visible message actions: opened a new screen or dialog
 - Settings > Display > Auto-fit messages: **nothing happened**
 - Settings > Display > Body Content-Type: opened a new screen or dialog
 - Settings > Interaction: opened a new screen or dialog

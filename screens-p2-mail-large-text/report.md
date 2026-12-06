@@ -360,12 +360,12 @@ Settings > Display > Show split-screen
 
 - Settings > Display > Fixed-width fonts: **nothing happened**
 
+- Settings > Display > Group messages by conversation: **nothing happened**
+
 ![Settings > Display > Visible message actions](shots/071-settings-display-visible-message-actions.png)  
 Settings > Display > Visible message actions
 
 - Settings > Display > Visible message actions: opened a new screen or dialog
-
-- Settings > Display > Group messages by conversation: **nothing happened**
 
 - Settings > Display > Auto-fit messages: **nothing happened**
 
