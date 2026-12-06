@@ -214,6 +214,7 @@ class MailRestoreActivity : BaseSimpleActivity() {
                 hint = getString(R.string.pm_restore_passphrase_hint)
                 contentDescription = getString(R.string.pm_restore_passphrase_hint)
                 inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
+                typeface = Typeface.DEFAULT
                 imeOptions = EditorInfo.IME_ACTION_DONE
                 setTextColor(getProperTextColor())
                 PlentyUi.readableHint(this)
