@@ -90,6 +90,7 @@
     <string name="pm_backup_passphrase_info">Locks your backup. You type it to restore on a new phone. Nobody can get it back for you, so keep it in your password manager.</string>
     <string name="pm_backup_passphrase_set">Set</string>
     <string name="pm_backup_passphrase_none">Not set</string>
+    <string name="pm_waiting_passphrase">Set a passphrase to back up</string>
     <string name="pm_backup_passphrase_title">Backup passphrase</string>
     <string name="pm_backup_passphrase_body">At least 10 characters. You\'ll need it to restore, and nobody can get it back for you.</string>
     <string name="pm_backup_passphrase_again">Type it again</string>
@@ -104,6 +105,7 @@
     <string name="pm_backup_server_update">Your Plenty Connect server needs an update before Mail can back up there. Everything stays on this phone until then.</string>
     <string name="pm_backup_done">Backed up.</string>
     <string name="pm_backup_refused">Your Plenty Connect server didn\'t take the backup. Mail tries again at the next sync; if it keeps happening, check the server is on 0.20.0.</string>
+    <string name="pm_backup_refused_why">Your Plenty Connect server didn\'t take the backup: %1$s Mail tries again at the next sync.</string>
     <string name="pm_backup_working">Backing up…</string>
 
     <!-- Restore -->
