@@ -1,24 +1,15 @@
 # household-p3-mail: success
 
-- commit: 2a78ce72801d8922dc5ac82ea003bca329f20909
+- commit: d959814489deecaa61f93d4c7a5b7150bb1f8f85
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47656714131
-- time: 2026-12-06T16:16:47Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47693807397
+- time: 2026-12-06T21:16:32Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 2m 34s
-62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
@@ -54,7 +45,16 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
 - Settings > Your data > About Choose what to import: opened a dialog
 - Settings > Your data > Move to a new phone: opened a new screen
-- Settings > Your data > Move to a new phone > Save to a folder: **crashed**
+- Settings > Your data > Move to a new phone > Save to a folder: opened a dialog
+- Settings > Your data > Move to a new phone > About Save to a folder: opened a dialog
+- Settings > Your data > Move to a new phone > Share: opened a dialog
+- Settings > Your data > Move to a new phone > About Share: opened a dialog
+- Settings > Your data > Move to a new phone > Send to a phone nearby: opened a dialog
+- Settings > Your data > Move to a new phone > About Send to a phone nearby: opened a dialog
+- Settings > Your data > Move to a new phone > From a file: opened another app (com.google.android.documentsui)
+- Settings > Your data > Move to a new phone > About From a file: opened a dialog
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
+- Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
 - Settings > Your data > About Move to a new phone: opened a dialog
 - Settings > Your data > What's stored: opened a dialog
 - Settings > Your data > About What's stored: opened a dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "removed", "dev_CT5-AEVqIORQ"], ["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_CT5-AEVq.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "removed", "dev_CT5-AEVqIORQ"], ["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_CT5-AEVq.", "on", null]], "records": {}}
-8 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
+7 problems
 ```

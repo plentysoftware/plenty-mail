@@ -3,53 +3,26 @@
 ## Problems
 
 - Nothing happened after tapping **Settings > Plenty Connect > Sync now, Synced**
-- CRASH after tapping **Settings > Your data > Move to a new phone > Save to a folder**
-```
-t com.fsck.k9.preferences.SettingsExporter.exportPreferences(SettingsExporter.kt:91)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.mail.MailData$export$1.invokeSuspend(MailData.kt:34)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source:1)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source:1)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source:1)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.mail.MailData.export(MailData.kt:34)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyEverything.exportChecked$lambda$1(PlentyEverything.kt:250)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyEverything$$ExternalSyntheticLambda3.invoke(D8$$SyntheticClass:0)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyEverythingZip.write(PlentyEverythingZip.kt:38)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyEverything.exportChecked(PlentyEverything.kt:270)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyTransferActivity.everything(PlentyTransferActivity.kt:138)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyTransferActivity.withEverything$lambda$0(PlentyTransferActivity.kt:146)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.plentysoftware.share.PlentyTransferActivity$$ExternalSyntheticLambda26.invoke(D8$$SyntheticClass:0)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.fossify.commons.helpers.ConstantsKt.ensureBackgroundThread$lambda$0(Constants.kt:567)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at org.fossify.commons.helpers.ConstantsKt$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-06 15:56:10.846  4856 14089 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-
-```
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app**
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
 - CRASH after tapping **Settings > Backups > Scan from Thunderbird on your computer > Back up to Plenty Connect**
 ```
 FATAL EXCEPTION: main
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 14094
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@9b3f0d1, androidx.compose.runtime.BroadcastFrameClock@7a36736, androidx.compose.runtime.LaunchedEffectImpl@e83518c, StandaloneCoroutine{Cancelling}@3c99637, AndroidUiDispatcher@e23e7a4]
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 16:00:53.399 14094 14094 E AndroidRuntime: 	... 10 more
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 4701
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@c76c0d5, androidx.compose.runtime.BroadcastFrameClock@70f30ea, androidx.compose.runtime.LaunchedEffectImpl@9ebb5e0, StandaloneCoroutine{Cancelling}@15b4fdb, AndroidUiDispatcher@497ea78]
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-06 21:00:52.644  4701  4701 E AndroidRuntime: 	... 10 more
 
 ```
 - Nothing happened after tapping **Settings > Backups > Export settings > General settings**
@@ -254,76 +227,121 @@ Settings > Your data > Move to a new phone
 
 - Settings > Your data > Move to a new phone: opened a new screen
 
-- Settings > Your data > Move to a new phone > Save to a folder: **crashed**
+![Settings > Your data > Move to a new phone > Save to a folder](shots/046-settings-your-data-move-to-a-new-phone-save-to-a-folder.png)  
+Settings > Your data > Move to a new phone > Save to a folder
 
-![Settings > Your data > About Move to a new phone](shots/046-settings-your-data-about-move-to-a-new-phone.png)  
+- Settings > Your data > Move to a new phone > Save to a folder: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Save to a folder](shots/047-settings-your-data-move-to-a-new-phone-about-save-to-a-folde.png)  
+Settings > Your data > Move to a new phone > About Save to a folder
+
+- Settings > Your data > Move to a new phone > About Save to a folder: opened a dialog
+
+![Settings > Your data > Move to a new phone > Share](shots/048-settings-your-data-move-to-a-new-phone-share.png)  
+Settings > Your data > Move to a new phone > Share
+
+- Settings > Your data > Move to a new phone > Share: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Share](shots/049-settings-your-data-move-to-a-new-phone-about-share.png)  
+Settings > Your data > Move to a new phone > About Share
+
+- Settings > Your data > Move to a new phone > About Share: opened a dialog
+
+![Settings > Your data > Move to a new phone > Send to a phone nearby](shots/050-settings-your-data-move-to-a-new-phone-send-to-a-phone-nearb.png)  
+Settings > Your data > Move to a new phone > Send to a phone nearby
+
+- Settings > Your data > Move to a new phone > Send to a phone nearby: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Send to a phone nearby](shots/051-settings-your-data-move-to-a-new-phone-about-send-to-a-phone.png)  
+Settings > Your data > Move to a new phone > About Send to a phone nearby
+
+- Settings > Your data > Move to a new phone > About Send to a phone nearby: opened a dialog
+
+- Settings > Your data > Move to a new phone > From a file: opened another app (com.google.android.documentsui)
+
+![Settings > Your data > Move to a new phone > About From a file](shots/052-settings-your-data-move-to-a-new-phone-about-from-a-file.png)  
+Settings > Your data > Move to a new phone > About From a file
+
+- Settings > Your data > Move to a new phone > About From a file: opened a dialog
+
+![Settings > Your data > Move to a new phone > Scan another phone's code](shots/053-settings-your-data-move-to-a-new-phone-scan-another-phone-s-.png)  
+Settings > Your data > Move to a new phone > Scan another phone's code
+
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Scan another phone's code](shots/054-settings-your-data-move-to-a-new-phone-about-scan-another-ph.png)  
+Settings > Your data > Move to a new phone > About Scan another phone's code
+
+- Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
+
+![Settings > Your data > About Move to a new phone](shots/055-settings-your-data-about-move-to-a-new-phone.png)  
 Settings > Your data > About Move to a new phone
 
 - Settings > Your data > About Move to a new phone: opened a dialog
 
-![Settings > Your data > What's stored](shots/047-settings-your-data-what-s-stored.png)  
+![Settings > Your data > What's stored](shots/056-settings-your-data-what-s-stored.png)  
 Settings > Your data > What's stored
 
 - Settings > Your data > What's stored: opened a dialog
 
-![Settings > Your data > About What's stored](shots/048-settings-your-data-about-what-s-stored.png)  
+![Settings > Your data > About What's stored](shots/057-settings-your-data-about-what-s-stored.png)  
 Settings > Your data > About What's stored
 
 - Settings > Your data > About What's stored: opened a dialog
 
-![Settings > Backups](shots/049-settings-backups.png)  
+![Settings > Backups](shots/058-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
 - Settings > Backups > Back up to Plenty Connect: changed something on the page
 
-![Settings > Backups > Back up to Plenty Connect (changed)](shots/050-settings-backups-back-up-to-plenty-connect-changed.png)  
+![Settings > Backups > Back up to Plenty Connect (changed)](shots/059-settings-backups-back-up-to-plenty-connect-changed.png)  
 Settings > Backups > Back up to Plenty Connect (changed)
 
-![Settings > Backups > About Back up to Plenty Connect](shots/051-settings-backups-about-back-up-to-plenty-connect.png)  
+![Settings > Backups > About Back up to Plenty Connect](shots/060-settings-backups-about-back-up-to-plenty-connect.png)  
 Settings > Backups > About Back up to Plenty Connect
 
 - Settings > Backups > About Back up to Plenty Connect: opened a dialog
 
-![Settings > Backups > Back up now, Not backed up yet](shots/052-settings-backups-back-up-now-not-backed-up-yet.png)  
+![Settings > Backups > Back up now, Not backed up yet](shots/061-settings-backups-back-up-now-not-backed-up-yet.png)  
 Settings > Backups > Back up now, Not backed up yet
 
 - Settings > Backups > Back up now, Not backed up yet: opened a dialog
 
-![Settings > Backups > Backup passphrase, Not set](shots/053-settings-backups-backup-passphrase-not-set.png)  
+![Settings > Backups > Backup passphrase, Not set](shots/062-settings-backups-backup-passphrase-not-set.png)  
 Settings > Backups > Backup passphrase, Not set
 
 - Settings > Backups > Backup passphrase, Not set: opened a dialog
 
-![Settings > Backups > About Backup passphrase](shots/054-settings-backups-about-backup-passphrase.png)  
+![Settings > Backups > About Backup passphrase](shots/063-settings-backups-about-backup-passphrase.png)  
 Settings > Backups > About Backup passphrase
 
 - Settings > Backups > About Backup passphrase: opened a dialog
 
-![Settings > Backups > Restore from a backup](shots/055-settings-backups-restore-from-a-backup.png)  
+![Settings > Backups > Restore from a backup](shots/064-settings-backups-restore-from-a-backup.png)  
 Settings > Backups > Restore from a backup
 
 - Settings > Backups > Restore from a backup: opened a new screen
 
-![Settings > Backups > Restore from a backup > Use a settings file instead](shots/056-settings-backups-restore-from-a-backup-use-a-settings-file-i.png)  
+![Settings > Backups > Restore from a backup > Use a settings file instead](shots/065-settings-backups-restore-from-a-backup-use-a-settings-file-i.png)  
 Settings > Backups > Restore from a backup > Use a settings file instead
 
 - Settings > Backups > Restore from a backup > Use a settings file instead: opened a new screen
 
-![Settings > Backups > About Restore from a backup](shots/057-settings-backups-about-restore-from-a-backup.png)  
+![Settings > Backups > About Restore from a backup](shots/066-settings-backups-about-restore-from-a-backup.png)  
 Settings > Backups > About Restore from a backup
 
 - Settings > Backups > About Restore from a backup: opened a dialog
 
-![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/058-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/067-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
 
-![Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code](shots/059-settings-backups-import-from-k-9-mail-or-thunderbird-scan-qr.png)  
+![Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code](shots/068-settings-backups-import-from-k-9-mail-or-thunderbird-scan-qr.png)  
 Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
@@ -332,24 +350,24 @@ Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
 
-![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/060-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/069-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > About Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
 
-![Settings > Backups > Scan from Thunderbird on your computer](shots/061-settings-backups-scan-from-thunderbird-on-your-computer.png)  
+![Settings > Backups > Scan from Thunderbird on your computer](shots/070-settings-backups-scan-from-thunderbird-on-your-computer.png)  
 Settings > Backups > Scan from Thunderbird on your computer
 
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 
 - Settings > Backups > Scan from Thunderbird on your computer > Back up to Plenty Connect: **crashed**
 
-![Settings > Backups > About Scan from Thunderbird on your computer](shots/062-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
+![Settings > Backups > About Scan from Thunderbird on your computer](shots/071-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
 Settings > Backups > About Scan from Thunderbird on your computer
 
 - Settings > Backups > About Scan from Thunderbird on your computer: opened a dialog
 
-![Settings > Backups > Export settings](shots/063-settings-backups-export-settings.png)  
+![Settings > Backups > Export settings](shots/072-settings-backups-export-settings.png)  
 Settings > Backups > Export settings
 
 - Settings > Backups > Export settings: opened a new screen
@@ -360,257 +378,257 @@ Settings > Backups > Export settings
 
 - Settings > Backups > Export settings > Export: **nothing happened**
 
-![Settings > Backups > About Export settings](shots/064-settings-backups-about-export-settings.png)  
+![Settings > Backups > About Export settings](shots/073-settings-backups-about-export-settings.png)  
 Settings > Backups > About Export settings
 
 - Settings > Backups > About Export settings: opened a dialog
 
-![Settings > Accounts](shots/065-settings-accounts.png)  
+![Settings > Accounts](shots/074-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Accounts > demo@example.com](shots/066-settings-accounts-demo-example-com.png)  
+![Settings > Accounts > demo@example.com](shots/075-settings-accounts-demo-example-com.png)  
 Settings > Accounts > demo@example.com
 
 - Settings > Accounts > demo@example.com: opened a new screen
 
-![Settings > Accounts > demo@example.com > Name and colour](shots/067-settings-accounts-demo-example-com-name-and-colour.png)  
+![Settings > Accounts > demo@example.com > Name and colour](shots/076-settings-accounts-demo-example-com-name-and-colour.png)  
 Settings > Accounts > demo@example.com > Name and colour
 
 - Settings > Accounts > demo@example.com > Name and colour: opened a new screen
 
-![Settings > Accounts > demo@example.com > Reading mail](shots/068-settings-accounts-demo-example-com-reading-mail.png)  
+![Settings > Accounts > demo@example.com > Reading mail](shots/077-settings-accounts-demo-example-com-reading-mail.png)  
 Settings > Accounts > demo@example.com > Reading mail
 
 - Settings > Accounts > demo@example.com > Reading mail: opened a new screen
 
-![Settings > Accounts > demo@example.com > Writing messages](shots/069-settings-accounts-demo-example-com-writing-messages.png)  
+![Settings > Accounts > demo@example.com > Writing messages](shots/078-settings-accounts-demo-example-com-writing-messages.png)  
 Settings > Accounts > demo@example.com > Writing messages
 
 - Settings > Accounts > demo@example.com > Writing messages: opened a new screen
 
-![Settings > Accounts > demo@example.com > Identities and signatures](shots/070-settings-accounts-demo-example-com-identities-and-signatures.png)  
+![Settings > Accounts > demo@example.com > Identities and signatures](shots/079-settings-accounts-demo-example-com-identities-and-signatures.png)  
 Settings > Accounts > demo@example.com > Identities and signatures
 
 - Settings > Accounts > demo@example.com > Identities and signatures: opened a new screen
 
-![Settings > Accounts > demo@example.com > Folders](shots/071-settings-accounts-demo-example-com-folders.png)  
+![Settings > Accounts > demo@example.com > Folders](shots/080-settings-accounts-demo-example-com-folders.png)  
 Settings > Accounts > demo@example.com > Folders
 
 - Settings > Accounts > demo@example.com > Folders: opened a new screen
 
-![Settings > Accounts > demo@example.com > Search](shots/072-settings-accounts-demo-example-com-search.png)  
+![Settings > Accounts > demo@example.com > Search](shots/081-settings-accounts-demo-example-com-search.png)  
 Settings > Accounts > demo@example.com > Search
 
 - Settings > Accounts > demo@example.com > Search: opened a new screen
 
-![Settings > Accounts > demo@example.com > Incoming server](shots/073-settings-accounts-demo-example-com-incoming-server.png)  
+![Settings > Accounts > demo@example.com > Incoming server](shots/082-settings-accounts-demo-example-com-incoming-server.png)  
 Settings > Accounts > demo@example.com > Incoming server
 
 - Settings > Accounts > demo@example.com > Incoming server: opened a new screen
 
-![Settings > Accounts > demo@example.com > Fetching mail](shots/074-settings-accounts-demo-example-com-fetching-mail.png)  
+![Settings > Accounts > demo@example.com > Fetching mail](shots/083-settings-accounts-demo-example-com-fetching-mail.png)  
 Settings > Accounts > demo@example.com > Fetching mail
 
 - Settings > Accounts > demo@example.com > Fetching mail: opened a new screen
 
-![Settings > Accounts > demo@example.com > Outgoing server](shots/075-settings-accounts-demo-example-com-outgoing-server.png)  
+![Settings > Accounts > demo@example.com > Outgoing server](shots/084-settings-accounts-demo-example-com-outgoing-server.png)  
 Settings > Accounts > demo@example.com > Outgoing server
 
 - Settings > Accounts > demo@example.com > Outgoing server: opened a new screen
 
-![Settings > Accounts > demo@example.com > Sending mail](shots/076-settings-accounts-demo-example-com-sending-mail.png)  
+![Settings > Accounts > demo@example.com > Sending mail](shots/085-settings-accounts-demo-example-com-sending-mail.png)  
 Settings > Accounts > demo@example.com > Sending mail
 
 - Settings > Accounts > demo@example.com > Sending mail: opened a new screen
 
-![Settings > Accounts > demo@example.com > Advanced fetching](shots/077-settings-accounts-demo-example-com-advanced-fetching.png)  
+![Settings > Accounts > demo@example.com > Advanced fetching](shots/086-settings-accounts-demo-example-com-advanced-fetching.png)  
 Settings > Accounts > demo@example.com > Advanced fetching
 
 - Settings > Accounts > demo@example.com > Advanced fetching: opened a new screen
 
-![Settings > Accounts > demo@example.com > Sync and notifications](shots/078-settings-accounts-demo-example-com-sync-and-notifications.png)  
+![Settings > Accounts > demo@example.com > Sync and notifications](shots/087-settings-accounts-demo-example-com-sync-and-notifications.png)  
 Settings > Accounts > demo@example.com > Sync and notifications
 
 - Settings > Accounts > demo@example.com > Sync and notifications: opened a new screen
 
-![Settings > Accounts > demo@example.com > More notification settings](shots/079-settings-accounts-demo-example-com-more-notification-setting.png)  
+![Settings > Accounts > demo@example.com > More notification settings](shots/088-settings-accounts-demo-example-com-more-notification-setting.png)  
 Settings > Accounts > demo@example.com > More notification settings
 
 - Settings > Accounts > demo@example.com > More notification settings: opened a new screen
 
-![Settings > Accounts > demo@example.com > End-to-end encryption](shots/080-settings-accounts-demo-example-com-end-to-end-encryption.png)  
+![Settings > Accounts > demo@example.com > End-to-end encryption](shots/089-settings-accounts-demo-example-com-end-to-end-encryption.png)  
 Settings > Accounts > demo@example.com > End-to-end encryption
 
 - Settings > Accounts > demo@example.com > End-to-end encryption: opened a new screen
 
-![Settings > Accounts > Add an account](shots/081-settings-accounts-add-an-account.png)  
+![Settings > Accounts > Add an account](shots/090-settings-accounts-add-an-account.png)  
 Settings > Accounts > Add an account
 
 - Settings > Accounts > Add an account: opened a new screen
 
 - Settings > Accounts > Add an account > Next: changed something on the page
 
-![Settings > Accounts > Add an account > Next (changed)](shots/082-settings-accounts-add-an-account-next-changed.png)  
+![Settings > Accounts > Add an account > Next (changed)](shots/091-settings-accounts-add-an-account-next-changed.png)  
 Settings > Accounts > Add an account > Next (changed)
 
-![Settings > Display](shots/083-settings-display.png)  
+![Settings > Display](shots/092-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
 - Settings > Display > Search: changed something on the page
 
-![Settings > Display > Search (changed)](shots/084-settings-display-search-changed.png)  
+![Settings > Display > Search (changed)](shots/093-settings-display-search-changed.png)  
 Settings > Display > Search (changed)
 
 - Settings > Display > Fixed message theme: changed something on the page
 
-![Settings > Display > Fixed message theme (changed)](shots/085-settings-display-fixed-message-theme-changed.png)  
+![Settings > Display > Fixed message theme (changed)](shots/094-settings-display-fixed-message-theme-changed.png)  
 Settings > Display > Fixed message theme (changed)
 
 - Settings > Display > Message view theme: changed something on the page
 
-![Settings > Display > Message view theme (changed)](shots/086-settings-display-message-view-theme-changed.png)  
+![Settings > Display > Message view theme (changed)](shots/095-settings-display-message-view-theme-changed.png)  
 Settings > Display > Message view theme (changed)
 
 - Settings > Display > Composer theme: changed something on the page
 
-![Settings > Display > Composer theme (changed)](shots/087-settings-display-composer-theme-changed.png)  
+![Settings > Display > Composer theme (changed)](shots/096-settings-display-composer-theme-changed.png)  
 Settings > Display > Composer theme (changed)
 
 - Settings > Display > Animation: changed something on the page
 
-![Settings > Display > Animation (changed)](shots/088-settings-display-animation-changed.png)  
+![Settings > Display > Animation (changed)](shots/097-settings-display-animation-changed.png)  
 Settings > Display > Animation (changed)
 
 - Settings > Display > Expand Folders: changed something on the page
 
-![Settings > Display > Expand Folders (changed)](shots/089-settings-display-expand-folders-changed.png)  
+![Settings > Display > Expand Folders (changed)](shots/098-settings-display-expand-folders-changed.png)  
 Settings > Display > Expand Folders (changed)
 
 - Settings > Display > Show Unified Inbox: changed something on the page
 
-![Settings > Display > Show Unified Inbox (changed)](shots/090-settings-display-show-unified-inbox-changed.png)  
+![Settings > Display > Show Unified Inbox (changed)](shots/099-settings-display-show-unified-inbox-changed.png)  
 Settings > Display > Show Unified Inbox (changed)
 
 - Settings > Display > Show starred count: changed something on the page
 
-![Settings > Display > Show starred count (changed)](shots/091-settings-display-show-starred-count-changed.png)  
+![Settings > Display > Show starred count (changed)](shots/100-settings-display-show-starred-count-changed.png)  
 Settings > Display > Show starred count (changed)
 
 - Settings > Display > Density: changed something on the page
 
-![Settings > Display > Density (changed)](shots/092-settings-display-density-changed.png)  
+![Settings > Display > Density (changed)](shots/101-settings-display-density-changed.png)  
 Settings > Display > Density (changed)
 
-![Settings > Interaction](shots/093-settings-interaction.png)  
+![Settings > Interaction](shots/102-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
 - Settings > Interaction > Search: changed something on the page
 
-![Settings > Interaction > Search (changed)](shots/094-settings-interaction-search-changed.png)  
+![Settings > Interaction > Search (changed)](shots/103-settings-interaction-search-changed.png)  
 Settings > Interaction > Search (changed)
 
 - Settings > Interaction > Volume key navigation: changed something on the page
 
-![Settings > Interaction > Volume key navigation (changed)](shots/095-settings-interaction-volume-key-navigation-changed.png)  
+![Settings > Interaction > Volume key navigation (changed)](shots/104-settings-interaction-volume-key-navigation-changed.png)  
 Settings > Interaction > Volume key navigation (changed)
 
 - Settings > Interaction > After deleting or moving a message: changed something on the page
 
-![Settings > Interaction > After deleting or moving a message (changed)](shots/096-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
+![Settings > Interaction > After deleting or moving a message (changed)](shots/105-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
 Settings > Interaction > After deleting or moving a message (changed)
 
 - Settings > Interaction > After marking a message as unread: changed something on the page
 
-![Settings > Interaction > After marking a message as unread (changed)](shots/097-settings-interaction-after-marking-a-message-as-unread-chang.png)  
+![Settings > Interaction > After marking a message as unread (changed)](shots/106-settings-interaction-after-marking-a-message-as-unread-chang.png)  
 Settings > Interaction > After marking a message as unread (changed)
 
 - Settings > Interaction > Confirm actions: changed something on the page
 
-![Settings > Interaction > Confirm actions (changed)](shots/098-settings-interaction-confirm-actions-changed.png)  
+![Settings > Interaction > Confirm actions (changed)](shots/107-settings-interaction-confirm-actions-changed.png)  
 Settings > Interaction > Confirm actions (changed)
 
 - Settings > Interaction > Swipe actions: changed something on the page
 
-![Settings > Interaction > Swipe actions (changed)](shots/099-settings-interaction-swipe-actions-changed.png)  
+![Settings > Interaction > Swipe actions (changed)](shots/108-settings-interaction-swipe-actions-changed.png)  
 Settings > Interaction > Swipe actions (changed)
 
-![Settings > Swipe actions](shots/100-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/109-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Swipe actions > Search](shots/101-settings-swipe-actions-search.png)  
+![Settings > Swipe actions > Search](shots/110-settings-swipe-actions-search.png)  
 Settings > Swipe actions > Search
 
 - Settings > Swipe actions > Search: opened a new screen
 
-![Settings > Swipe actions > Search > Collapse](shots/102-settings-swipe-actions-search-collapse.png)  
+![Settings > Swipe actions > Search > Collapse](shots/111-settings-swipe-actions-search-collapse.png)  
 Settings > Swipe actions > Search > Collapse
 
 - Settings > Swipe actions > Search > Collapse: opened a new screen
 
-![Settings > Swipe actions > Search > Switch account](shots/103-settings-swipe-actions-search-switch-account.png)  
+![Settings > Swipe actions > Search > Switch account](shots/112-settings-swipe-actions-search-switch-account.png)  
 Settings > Swipe actions > Search > Switch account
 
 - Settings > Swipe actions > Search > Switch account: opened a new screen
 
-![Settings > Swipe actions > Search > Sort by…](shots/104-settings-swipe-actions-search-sort-by.png)  
+![Settings > Swipe actions > Search > Sort by…](shots/113-settings-swipe-actions-search-sort-by.png)  
 Settings > Swipe actions > Search > Sort by…
 
 - Settings > Swipe actions > Search > Sort by…: opened a new screen
 
-![Settings > Swipe actions > Search > Filter](shots/105-settings-swipe-actions-search-filter.png)  
+![Settings > Swipe actions > Search > Filter](shots/114-settings-swipe-actions-search-filter.png)  
 Settings > Swipe actions > Search > Filter
 
 - Settings > Swipe actions > Search > Filter: opened a new screen
 
 - Settings > Swipe actions > Search > Search mail, people, attachments: changed something on the page
 
-![Settings > Swipe actions > Search > Search mail, people, attachments (changed)](shots/106-settings-swipe-actions-search-search-mail-people-attachments.png)  
+![Settings > Swipe actions > Search > Search mail, people, attachments (changed)](shots/115-settings-swipe-actions-search-search-mail-people-attachments.png)  
 Settings > Swipe actions > Search > Search mail, people, attachments (changed)
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/107-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/116-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/108-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/117-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/109-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/118-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/110-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/119-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/111-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/120-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "removed", "dev_CT5-AEVqIORQ"], ["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_CT5-AEVq.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/112-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/121-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/113-plenty-connect-page.png)  
+![Plenty Connect page](shots/122-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/114-left-plenty-connect.png)  
+![left Plenty Connect](shots/123-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/115-join-screen.png)  
+![join screen](shots/124-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_KPPow581.", "removed", "dev_CT5-AEVqIORQ"], ["s1:KsydHh2c7nT0nL_eqgRk4LMEQ6WJcg1WSFr3IUznCE6nNbNs3MLqw7y7SQzdvxSGyGxIGyv6", "dev_CT5-AEVq.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -628,5 +646,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-cpQ5Xx
+Plenty Connect 0.20.2 on port 8787, data in /tmp/household-is3Zrf
 ```
