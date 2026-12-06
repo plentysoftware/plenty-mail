@@ -19,7 +19,7 @@ _Loaded automatically at the start of every session. Kept short on purpose. The 
 - **App decisions that stick:**
   - **Never email or passwords to the server.** The settings backup is sealed with a passphrase; no passphrase, no backup.
   - Versions are `PLENTY_VERSION_NAME`/`PLENTY_VERSION_CODE` in `gradle.properties`.
-  - Isolated projects on, with `plenty.commons.prebuiltRoom=true` so the shared code builds without KSP.
+  - Isolated projects off: the shared code's KSP breaks it, and `plenty.commons.prebuiltRoom` can't reach the included plenty-apps build from here yet (see gradle.properties).
   - Clone with `--depth 20`: the repo is big.
 
 ## Rules that never bend

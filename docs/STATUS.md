@@ -12,7 +12,7 @@ Thunderbird for Android with the Plenty look: every account, unified inbox, filt
 
 - Connect page: `waitingFor` says "Set a passphrase to back up" until there is one.
 - A refused backup gives the server's reason.
-- `org.gradle.unsafe.isolated-projects=true` with `plenty.commons.prebuiltRoom=true`.
+- Isolated projects tried again and left off: the build failed the same way (see gradle.properties).
 - Shared code 807f0c0; Screens and Household run on p3-* branches.
 
 ## Held (waiting for Declan's go)
@@ -29,4 +29,4 @@ Thunderbird for Android with the Plenty look: every account, unified inbox, filt
 
 ## For the Plenty Connect chat
 
-- Nothing.
+- Shared code (`commons/build.gradle.kts`): also read `plenty.commons.prebuiltRoom` as a system property, because Mail brings plenty-apps in with includeBuild and an included build never sees Mail's gradle.properties. Mail would then set `systemProp.plenty.commons.prebuiltRoom=true` and turn isolated projects on again.
