@@ -14,7 +14,7 @@ Thunderbird for Android with the Plenty look: every account, unified inbox, filt
 - A refused backup gives the server's reason.
 - Move to a new phone: Thunderbird's exporter failing (an Error, seen in the household check) no longer closes Mail; Move leaves Mail's part out and says so. The cause inside `SettingsExporter.writeAccount` isn't known yet (the report cut off the exception's name).
 - Isolated projects tried again and left off: the build failed the same way (see gradle.properties).
-- Shared code 807f0c0; Screens and Household run on p3-* branches.
+- Shared code 807f0c0; Screens on all six variants (small phone, tablet and sideways added); Screens and Household run on p3-* branches.
 
 ## Held (waiting for Declan's go)
 
