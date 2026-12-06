@@ -1,9 +1,9 @@
 # screens-p2-mail-dim-dark: success
 
-- commit: ba44a4388f141dc62695d52d06a3a5e478ee3505
+- commit: 07ea5c336f581c65408ad36bbe2e35d8d3fa0718
 - ref: p2-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47625978450
-- time: 2026-12-06T08:32:59Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47632197320
+- time: 2026-12-06T10:15:20Z
 
 ## Errors
 ```
@@ -20,10 +20,10 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/feature/widget/message-list/
 > Task :feature:widget:message-list:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:message-list:bundleLibCompileToJarDebug
 > Task :feature:widget:message-list-glance:compileDebugKotlin
-> Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
 > Task :feature:widget:unread:compileDebugKotlin
+> Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:unread:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
 > Task :feature:widget:unread:bundleLibCompileToJarDebug
 > Task :feature:widget:shortcut:compileDebugKotlin
 > Task :feature:widget:shortcut:compileDebugJavaWithJavac NO-SOURCE
@@ -63,16 +63,16 @@ Note: [1] Wrote GeneratedAppGlideModule with: [com.fsck.k9.contacts.ContactPictu
 > Task :app-common:compileDebugKotlin
 w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:71:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:72:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:246:28 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:251:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:247:28 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:252:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :app-common:compressDebugJavaRes FROM-CACHE
 > Task :app-common:compileDebugJavaWithJavac
 > Task :app-common:bundleLibCompileToJarDebug
 > Task :app-common:bundleLibRuntimeToDirDebug
 > Task :app-thunderbird:compileFossDebugKotlin
-> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
 > Task :app-thunderbird:compileFossDebugJavaWithJavac
+> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
 > Task :app-thunderbird:mergeFossDebugJavaResource
 > Task :app-thunderbird:dexBuilderFossDebug
 > Task :app-thunderbird:mergeLibDexFossDebug
@@ -80,7 +80,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/o
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796544407885.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796548999072.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -90,7 +90,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 41s
+BUILD SUCCESSFUL in 4m 57s
 2187 actionable tasks: 968 executed, 1219 from cache
 Configuration cache entry stored.
 /home/runner/work/plenty-mail/plenty-mail/.screens/plenty-apps/tools/screens.py:552: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
