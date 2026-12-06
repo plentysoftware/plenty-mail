@@ -1,150 +1,77 @@
-result=success branch=main commit=07ea5c33 key=true password=true alias=true
+result=failure branch=p3-mail commit=c97fb1d8 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 3m 59s
-BUILD SUCCESSFUL in 1m 13s
-BUILD SUCCESSFUL in 6m 23s
+BUILD FAILED in 1m 40s
 
 ---- last 120 lines ----
-> Task :feature:widget:shortcut:bundleLibRuntimeToJarRelease
-> Task :feature:widget:unread:bundleLibRuntimeToJarRelease
-> Task :feature:account:settings:impl:bundleLibRuntimeToJarRelease
-> Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToJarRelease
-> Task :legacy:common:compressReleaseJavaRes FROM-CACHE
-> Task :feature:migration:qrcode:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:message-list:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:shortcut:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:unread:compressReleaseJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:compressReleaseJavaRes FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compressReleaseJavaRes FROM-CACHE
-> Task :legacy:common:createFullJarRelease
-> Task :feature:widget:message-list:createFullJarRelease
-> Task :legacy:ui:legacy:createFullJarRelease
-> Task :legacy:ui:legacy:generateReleaseLintModel
-> Task :feature:widget:message-list:generateReleaseLintModel
-> Task :feature:widget:unread:createFullJarRelease
-> Task :feature:widget:unread:generateReleaseLintModel
-> Task :legacy:common:generateReleaseLintModel
-> Task :legacy:common:extractReleaseAnnotations
-> Task :legacy:common:mergeReleaseConsumerProguardFiles
-> Task :legacy:common:mergeReleaseJavaResource
-> Task :legacy:common:syncReleaseLibJars FROM-CACHE
-> Task :legacy:common:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list-glance:compileReleaseKotlin
-> Task :feature:widget:message-list-glance:compileReleaseJavaWithJavac NO-SOURCE
-> Task :feature:widget:message-list-glance:mergeReleaseGeneratedProguardFiles
-> Task :feature:widget:message-list-glance:exportReleaseConsumerProguardFiles
-> Task :feature:widget:message-list-glance:bundleLibCompileToJarRelease
-> Task :feature:widget:message-list-glance:bundleLibRuntimeToJarRelease
-> Task :feature:widget:message-list-glance:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:message-list:extractReleaseAnnotations
-> Task :feature:widget:message-list:mergeReleaseJavaResource
-> Task :feature:widget:message-list:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:unread:extractReleaseAnnotations
-> Task :feature:widget:unread:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:unread:mergeReleaseJavaResource
-> Task :feature:widget:unread:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:unread:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list:mergeReleaseConsumerProguardFiles
-> Task :legacy:ui:legacy:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:message-list:bundleReleaseLocalLintAar
-> Task :legacy:ui:legacy:mergeReleaseJavaResource
-> Task :feature:migration:qrcode:createFullJarRelease
-> Task :feature:migration:qrcode:generateReleaseLintModel
-> Task :feature:widget:message-list-glance:createFullJarRelease
-> Task :feature:widget:message-list-glance:generateReleaseLintModel
-> Task :feature:widget:shortcut:createFullJarRelease
-> Task :feature:widget:shortcut:generateReleaseLintModel
-> Task :legacy:ui:legacy:syncReleaseLibJars
-> Task :feature:account:settings:impl:createFullJarRelease
-> Task :legacy:ui:legacy:bundleReleaseLocalLintAar
-> Task :feature:account:settings:impl:generateReleaseLintModel
-> Task :feature:migration:launcher:thunderbird:createFullJarRelease
-> Task :app-common:extractReleaseAnnotations
-> Task :feature:account:settings:impl:extractReleaseAnnotations
-> Task :feature:account:settings:impl:mergeReleaseConsumerProguardFiles
-> Task :feature:account:settings:impl:mergeReleaseJavaResource
-> Task :feature:account:settings:impl:syncReleaseLibJars FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintModel
-> Task :feature:account:settings:impl:bundleReleaseLocalLintAar
-> Task :feature:migration:launcher:thunderbird:extractReleaseAnnotations FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:launcher:thunderbird:mergeReleaseJavaResource
-> Task :feature:migration:launcher:thunderbird:syncReleaseLibJars FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:bundleReleaseLocalLintAar
-> Task :feature:migration:qrcode:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:qrcode:extractReleaseAnnotations
-> Task :feature:migration:qrcode:mergeReleaseJavaResource
-> Task :feature:migration:qrcode:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:message-list-glance:extractReleaseAnnotations
-> Task :feature:widget:message-list-glance:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:message-list-glance:mergeReleaseJavaResource
-> Task :feature:migration:qrcode:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list-glance:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:message-list-glance:bundleReleaseLocalLintAar
-> Task :feature:widget:shortcut:extractReleaseAnnotations
-> Task :feature:widget:shortcut:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:shortcut:mergeReleaseJavaResource
-> Task :feature:widget:shortcut:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:shortcut:bundleReleaseLocalLintAar
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Isolated Projects is an incubating feature.
+Calculating task graph as no cached configuration is available for tasks: :app-thunderbird:assembleFossDebug :feature:account:setup:testDebugUnitTest
+Type-safe project accessors is an incubating feature.
+> Task :build-plugin:plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :build-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :build-plugin:extractPrecompiledScriptPluginPlugins FROM-CACHE
+> Task :build-plugin:generateScriptPluginAdapters FROM-CACHE
+> Task :build-plugin:pluginDescriptors
+> Task :build-plugin:processResources
+> Task :build-plugin:plugin:compileKotlin FROM-CACHE
+> Task :build-plugin:plugin:compileJava NO-SOURCE
+> Task :build-plugin:plugin:pluginDescriptors
+> Task :build-plugin:plugin:processResources
+> Task :build-plugin:plugin:classes
+> Task :build-plugin:plugin:jar
+> Task :build-plugin:generateExternalPluginSpecBuilders FROM-CACHE
+> Task :build-plugin:compilePluginsBlocks FROM-CACHE
+> Task :build-plugin:generatePrecompiledScriptPluginAccessors FROM-CACHE
+> Task :build-plugin:compileKotlin FROM-CACHE
+> Task :build-plugin:compileJava NO-SOURCE
+> Task :build-plugin:classes
+> Task :build-plugin:jar
 
-> Task :app-common:compileReleaseKotlin
+> Configure project :app-common
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
 
-> Task :feature:migration:qrcode:lintVitalAnalyzeRelease
-> Task :legacy:common:lintVitalAnalyzeRelease
-> Task :app-common:compileReleaseJavaWithJavac
-> Task :app-common:mergeReleaseGeneratedProguardFiles
-> Task :app-common:exportReleaseConsumerProguardFiles
-> Task :app-common:bundleLibCompileToJarRelease
-> Task :app-common:bundleLibRuntimeToJarRelease
-> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
-> Task :app-common:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:message-list:lintVitalAnalyzeRelease
-> Task :app-common:generateReleaseLintVitalModel
-> Task :app-common:createFullJarRelease
-> Task :app-common:generateReleaseLintModel
-> Task :app-common:mergeReleaseConsumerProguardFiles
-> Task :app-common:mergeReleaseJavaResource
-> Task :app-common:syncReleaseLibJars
-> Task :app-common:bundleReleaseLocalLintAar
-> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
-> Task :app-thunderbird:compileFossReleaseKotlin
-> Task :app-thunderbird:compileFossReleaseJavaWithJavac
-> Task :feature:widget:unread:lintVitalAnalyzeRelease
-> Task :app-thunderbird:mergeFossReleaseGeneratedProguardFiles
-> Task :app-thunderbird:compressFossReleaseJavaRes FROM-CACHE
-> Task :app-thunderbird:mergeFossReleaseJavaResource
-> Task :app-thunderbird:expandFossReleaseArtProfileWildcards
-> Task :app-common:lintVitalAnalyzeRelease
-> Task :app-thunderbird:generateFossReleaseLintVitalReportModel
-> Task :app-thunderbird:produceFossReleaseComposeMapping
-> Task :app-thunderbird:reportFossReleaseComposeMappingErrors
-> Task :feature:account:settings:impl:lintVitalAnalyzeRelease
-> Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease
-> Task :legacy:common:generateReleaseLintVitalModel
-> Task :feature:migration:qrcode:generateReleaseLintVitalModel
-> Task :feature:widget:message-list:generateReleaseLintVitalModel
-> Task :feature:widget:message-list-glance:generateReleaseLintVitalModel
-> Task :feature:widget:shortcut:generateReleaseLintVitalModel
-> Task :feature:widget:unread:generateReleaseLintVitalModel
-> Task :legacy:ui:legacy:generateReleaseLintVitalModel
-> Task :feature:account:settings:impl:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintVitalModel
-> Task :app-thunderbird:minifyFossReleaseWithR8
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
-> Task :app-thunderbird:lintVitalAnalyzeFossRelease
-> Task :app-thunderbird:lintVitalReportFossRelease
-> Task :app-thunderbird:lintVitalFossRelease
-> Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease
-> Task :app-thunderbird:optimizeFossReleaseResources
-> Task :app-thunderbird:l8DexDesugarLibFossRelease
-> Task :app-thunderbird:mergeFossReleaseComposeMapping
-> Task :app-thunderbird:compileFossReleaseArtProfile
-> Task :app-thunderbird:packageFossRelease
-> Task :app-thunderbird:assembleFossRelease
-> Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796555941049.json
+> Configure project :app-thunderbird
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.release.upload.properties
+Signing config not created for release
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.beta.upload.properties
+Signing config not created for beta
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/tb.daily.upload.properties
+Signing config not created for daily
+
+> Configure project :app-k9mail
+Signing properties file not found: /home/runner/work/plenty-mail/plenty-mail/.signing/k9.release.signing.properties
+Signing config not created for release
+
+> Configure project :plenty-apps:commons
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796564289568.json
+
+1 problem was found storing the configuration cache.
+- Plugin 'com.android.internal.library': Project ':plenty-apps:commons' cannot access task dependencies directly
+
+See the complete report at file:///home/runner/work/plenty-mail/plenty-mail/build/reports/configuration-cache/4juwixdpudlda38v9e63e7xjc/akngp6j7l31odvlceznbqwizp/configuration-cache-report.html
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Could not determine the dependencies of task ':plenty-apps:commons:bundleLibCompileToJarRelease'.
+> Could not create task ':plenty-apps:commons:kspReleaseKotlin'.
+   > Project ':plenty-apps:commons' cannot access task dependencies directly
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -152,6 +79,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 6m 23s
-3465 actionable tasks: 1797 executed, 810 from cache, 858 up-to-date
-Configuration cache entry stored.
+BUILD FAILED in 1m 40s
+13 actionable tasks: 6 executed, 7 from cache
+Configuration cache entry discarded with 1 problem.
