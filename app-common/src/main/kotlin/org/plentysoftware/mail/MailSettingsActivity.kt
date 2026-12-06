@@ -5,6 +5,8 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.text.InputType
+import android.view.View
+import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import android.widget.LinearLayout
 import androidx.appcompat.app.AlertDialog
@@ -17,6 +19,7 @@ import net.thunderbird.core.android.account.LegacyAccount
 import net.thunderbird.core.android.account.LegacyAccountManager
 import net.thunderbird.feature.account.settings.api.BackgroundAccountRemover
 import org.fossify.commons.activities.BaseSimpleActivity
+import org.fossify.commons.extensions.getProperTextColor
 import org.fossify.commons.extensions.toast
 import org.fossify.commons.helpers.ensureBackgroundThread
 import org.koin.core.context.GlobalContext
@@ -28,13 +31,17 @@ import org.plentysoftware.settings.SettingsPage
 import org.plentysoftware.settings.SettingsRow
 import org.plentysoftware.settings.SettingsSection
 import org.plentysoftware.settings.SharedPages
+import org.plentysoftware.sync.PlentySync
+import org.plentysoftware.ui.PlentyAlertBuilder
+import org.plentysoftware.ui.PlentyDialogs
 import org.plentysoftware.ui.PlentyUi
 import com.fsck.k9.ui.R as UiR
 import org.fossify.commons.R as CommonsR
 
 /**
- * Mail's settings, laid out like every Plenty app's: Mail's own first (accounts and every Thunderbird setting), then
- * Look and feel, Notifications, Plenty Connect, Backups and moving, Privacy and security, Help and About.
+ * Mail's settings, laid out like every Plenty app's (SharedPages.main): Plenty Connect, Your data and Backups, then
+ * Mail's own (accounts and every Thunderbird setting), Notifications, Permissions, Look and feel, Privacy and
+ * security, Advanced (Thunderbird's logs), Help and About.
  *
  * Thunderbird's settings pages are the same ones Thunderbird has (nothing is left out); they open from here under the
  * Plenty top bar.
@@ -69,17 +76,9 @@ class MailSettingsActivity : BaseSimpleActivity() {
         id.startsWith(ACCOUNT) -> accountPage(id.removePrefix(ACCOUNT))
         id == ENCRYPTION -> encryptionPage()
         id == BACKUP -> backupPage()
-        id == ABOUT -> about()
         id == ConnectPage.ID -> connectPage()
-        id == SharedPages.ADVANCED -> SharedPages.advanced(
-            this,
-            more = listOf(
-                SettingsSection(
-                    s(R.string.pm_section_mail),
-                    listOf(general(R.string.pm_logs, UiR.drawable.pm_ic_bug, "debug_preferences")),
-                ),
-            ),
-        )
+        // Plenty Connect keeps only Mail's settings, never email: said at the top of Your data too
+        id == SharedPages.YOUR_DATA -> SharedPages.yourData(this, note = s(R.string.pm_data_note))
         id == SharedPages.PRIVACY -> SharedPages.privacy(
             this,
             { redraw() },
@@ -110,9 +109,7 @@ class MailSettingsActivity : BaseSimpleActivity() {
                 SettingsSection(
                     s(R.string.pm_section_mail),
                     listOf(
-                        SettingsRow.Page(s(R.string.pm_accounts), UiR.drawable.pm_ic_accounts, ACCOUNTS, summary = {
-                            accounts().size.let { resources.getQuantityString(UiR.plurals.pm_n_accounts, it, it) }
-                        }),
+                        SettingsRow.Page(s(R.string.pm_accounts), UiR.drawable.pm_ic_accounts, ACCOUNTS),
                         general(R.string.pm_display, UiR.drawable.pm_ic_display, "display_preferences"),
                         general(R.string.pm_fonts, UiR.drawable.pm_ic_text, "font_size"),
                         general(R.string.pm_interaction, UiR.drawable.pm_ic_hand, "interaction_preferences"),
@@ -124,24 +121,34 @@ class MailSettingsActivity : BaseSimpleActivity() {
             notificationRows = listOf(
                 general(R.string.pm_mail_notifications, CommonsR.drawable.plenty_ic_bell, "notification_preferences"),
             ),
-            connectRows = listOf(
-                SettingsRow.Page(s(R.string.pm_backup), CommonsR.drawable.plenty_ic_backup, BACKUP, summary = { backupSummary() }),
-            ),
-            backupRows = listOf(
-                SettingsRow.Action(s(R.string.pm_import), s(R.string.pm_import_info), icon = CommonsR.drawable.plenty_ic_import) { a ->
-                    PlentyHostActivity.start(a, PlentyHostActivity.IMPORT)
-                },
-                SettingsRow.Action(s(R.string.pm_scan), s(R.string.pm_scan_info), icon = UiR.drawable.pm_ic_qr) { a ->
-                    PlentyHostActivity.start(a, PlentyHostActivity.SCAN)
-                },
-                SettingsRow.Action(s(R.string.pm_export), s(R.string.pm_export_info), icon = UiR.drawable.pm_ic_outbox) { a ->
-                    PlentyHostActivity.start(a, PlentyHostActivity.EXPORT)
-                },
-            ),
+            // the Plenty Connect backup, Thunderbird's settings files and restoring: one Backups page
+            backupsPage = BACKUP,
             // Mail's deleted mail goes to each account's Trash folder, on the mail server
             bin = false,
-            helpUrl = "${PlentyMail.REPO}#readme",
-            aboutPage = ABOUT,
+            // Thunderbird's logs and debugging: real developer settings
+            advanced = listOf(
+                SettingsSection(
+                    s(R.string.pm_section_mail),
+                    listOf(general(R.string.pm_logs, UiR.drawable.pm_ic_bug, "debug_preferences")),
+                ),
+            ),
+            helpUrl = "${PlentyMail.REPO}#help",
+            about = SharedPages.AboutInfo(
+                sourceUrl = PlentyMail.REPO,
+                credits = listOf(
+                    s(R.string.pm_credit_thunderbird) to "https://github.com/thunderbird/thunderbird-android",
+                    s(R.string.pm_credit_k9) to "https://k9mail.app/",
+                ),
+                extra = listOf(
+                    SettingsRow.Action(s(R.string.pm_website), value = { PlentyMail.WEBSITE.removePrefix("https://").removeSuffix("/") }) {
+                        SharedPages.openLink(it, PlentyMail.WEBSITE)
+                    },
+                    SettingsRow.Action(s(R.string.pm_privacy_policy)) { SharedPages.openLink(it, PlentyMail.PRIVACY) },
+                    SettingsRow.Action(s(R.string.pm_about_tb), s(R.string.pm_about_built_on_info)) { a ->
+                        PlentyHostActivity.start(a, PlentyHostActivity.ABOUT)
+                    },
+                ),
+            ),
         )
     }
 
@@ -210,16 +217,16 @@ class MailSettingsActivity : BaseSimpleActivity() {
                     null,
                     listOf(
                         SettingsRow.Action(s(R.string.pm_account_remove), s(R.string.pm_account_remove_info), danger = true) { a ->
-                            AlertDialog.Builder(a)
-                                .setMessage(getString(R.string.pm_account_remove_confirm, name(acc)))
-                                .setPositiveButton(R.string.pm_account_remove) { _, _ ->
+                            PlentyDialogs.show(
+                                a, s(R.string.pm_account_remove), getString(R.string.pm_account_remove_confirm, name(acc)),
+                                s(R.string.pm_account_remove), {
                                     GlobalContext.get().get<BackgroundAccountRemover>().removeAccountAsync(id)
                                     // back to the accounts list (or "Set up your first account" if that was the last)
                                     if (accounts().size <= 1) PlentyMail.next(a)
                                     a.finish()
-                                }
-                                .setNegativeButton(android.R.string.cancel, null)
-                                .show()
+                                },
+                                no = s(CommonsR.string.cancel),
+                            )
                         },
                     ),
                 ),
@@ -244,31 +251,18 @@ class MailSettingsActivity : BaseSimpleActivity() {
     // ------------------------------------------------------------------ Plenty Connect
 
     /** The shared Plenty Connect page, with what Mail keeps there said plainly at the top. */
-    private fun connectPage(): SettingsPage {
-        val shared = ConnectPage.page(
-            activity = this,
-            kinds = listOf(MailBackup.KIND to s(R.string.pm_kind_settings)),
-            syncNow = { backUpNow() },
-            redraw = { redraw() },
-        )
-        val note = SettingsSection(
-            null,
-            listOf(
-                SettingsRow.Note(s(R.string.pm_backup_not_mail)),
-                SettingsRow.Page(s(R.string.pm_backup), CommonsR.drawable.plenty_ic_backup, BACKUP, summary = { backupSummary() }),
-            ),
-        )
-        return SettingsPage(shared.id, shared.title, shared.icon, shared.description, listOf(note) + shared.sections, shared.shape)
-    }
+    private fun connectPage(): SettingsPage = ConnectPage.page(
+        activity = this,
+        kinds = listOf(MailBackup.KIND to s(R.string.pm_kind_settings)),
+        syncNow = { backUpNow() },
+        redraw = { redraw() },
+        note = s(R.string.pm_backup_not_mail),
+    )
 
-    private fun backupSummary(): String? = when {
-        !Connect.client(this).isJoined -> null
-        !MailBackup.isOn(this) -> s(CommonsR.string.plenty_off)
-        !MailBackup.hasPassphrase(this) -> s(R.string.pm_backup_need_passphrase)
-        MailBackup.lastBackup(this) > 0 -> PlentyUi.ago(this, MailBackup.lastBackup(this)).toString()
-        else -> s(R.string.pm_backup_never)
-    }
-
+    /**
+     * Backups: the locked Plenty Connect backup (on or off, its passphrase, Back up now), restoring one (from Plenty
+     * Connect or your other phone), and Thunderbird's own settings files (import, scan from a computer, export).
+     */
     private fun backupPage(): SettingsPage {
         val joined = Connect.client(this).isJoined
         val rows = ArrayList<SettingsRow>()
@@ -290,14 +284,6 @@ class MailSettingsActivity : BaseSimpleActivity() {
             )
             rows.add(
                 SettingsRow.Action(
-                    s(R.string.pm_backup_passphrase),
-                    s(R.string.pm_backup_passphrase_info),
-                    value = { s(if (MailBackup.hasPassphrase(this)) R.string.pm_backup_passphrase_set else R.string.pm_backup_passphrase_none) },
-                    icon = UiR.drawable.pm_ic_key,
-                ) { a -> askPassphrase(a) },
-            )
-            rows.add(
-                SettingsRow.Action(
                     s(R.string.pm_backup_now),
                     value = { MailBackup.lastBackup(this).takeIf { it > 0 }?.let { PlentyUi.ago(this, it).toString() } ?: s(R.string.pm_backup_never) },
                     icon = CommonsR.drawable.plenty_ic_backup,
@@ -305,11 +291,20 @@ class MailSettingsActivity : BaseSimpleActivity() {
                 ) { backUpNow() },
             )
         }
-        return SettingsPage(
-            BACKUP, s(R.string.pm_backup), CommonsR.drawable.plenty_ic_backup, s(R.string.pm_backup_desc),
+        // the passphrase also locks what goes to your other phone, so it's here joined or not
+        rows.add(
+            SettingsRow.Action(
+                s(R.string.pm_backup_passphrase),
+                s(R.string.pm_backup_passphrase_info),
+                value = { s(if (MailBackup.hasPassphrase(this)) R.string.pm_backup_passphrase_set else R.string.pm_backup_passphrase_none) },
+                icon = UiR.drawable.pm_ic_key,
+            ) { a -> askPassphrase(a) },
+        )
+        return SharedPages.backups(
+            this, BACKUP,
             listOf(
                 SettingsSection(null, listOf(SettingsRow.Note(s(R.string.pm_backup_not_mail)), SettingsRow.Note(s(R.string.pm_backup_no_passwords)))),
-                SettingsSection(null, rows),
+                SettingsSection(s(R.string.pm_backup), rows),
                 SettingsSection(
                     null,
                     listOf(
@@ -318,7 +313,22 @@ class MailSettingsActivity : BaseSimpleActivity() {
                         },
                     ),
                 ),
+                SettingsSection(
+                    s(R.string.pm_files_section),
+                    listOf(
+                        SettingsRow.Action(s(R.string.pm_import), s(R.string.pm_import_info), icon = CommonsR.drawable.plenty_ic_import) { a ->
+                            PlentyHostActivity.start(a, PlentyHostActivity.IMPORT)
+                        },
+                        SettingsRow.Action(s(R.string.pm_scan), s(R.string.pm_scan_info), icon = UiR.drawable.pm_ic_qr) { a ->
+                            PlentyHostActivity.start(a, PlentyHostActivity.SCAN)
+                        },
+                        SettingsRow.Action(s(R.string.pm_export), s(R.string.pm_export_info), icon = UiR.drawable.pm_ic_outbox) { a ->
+                            PlentyHostActivity.start(a, PlentyHostActivity.EXPORT)
+                        },
+                    ),
+                ),
             ),
+            description = s(R.string.pm_backup_desc),
         )
     }
 
@@ -340,26 +350,35 @@ class MailSettingsActivity : BaseSimpleActivity() {
     private fun askPassphrase(a: Activity) {
         fun field(hint: Int) = EditText(a).apply {
             this.hint = getString(hint)
+            contentDescription = getString(hint)
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
             isSingleLine = true
+            minHeight = PlentyUi.dp(a, 52)
+            importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
+            setTextColor(a.getProperTextColor())
+            PlentyUi.readableHint(this)
         }
-        val first = field(R.string.pm_backup_passphrase)
-        val second = field(R.string.pm_backup_passphrase_again)
+        val first = field(R.string.pm_backup_passphrase).apply { imeOptions = EditorInfo.IME_ACTION_NEXT }
+        val second = field(R.string.pm_backup_passphrase_again).apply { imeOptions = EditorInfo.IME_ACTION_DONE }
         val holder = LinearLayout(a).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(PlentyUi.dp(a, 20), PlentyUi.dp(a, 8), PlentyUi.dp(a, 20), 0)
+            setPadding(PlentyUi.dp(a, 24), PlentyUi.dp(a, 4), PlentyUi.dp(a, 24), 0)
             addView(PlentyUi.text(a, getString(R.string.pm_backup_passphrase_body), 0.95f))
             addView(first)
             addView(second)
         }
-        val dialog = AlertDialog.Builder(a)
+        val dialog = PlentyAlertBuilder(a)
             .setTitle(R.string.pm_backup_passphrase_title)
             .setView(holder)
-            .setPositiveButton(android.R.string.ok, null)
-            .setNegativeButton(android.R.string.cancel, null)
+            .setPositiveButton(CommonsR.string.ok, null)
+            .setNegativeButton(CommonsR.string.cancel, null)
             .create()
         dialog.setOnShowListener {
-            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+            // this listener replaces PlentyAlertBuilder's, so the Plenty look is put on here
+            PlentyDialogs.style(a, dialog)
+            val ok = dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+            second.setOnEditorActionListener { _, _, _ -> ok.performClick(); true }
+            ok.setOnClickListener {
                 val p1 = first.text.toString().toCharArray()
                 val p2 = second.text.toString().toCharArray()
                 when {
@@ -372,6 +391,8 @@ class MailSettingsActivity : BaseSimpleActivity() {
                             MailBackup.setPassphrase(app, p1)
                             p1.fill(' ')
                             if (Connect.client(app).isJoined && MailBackup.isOn(app)) MailBackup.maybeSync(app, true, now = true)
+                            // your other phone gets the newly locked backup soon
+                            PlentySync.soon(app)
                             redraw()
                         }
                     }
@@ -382,43 +403,11 @@ class MailSettingsActivity : BaseSimpleActivity() {
         dialog.show()
     }
 
-    // ------------------------------------------------------------------ About
-
-    private fun about(): SettingsPage {
-        val version = try {
-            packageManager.getPackageInfo(packageName, 0).versionName ?: ""
-        } catch (_: Exception) {
-            ""
-        }
-        return SettingsPage(
-            ABOUT, s(CommonsR.string.plenty_about), CommonsR.drawable.plenty_ic_about, s(R.string.pm_about_desc),
-            listOf(
-                SettingsSection(
-                    null,
-                    listOf(
-                        SettingsRow.Action(s(R.string.pm_version), value = { version }) {},
-                        SettingsRow.Action(s(R.string.pm_website), value = { PlentyMail.WEBSITE.removePrefix("https://") }) { SharedPages.openLink(it, PlentyMail.WEBSITE) },
-                        SettingsRow.Action(s(R.string.pm_source), value = { PlentyMail.REPO.removePrefix("https://") }) { SharedPages.openLink(it, PlentyMail.REPO) },
-                        SettingsRow.Action(s(R.string.pm_privacy_policy)) { SharedPages.openLink(it, PlentyMail.PRIVACY) },
-                    ),
-                ),
-                SettingsSection(
-                    s(R.string.pm_about_built_on),
-                    listOf(
-                        SettingsRow.Note(s(R.string.pm_about_built_on_info)),
-                        SettingsRow.Action(s(R.string.pm_about_tb)) { a -> PlentyHostActivity.start(a, PlentyHostActivity.ABOUT) },
-                    ),
-                ),
-            ),
-        )
-    }
-
     companion object {
         private const val ACCOUNTS = "mail_accounts"
         private const val ACCOUNT = "mail_account:"
         private const val ENCRYPTION = "mail_encryption"
         private const val BACKUP = "mail_backup"
-        private const val ABOUT = "mail_about"
 
         fun start(context: Context) {
             context.startActivity(Intent(context, MailSettingsActivity::class.java))

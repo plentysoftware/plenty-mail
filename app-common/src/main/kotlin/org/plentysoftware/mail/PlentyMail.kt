@@ -12,7 +12,9 @@ import org.fossify.commons.extensions.appLockManager
 import org.koin.core.context.GlobalContext
 import org.plentysoftware.connect.Connect
 import org.plentysoftware.connect.ConnectSync
+import org.plentysoftware.settings.PlentyPermissions
 import org.plentysoftware.share.PlentyData
+import org.plentysoftware.sync.PlentySync
 import org.plentysoftware.welcome.PlentyWelcome
 
 /**
@@ -61,6 +63,16 @@ object PlentyMail {
         // The Plenty Connect backup of Mail's settings (never mail): at the phone's sync interval, and soon after a change
         ConnectSync.register(app) { c, force, done -> MailBackup.maybeSync(c, force, done) }
         Connect.onLeft = { c -> MailBackup.forget(c) }
+        // Other ways to sync: the same locked backup to your other phone or a shared folder (never the plain settings)
+        PlentySync.register(app, MailSync)
+
+        // What Mail uses each permission for (Settings, Permissions)
+        PlentyPermissions.why = mapOf(
+            PlentyPermissions.NOTIFICATIONS to app.getString(R.string.pm_perm_notifications_why),
+            PlentyPermissions.CONTACTS to app.getString(R.string.pm_perm_contacts_why),
+            PlentyPermissions.CAMERA to app.getString(R.string.pm_perm_camera_why),
+            PlentyPermissions.EXACT_ALARMS to app.getString(R.string.pm_perm_exact_alarms_why),
+        )
     }
 
     /** Whether at least one account is set up and ready. */

@@ -164,7 +164,7 @@ class PlentyFoldersPage(
             row.addView(
                 PlentyUi.text(activity, label, 0.92f, color = if (on) PlentyTheme.onColor(accent) else activity.getProperTextColor(), bold = on).apply {
                     gravity = Gravity.CENTER
-                    minHeight = dp(if (PlentyTheme.bigTouch(activity)) 48 else 40)
+                    minHeight = dp(if (PlentyTheme.bigTouch(activity)) 56 else 48)
                     setPadding(dp(16), 0, dp(16), 0)
                     background = PlentyUi.rounded(activity, if (on) accent else PlentyUi.cardColor(activity), 20)
                     isSelected = on

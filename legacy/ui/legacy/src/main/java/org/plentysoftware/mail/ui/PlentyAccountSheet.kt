@@ -96,7 +96,7 @@ class PlentyAccountSheet(private val activity: AppCompatActivity, private val ho
             chips.addView(
                 PlentyUi.text(activity, label, 0.9f, bold = true).apply {
                     gravity = Gravity.CENTER
-                    minHeight = dp(if (PlentyTheme.bigTouch(activity)) 48 else 40)
+                    minHeight = dp(if (PlentyTheme.bigTouch(activity)) 56 else 48)
                     setPadding(dp(14), 0, dp(14), 0)
                     background = PlentyUi.rounded(activity, PlentyUi.cardColor(activity), 16)
                     contentDescription = label

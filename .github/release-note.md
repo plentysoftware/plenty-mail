@@ -1,10 +1,11 @@
-Plenty Mail now looks and works like the rest of Plenty Apps. Every Thunderbird feature and setting is still here.
+Plenty Mail 0.20.0 is a beta, released together with every Plenty app and Plenty Connect 0.20.0. Every Thunderbird feature and setting is still here, and still works the same way.
 
-- **First open**: the Plenty welcome and privacy promise, then Start fresh, Bring in my accounts or Join Plenty Connect, then a big Set up your first account button.
-- **Mail screen**: the Plenty top bar with your account, Filter (Unread, Starred, Attachments), Sort and More, a search field, the New email button, and messages on rounded cards.
-- **Bottom bar**: Mail, Folders, Accounts and Settings. Folders lists every folder with unread counts, and Accounts opens a sheet to switch accounts or jump to Inbox, Sent, Drafts and more.
-- **Settings**: laid out like every Plenty app's: Mail (Accounts and every Thunderbird setting), Look and feel (Make it yours, Accessibility), Notifications, Plenty Connect, Backups and moving, Privacy and security (App lock, Hide from screenshots) and Help and About. Each account has its own page, and Thunderbird's own pages now have the Plenty top bar and cards.
-- **Plenty Connect backup** (new): your accounts and settings, never your email and never passwords, locked with a passphrase before they leave the phone. A new phone gets everything back in a minute. It needs a Plenty Connect update that's coming soon, and Mail tells you until then.
-- **Import from K-9 Mail or Thunderbird** is now called that everywhere.
-- Light or dark now follows Make it yours, and Mail is in English, like every Plenty app.
-- Mail now needs Android 8 or newer, like every Plenty app.
+- **Settings in the same order as every Plenty app**: Plenty Connect, Your data, Backups, then Mail's own settings (accounts, display, swipe actions and the rest), Notifications, Permissions, Look and feel, Privacy and security, Advanced (Mail's logs) and Help. No more words under the main rows.
+- **Backups, all in one place**: the locked settings backup, its passphrase, Restore from a backup, and importing or exporting a K-9 Mail or Thunderbird settings file.
+- **Your other phone** (new): pair it in Settings, Plenty Connect, Other ways to sync, and your locked settings backup goes to it over your Wi-Fi, no server needed. Nothing is changed on the other phone by itself: open the backup there with your passphrase in Restore your accounts, and type each account's password. Your email and passwords never travel.
+- **Permissions page**: each permission Mail has, what it's for in plain words, and whether it's allowed.
+- **Send feedback** now offers an email to Plenty Software or a report on GitHub, and **About** looks like every Plenty app's, with credits to Thunderbird and K-9 Mail.
+- **Easier to read and use**: the search words on the top bar, the passphrase boxes and the Filter menu are clearer, Filter is a Plenty menu with a tick on the one that's on, and ⋮ menus are the Plenty white card (or the card colour in dark).
+- **Your data** says plainly that only Mail's settings ever leave the phone, and Choose what to export shows how many accounts go in the file.
+- **Plenty Connect**: update your server to 0.20.0 for the Mail backup. The server now keeps Mail backups private to you, never lets them be downloaded, and lets an admin delete one. Until your server is updated, Mail says so and keeps everything on the phone.
+- Phones that joined Plenty Connect before 0.2.0 need to join again.

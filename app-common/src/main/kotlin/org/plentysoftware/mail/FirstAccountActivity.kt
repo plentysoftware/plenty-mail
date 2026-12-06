@@ -120,7 +120,8 @@ class FirstAccountActivity : BaseSimpleActivity() {
             clipToOutline = true
         }
         val joined = Connect.client(this).isJoined
-        if (joined) {
+        // a backup on Plenty Connect, or one your other phone sent (Other ways to sync)
+        if (joined || MailSync.received(this).isNotEmpty()) {
             row(card, UiR.drawable.pm_ic_restore, getString(R.string.pm_first_restore)) {
                 startActivity(Intent(this, MailRestoreActivity::class.java))
             }
