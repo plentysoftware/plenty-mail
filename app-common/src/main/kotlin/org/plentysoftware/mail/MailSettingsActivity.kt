@@ -352,6 +352,8 @@ class MailSettingsActivity : BaseSimpleActivity() {
             this.hint = getString(hint)
             contentDescription = getString(hint)
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
+            // a password box switches to a typewriter font: the page's own font, like every Plenty text box
+            typeface = android.graphics.Typeface.DEFAULT
             isSingleLine = true
             minHeight = PlentyUi.dp(a, 52)
             importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
