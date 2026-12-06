@@ -31,7 +31,15 @@ object MailData : PlentyDataSource {
         val exporter = GlobalContext.get().get<SettingsExporter>()
         val uuids = GlobalContext.get().get<LegacyAccountManager>().findAll().filter { it.isFinishedSetup }.map { it.id.toString() }.toSet()
         val out = ByteArrayOutputStream()
-        runBlocking { exporter.exportPreferences(out, true, uuids, false) }
+        // Thunderbird's exporter can fail with an Error (not an Exception), which nothing on the way up catches: it
+        // closed Mail during Move to a new phone (household check, 0.20.1). Said in plain words instead, so Move
+        // leaves this part out, still moves the rest, and says so.
+        try {
+            runBlocking { exporter.exportPreferences(out, true, uuids, false) }
+        } catch (e: Throwable) {
+            if (e is kotlinx.coroutines.CancellationException) throw e
+            throw IllegalStateException(context.getString(R.string.pm_export_failed), e)
+        }
         val name = "plenty-mail-settings-" + SimpleDateFormat("yyyy-MM-dd-HHmm", Locale.US).format(Date()) + ".k9s"
         return PlentyExport(name, "application/octet-stream", out.toByteArray())
     }
