@@ -1,9 +1,9 @@
 # household-p3-mail: success
 
-- commit: d959814489deecaa61f93d4c7a5b7150bb1f8f85
+- commit: d6f149dadc65b0cf5ff5979ab064bb01e9b9f5a4
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47693807397
-- time: 2026-12-06T21:16:32Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47703174825
+- time: 2026-12-06T23:08:30Z
 
 ## Errors
 ```
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_mIPW4cUa.", "removed", "dev_Mvg6AWHXXY8c"], ["s1:PAyYKlVxAXAOw5TQqrolYD4NgwQDDbZ5ByMlamYJr6ZSxgkAU1lxG18MZpKGJICOBI-urhoM", "dev_Mvg6AWHX.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
 7 problems
 ```
