@@ -1,8 +1,8 @@
 name: Screens
 # Goes through first open, every tab, and every settings page and button on an Android emulator, using plenty-apps'
 # screen check (tools/screens.py), with the debug build's demo account added (tools/screens_seed.sh). Screenshots and a
-# report go to the ci-results branch ("screens", and "screens-dim-dark" for dark without true black; on a p2-...
-# work branch "screens-<branch>" and "screens-<branch>-<variant>"). Mail builds
+# report go to the ci-results branch ("screens" and "screens-<variant>": large text, a small phone, a tablet, sideways
+# and dim dark; on a work branch "screens-<branch>" and "screens-<branch>-<variant>"). Mail builds
 # with Java 21 and a memory cap, so it has its own build job instead of the shared workflow's.
 on:
   workflow_dispatch:
@@ -44,11 +44,11 @@ jobs:
     name: screens (${{ matrix.variant }})
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
-        variant: ["normal", "large-text", "dim-dark"]
+        variant: ["normal", "large-text", "small-phone", "tablet", "sideways", "dim-dark"]
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
