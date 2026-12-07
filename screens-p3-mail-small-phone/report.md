@@ -738,162 +738,149 @@ Settings > About > About Version
 ![Settings > About > Made by, Plenty Software (changed)](shots/147-settings-about-made-by-plenty-software-changed.png)  
 Settings > About > Made by, Plenty Software (changed)
 
-- Settings > About > What's new: opened another app (com.android.chrome)
-
-- Settings > About > Fossify: opened another app (com.android.chrome)
-
-![Settings > About > About Fossify](shots/148-settings-about-about-fossify.png)  
-Settings > About > About Fossify
-
-- Settings > About > About Fossify: opened a dialog
-
-- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
-
-- Settings > About > K-9 Mail: opened another app (com.android.chrome)
-
 
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/149-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/148-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/150-dark-true-black-first-open-2.png)  
+![dark (true black): first open 2](shots/149-dark-true-black-first-open-2.png)  
 dark (true black): first open 2
 
-![dark (true black): first open 3](shots/151-dark-true-black-first-open-3.png)  
+![dark (true black): first open 3](shots/150-dark-true-black-first-open-3.png)  
 dark (true black): first open 3
 
-![dark (true black): first open 4](shots/152-dark-true-black-first-open-4.png)  
+![dark (true black): first open 4](shots/151-dark-true-black-first-open-4.png)  
 dark (true black): first open 4
 
-![dark (true black): first open 5](shots/153-dark-true-black-first-open-5.png)  
+![dark (true black): first open 5](shots/152-dark-true-black-first-open-5.png)  
 dark (true black): first open 5
 
 - test data from tools/screens_seed.sh: added
 
-![dark (true black): main screen](shots/154-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/153-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Select](shots/155-dark-true-black-main-screen-select.png)  
+![dark (true black): main screen: Select](shots/154-dark-true-black-main-screen-select.png)  
 dark (true black): main screen: Select
 
 - dark (true black): main screen: opened Select
 
-![dark (true black): main screen: Select > Switch account (changed)](shots/156-dark-true-black-main-screen-select-switch-account-changed.png)  
+![dark (true black): main screen: Select > Switch account (changed)](shots/155-dark-true-black-main-screen-select-switch-account-changed.png)  
 dark (true black): main screen: Select > Switch account (changed)
 
-![dark (true black): tab Mail, tab 1 of 4](shots/157-dark-true-black-tab-mail-tab-1-of-4.png)  
+![dark (true black): tab Mail, tab 1 of 4](shots/156-dark-true-black-tab-mail-tab-1-of-4.png)  
 dark (true black): tab Mail, tab 1 of 4
 
-![dark (true black): tab Mail, tab 1 of 4: Select](shots/158-dark-true-black-tab-mail-tab-1-of-4-select.png)  
+![dark (true black): tab Mail, tab 1 of 4: Select](shots/157-dark-true-black-tab-mail-tab-1-of-4-select.png)  
 dark (true black): tab Mail, tab 1 of 4: Select
 
 - dark (true black): tab Mail, tab 1 of 4: opened Select
 
-![dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)](shots/159-dark-true-black-tab-mail-tab-1-of-4-select-switch-account-ch.png)  
+![dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)](shots/158-dark-true-black-tab-mail-tab-1-of-4-select-switch-account-ch.png)  
 dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)
 
-![dark (true black): tab Folders, tab 2 of 4](shots/160-dark-true-black-tab-folders-tab-2-of-4.png)  
+![dark (true black): tab Folders, tab 2 of 4](shots/159-dark-true-black-tab-folders-tab-2-of-4.png)  
 dark (true black): tab Folders, tab 2 of 4
 
-![dark (true black): tab Accounts, tab 3 of 4](shots/161-dark-true-black-tab-accounts-tab-3-of-4.png)  
+![dark (true black): tab Accounts, tab 3 of 4](shots/160-dark-true-black-tab-accounts-tab-3-of-4.png)  
 dark (true black): tab Accounts, tab 3 of 4
 
-![dark (true black): tab Settings, tab 4 of 4](shots/162-dark-true-black-tab-settings-tab-4-of-4.png)  
+![dark (true black): tab Settings, tab 4 of 4](shots/161-dark-true-black-tab-settings-tab-4-of-4.png)  
 dark (true black): tab Settings, tab 4 of 4
 
-![dark (true black): settings](shots/163-dark-true-black-settings.png)  
+![dark (true black): settings](shots/162-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/164-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/163-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/165-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/164-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/166-settings-your-data.png)  
+![Settings > Your data](shots/165-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Backups](shots/167-settings-backups.png)  
+![Settings > Backups](shots/166-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
-![Settings > Accounts](shots/168-settings-accounts.png)  
+![Settings > Accounts](shots/167-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Display](shots/169-settings-display.png)  
+![Settings > Display](shots/168-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
-![Settings > Interaction](shots/170-settings-interaction.png)  
+![Settings > Interaction](shots/169-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
-![Settings > Swipe actions](shots/171-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/170-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Background sync](shots/172-settings-background-sync.png)  
+![Settings > Background sync](shots/171-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Notifications](shots/173-settings-notifications.png)  
+![Settings > Notifications](shots/172-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/174-settings-permissions.png)  
+![Settings > Permissions](shots/173-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/175-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/174-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/176-settings-accessibility.png)  
+![Settings > Accessibility](shots/175-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/177-settings-language-and-region.png)  
+![Settings > Language and region](shots/176-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/178-settings-format.png)  
+![Settings > Format](shots/177-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/179-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/178-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Advanced](shots/180-settings-advanced.png)  
+![Settings > Advanced](shots/179-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/181-settings-about.png)  
+![Settings > About](shots/180-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -902,5 +889,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/182-app-drawer.png)  
+![app drawer](shots/181-app-drawer.png)  
 app drawer
