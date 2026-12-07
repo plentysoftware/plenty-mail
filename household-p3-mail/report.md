@@ -5,29 +5,6 @@
 - Nothing happened after tapping **Settings > Plenty Connect > Sync now, Synced**
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app**
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
-- CRASH after tapping **Settings > Backups > Scan from Thunderbird on your computer > Back up to Plenty Connect**
-```
-FATAL EXCEPTION: main
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 4963
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@acf75ba, androidx.compose.runtime.BroadcastFrameClock@80ffc6b, androidx.compose.runtime.LaunchedEffectImpl@dbed530, StandaloneCoroutine{Cancelling}@37943c8, AndroidUiDispatcher@1f8fc61]
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	... 10 more
-
-```
-- Nothing happened after tapping **Settings > Backups > Export settings > General settings**
-- Nothing happened after tapping **Settings > Backups > Export settings > demo@example.com**
-- Nothing happened after tapping **Settings > Backups > Export settings > Export**
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 
@@ -360,275 +337,67 @@ Settings > Backups > Scan from Thunderbird on your computer
 
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 
-- Settings > Backups > Scan from Thunderbird on your computer > Back up to Plenty Connect: **crashed**
+![Settings > Backups > Scan from Thunderbird on your computer > Done](shots/071-settings-backups-scan-from-thunderbird-on-your-computer-done.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Done
 
-![Settings > Backups > About Scan from Thunderbird on your computer](shots/071-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
-Settings > Backups > About Scan from Thunderbird on your computer
+- Settings > Backups > Scan from Thunderbird on your computer > Done: opened a new screen
 
-- Settings > Backups > About Scan from Thunderbird on your computer: opened a dialog
+![Settings > Backups > Scan from Thunderbird on your computer > Switch account](shots/072-settings-backups-scan-from-thunderbird-on-your-computer-swit.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Switch account
 
-![Settings > Backups > Export settings](shots/072-settings-backups-export-settings.png)  
-Settings > Backups > Export settings
+- Settings > Backups > Scan from Thunderbird on your computer > Switch account: opened a new screen
 
-- Settings > Backups > Export settings: opened a new screen
+![Settings > Backups > Scan from Thunderbird on your computer > Sort by…](shots/073-settings-backups-scan-from-thunderbird-on-your-computer-sort.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Sort by…
 
-- Settings > Backups > Export settings > General settings: **nothing happened**
+- Settings > Backups > Scan from Thunderbird on your computer > Sort by…: opened a new screen
 
-- Settings > Backups > Export settings > demo@example.com: **nothing happened**
+![Settings > Backups > Scan from Thunderbird on your computer > Filter](shots/074-settings-backups-scan-from-thunderbird-on-your-computer-filt.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Filter
 
-- Settings > Backups > Export settings > Export: **nothing happened**
+- Settings > Backups > Scan from Thunderbird on your computer > Filter: opened a new screen
 
-![Settings > Backups > About Export settings](shots/073-settings-backups-about-export-settings.png)  
-Settings > Backups > About Export settings
+- Settings > Backups > Scan from Thunderbird on your computer > Search mail, people, attachments: changed something on the page
 
-- Settings > Backups > About Export settings: opened a dialog
-
-![Settings > Accounts](shots/074-settings-accounts.png)  
-Settings > Accounts
-
-- Settings > Accounts: opened a new screen
-
-![Settings > Accounts > demo@example.com](shots/075-settings-accounts-demo-example-com.png)  
-Settings > Accounts > demo@example.com
-
-- Settings > Accounts > demo@example.com: opened a new screen
-
-![Settings > Accounts > demo@example.com > Name and colour](shots/076-settings-accounts-demo-example-com-name-and-colour.png)  
-Settings > Accounts > demo@example.com > Name and colour
-
-- Settings > Accounts > demo@example.com > Name and colour: opened a new screen
-
-![Settings > Accounts > demo@example.com > Reading mail](shots/077-settings-accounts-demo-example-com-reading-mail.png)  
-Settings > Accounts > demo@example.com > Reading mail
-
-- Settings > Accounts > demo@example.com > Reading mail: opened a new screen
-
-![Settings > Accounts > demo@example.com > Writing messages](shots/078-settings-accounts-demo-example-com-writing-messages.png)  
-Settings > Accounts > demo@example.com > Writing messages
-
-- Settings > Accounts > demo@example.com > Writing messages: opened a new screen
-
-![Settings > Accounts > demo@example.com > Identities and signatures](shots/079-settings-accounts-demo-example-com-identities-and-signatures.png)  
-Settings > Accounts > demo@example.com > Identities and signatures
-
-- Settings > Accounts > demo@example.com > Identities and signatures: opened a new screen
-
-![Settings > Accounts > demo@example.com > Folders](shots/080-settings-accounts-demo-example-com-folders.png)  
-Settings > Accounts > demo@example.com > Folders
-
-- Settings > Accounts > demo@example.com > Folders: opened a new screen
-
-![Settings > Accounts > demo@example.com > Search](shots/081-settings-accounts-demo-example-com-search.png)  
-Settings > Accounts > demo@example.com > Search
-
-- Settings > Accounts > demo@example.com > Search: opened a new screen
-
-![Settings > Accounts > demo@example.com > Incoming server](shots/082-settings-accounts-demo-example-com-incoming-server.png)  
-Settings > Accounts > demo@example.com > Incoming server
-
-- Settings > Accounts > demo@example.com > Incoming server: opened a new screen
-
-![Settings > Accounts > demo@example.com > Fetching mail](shots/083-settings-accounts-demo-example-com-fetching-mail.png)  
-Settings > Accounts > demo@example.com > Fetching mail
-
-- Settings > Accounts > demo@example.com > Fetching mail: opened a new screen
-
-![Settings > Accounts > demo@example.com > Outgoing server](shots/084-settings-accounts-demo-example-com-outgoing-server.png)  
-Settings > Accounts > demo@example.com > Outgoing server
-
-- Settings > Accounts > demo@example.com > Outgoing server: opened a new screen
-
-![Settings > Accounts > demo@example.com > Sending mail](shots/085-settings-accounts-demo-example-com-sending-mail.png)  
-Settings > Accounts > demo@example.com > Sending mail
-
-- Settings > Accounts > demo@example.com > Sending mail: opened a new screen
-
-![Settings > Accounts > demo@example.com > Advanced fetching](shots/086-settings-accounts-demo-example-com-advanced-fetching.png)  
-Settings > Accounts > demo@example.com > Advanced fetching
-
-- Settings > Accounts > demo@example.com > Advanced fetching: opened a new screen
-
-![Settings > Accounts > demo@example.com > Sync and notifications](shots/087-settings-accounts-demo-example-com-sync-and-notifications.png)  
-Settings > Accounts > demo@example.com > Sync and notifications
-
-- Settings > Accounts > demo@example.com > Sync and notifications: opened a new screen
-
-![Settings > Accounts > demo@example.com > More notification settings](shots/088-settings-accounts-demo-example-com-more-notification-setting.png)  
-Settings > Accounts > demo@example.com > More notification settings
-
-- Settings > Accounts > demo@example.com > More notification settings: opened a new screen
-
-![Settings > Accounts > demo@example.com > End-to-end encryption](shots/089-settings-accounts-demo-example-com-end-to-end-encryption.png)  
-Settings > Accounts > demo@example.com > End-to-end encryption
-
-- Settings > Accounts > demo@example.com > End-to-end encryption: opened a new screen
-
-![Settings > Accounts > Add an account](shots/090-settings-accounts-add-an-account.png)  
-Settings > Accounts > Add an account
-
-- Settings > Accounts > Add an account: opened a new screen
-
-- Settings > Accounts > Add an account > Next: changed something on the page
-
-![Settings > Accounts > Add an account > Next (changed)](shots/091-settings-accounts-add-an-account-next-changed.png)  
-Settings > Accounts > Add an account > Next (changed)
-
-![Settings > Display](shots/092-settings-display.png)  
-Settings > Display
-
-- Settings > Display: opened a new screen
-
-- Settings > Display > Search: changed something on the page
-
-![Settings > Display > Search (changed)](shots/093-settings-display-search-changed.png)  
-Settings > Display > Search (changed)
-
-- Settings > Display > Fixed message theme: changed something on the page
-
-![Settings > Display > Fixed message theme (changed)](shots/094-settings-display-fixed-message-theme-changed.png)  
-Settings > Display > Fixed message theme (changed)
-
-- Settings > Display > Message view theme: changed something on the page
-
-![Settings > Display > Message view theme (changed)](shots/095-settings-display-message-view-theme-changed.png)  
-Settings > Display > Message view theme (changed)
-
-- Settings > Display > Composer theme: changed something on the page
-
-![Settings > Display > Composer theme (changed)](shots/096-settings-display-composer-theme-changed.png)  
-Settings > Display > Composer theme (changed)
-
-- Settings > Display > Animation: changed something on the page
-
-![Settings > Display > Animation (changed)](shots/097-settings-display-animation-changed.png)  
-Settings > Display > Animation (changed)
-
-- Settings > Display > Expand Folders: changed something on the page
-
-![Settings > Display > Expand Folders (changed)](shots/098-settings-display-expand-folders-changed.png)  
-Settings > Display > Expand Folders (changed)
-
-- Settings > Display > Show Unified Inbox: changed something on the page
-
-![Settings > Display > Show Unified Inbox (changed)](shots/099-settings-display-show-unified-inbox-changed.png)  
-Settings > Display > Show Unified Inbox (changed)
-
-- Settings > Display > Show starred count: changed something on the page
-
-![Settings > Display > Show starred count (changed)](shots/100-settings-display-show-starred-count-changed.png)  
-Settings > Display > Show starred count (changed)
-
-- Settings > Display > Density: changed something on the page
-
-![Settings > Display > Density (changed)](shots/101-settings-display-density-changed.png)  
-Settings > Display > Density (changed)
-
-![Settings > Interaction](shots/102-settings-interaction.png)  
-Settings > Interaction
-
-- Settings > Interaction: opened a new screen
-
-- Settings > Interaction > Search: changed something on the page
-
-![Settings > Interaction > Search (changed)](shots/103-settings-interaction-search-changed.png)  
-Settings > Interaction > Search (changed)
-
-- Settings > Interaction > Volume key navigation: changed something on the page
-
-![Settings > Interaction > Volume key navigation (changed)](shots/104-settings-interaction-volume-key-navigation-changed.png)  
-Settings > Interaction > Volume key navigation (changed)
-
-- Settings > Interaction > After deleting or moving a message: changed something on the page
-
-![Settings > Interaction > After deleting or moving a message (changed)](shots/105-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
-Settings > Interaction > After deleting or moving a message (changed)
-
-- Settings > Interaction > After marking a message as unread: changed something on the page
-
-![Settings > Interaction > After marking a message as unread (changed)](shots/106-settings-interaction-after-marking-a-message-as-unread-chang.png)  
-Settings > Interaction > After marking a message as unread (changed)
-
-- Settings > Interaction > Confirm actions: changed something on the page
-
-![Settings > Interaction > Confirm actions (changed)](shots/107-settings-interaction-confirm-actions-changed.png)  
-Settings > Interaction > Confirm actions (changed)
-
-- Settings > Interaction > Swipe actions: changed something on the page
-
-![Settings > Interaction > Swipe actions (changed)](shots/108-settings-interaction-swipe-actions-changed.png)  
-Settings > Interaction > Swipe actions (changed)
-
-![Settings > Swipe actions](shots/109-settings-swipe-actions.png)  
-Settings > Swipe actions
-
-- Settings > Swipe actions: opened a new screen
-
-![Settings > Swipe actions > Search](shots/110-settings-swipe-actions-search.png)  
-Settings > Swipe actions > Search
-
-- Settings > Swipe actions > Search: opened a new screen
-
-![Settings > Swipe actions > Search > Collapse](shots/111-settings-swipe-actions-search-collapse.png)  
-Settings > Swipe actions > Search > Collapse
-
-- Settings > Swipe actions > Search > Collapse: opened a new screen
-
-![Settings > Swipe actions > Search > Switch account](shots/112-settings-swipe-actions-search-switch-account.png)  
-Settings > Swipe actions > Search > Switch account
-
-- Settings > Swipe actions > Search > Switch account: opened a new screen
-
-![Settings > Swipe actions > Search > Sort by…](shots/113-settings-swipe-actions-search-sort-by.png)  
-Settings > Swipe actions > Search > Sort by…
-
-- Settings > Swipe actions > Search > Sort by…: opened a new screen
-
-![Settings > Swipe actions > Search > Filter](shots/114-settings-swipe-actions-search-filter.png)  
-Settings > Swipe actions > Search > Filter
-
-- Settings > Swipe actions > Search > Filter: opened a new screen
-
-- Settings > Swipe actions > Search > Search mail, people, attachments: changed something on the page
-
-![Settings > Swipe actions > Search > Search mail, people, attachments (changed)](shots/115-settings-swipe-actions-search-search-mail-people-attachments.png)  
-Settings > Swipe actions > Search > Search mail, people, attachments (changed)
+![Settings > Backups > Scan from Thunderbird on your computer > Search mail, people, attachments (changed)](shots/075-settings-backups-scan-from-thunderbird-on-your-computer-sear.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Search mail, people, attachments (changed)
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:4a9j1Zm6tcA_AqZZ9KdipN6MdKATdbNt_blMBqVZnZtMZxU7QMw2RmkI9n9sWAxvFl_Hsz6m", "dev_FHhHWiPw.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/116-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/076-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/117-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/077-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/118-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/078-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/119-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/079-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/120-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/080-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:4a9j1Zm6tcA_AqZZ9KdipN6MdKATdbNt_blMBqVZnZtMZxU7QMw2RmkI9n9sWAxvFl_Hsz6m", "dev_FHhHWiPw.", "removed", "dev__3KblPUhPRKw"], ["s1:4a9j1Zm6tcA_AqZZ9KdipN6MdKATdbNt_blMBqVZnZtMZxU7QMw2RmkI9n9sWAxvFl_Hsz6m", "dev__3KblPUh.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/121-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/081-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/122-plenty-connect-page.png)  
+![Plenty Connect page](shots/082-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/123-left-plenty-connect.png)  
+![left Plenty Connect](shots/083-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/124-join-screen.png)  
+![join screen](shots/084-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:4a9j1Zm6tcA_AqZZ9KdipN6MdKATdbNt_blMBqVZnZtMZxU7QMw2RmkI9n9sWAxvFl_Hsz6m", "dev_FHhHWiPw.", "removed", "dev__3KblPUhPRKw"], ["s1:4a9j1Zm6tcA_AqZZ9KdipN6MdKATdbNt_blMBqVZnZtMZxU7QMw2RmkI9n9sWAxvFl_Hsz6m", "dev__3KblPUh.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -646,5 +415,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-QHYobk
+Plenty Connect 0.20.2 on port 8787, data in /tmp/household-7zfqFh
 ```
