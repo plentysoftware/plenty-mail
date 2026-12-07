@@ -1,9 +1,9 @@
 # household-p3-mail: success
 
-- commit: d6f149dadc65b0cf5ff5979ab064bb01e9b9f5a4
+- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47703174825
-- time: 2026-12-06T23:08:30Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004721
+- time: 2026-12-07T03:05:41Z
 
 ## Errors
 ```
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
 7 problems
 ```

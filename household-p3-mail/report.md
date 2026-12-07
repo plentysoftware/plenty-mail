@@ -8,21 +8,21 @@
 - CRASH after tapping **Settings > Backups > Scan from Thunderbird on your computer > Back up to Plenty Connect**
 ```
 FATAL EXCEPTION: main
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 4910
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@ccbf480, androidx.compose.runtime.BroadcastFrameClock@2564ab9, androidx.compose.runtime.LaunchedEffectImpl@edb9e7, StandaloneCoroutine{Cancelling}@d985efe, AndroidUiDispatcher@d46065f]
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
-12-06 22:52:27.434  4910  4910 E AndroidRuntime: 	... 10 more
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: Process: org.plentysoftware.mail.debug, PID: 4963
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: androidx.camera.core.InitializationException: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$3$androidx-camera-core-CameraX(CameraX.java:529)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1.lambda$newThread$0(CameraExecutor.java:76)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at androidx.camera.core.CameraExecutor$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [androidx.compose.ui.platform.MotionDurationScaleImpl@acf75ba, androidx.compose.runtime.BroadcastFrameClock@80ffc6b, androidx.compose.runtime.LaunchedEffectImpl@dbed530, StandaloneCoroutine{Cancelling}@37943c8, AndroidUiDispatcher@1f8fc61]
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: Caused by: androidx.camera.core.CameraUnavailableException: Device reporting less cameras than anticipated. On real devices: Retrying initialization might resolve temporary camera errors. On emulators: Ensure virtual camera configuration matches supported camera features as reported by PackageManager#hasSystemFeature. Available cameras: 0
+12-07 02:49:59.518  4963  4963 E AndroidRuntime: 	... 10 more
 
 ```
 - Nothing happened after tapping **Settings > Backups > Export settings > General settings**
@@ -597,7 +597,7 @@ Settings > Swipe actions > Search > Search mail, people, attachments (changed)
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "on", null]], "records": {}}
 
 ![reinstalled: first open 1](shots/116-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -614,7 +614,7 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/120-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
 
 ![reinstalled: main screen](shots/121-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -628,7 +628,7 @@ left Plenty Connect
 ![join screen](shots/124-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_O2MdFpzR.", "removed", "dev_n0-76mi4ZRzI"], ["s1:CUyTXfsVqGqXAXOK4Jcf-kjvbFnR5QuMmLFEAZ7h4dBRolh_kzfeYsJrjrsOkoZnHi2UIqUV", "dev_n0-76mi4.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_a4K3Il3D.", "removed", "dev_VuAuT1KsijxH"], ["s1:a_IT60lkhS7LTHF0wy5ruPzPbXy4rHKZAwGUzkZXUWIrTb7DaU-S0olh0I8ttIm-6O18PtFm", "dev_VuAuT1Ks.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -646,5 +646,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-Ke0z8c
+Plenty Connect 0.20.2 on port 8787, data in /tmp/household-QHYobk
 ```
