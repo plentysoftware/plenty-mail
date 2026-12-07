@@ -1,9 +1,9 @@
 # household-p3-mail-release: success
 
-- commit: d6f149dadc65b0cf5ff5979ab064bb01e9b9f5a4
+- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47703174825
-- time: 2026-12-06T23:46:38Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004721
+- time: 2026-12-07T03:07:32Z
 
 ## Errors
 ```
@@ -13,7 +13,7 @@
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796598888677.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796610796462.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -23,7 +23,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 44s
+BUILD SUCCESSFUL in 4m 6s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "removed", "dev_gJhdGolZRnNk"], ["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_gJhdGolZ.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_fYI8VlKY.", "removed", "dev_gJhdGolZRnNk"], ["s1:ONO2ExKXZ23h34GD-hahTjGET8tOFGznyPVLTTIjjigaJSxjiNttUUPJO4AHL41U7BTK7wA0", "dev_gJhdGolZ.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:y4fU8j_xR6lTYRJzUATiacl7M1XqrtViSu37-0NsUCduc_kc1QIkf_5QlKto_8PQzULCjXV_", "dev_WTBe426J.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:y4fU8j_xR6lTYRJzUATiacl7M1XqrtViSu37-0NsUCduc_kc1QIkf_5QlKto_8PQzULCjXV_", "dev_WTBe426J.", "removed", "dev_7ZSSjysxJ4qK"], ["s1:y4fU8j_xR6lTYRJzUATiacl7M1XqrtViSu37-0NsUCduc_kc1QIkf_5QlKto_8PQzULCjXV_", "dev_7ZSSjysx.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:y4fU8j_xR6lTYRJzUATiacl7M1XqrtViSu37-0NsUCduc_kc1QIkf_5QlKto_8PQzULCjXV_", "dev_WTBe426J.", "removed", "dev_7ZSSjysxJ4qK"], ["s1:y4fU8j_xR6lTYRJzUATiacl7M1XqrtViSu37-0NsUCduc_kc1QIkf_5QlKto_8PQzULCjXV_", "dev_7ZSSjysx.", "on", null]], "records": {}}
 10 problems
 ```
