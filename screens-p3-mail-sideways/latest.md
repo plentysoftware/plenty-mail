@@ -1,15 +1,16 @@
 # screens-p3-mail-sideways: success
 
-- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
+- commit: d0525b27d07bab14ef13540181f7f40f23a82727
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004708
-- time: 2026-12-07T03:21:15Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47748823784
+- time: 2026-12-07T05:48:31Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Interaction: opened a new screen
 - Settings > Interaction > Search: changed something on the page
 - Settings > Interaction > Volume key navigation: changed something on the page
 - Settings > Interaction > After deleting or moving a message: changed something on the page
@@ -107,7 +108,6 @@
 ## dark (true black)
 
 - test data from tools/screens_seed.sh: FAILED
-- dark (true black): main screen: opened Configuration found
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
 - Settings > Your data: opened a new screen
