@@ -1,9 +1,9 @@
 # screens-p3-mail: success
 
-- commit: d6f149dadc65b0cf5ff5979ab064bb01e9b9f5a4
+- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47703174748
-- time: 2026-12-07T00:40:23Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004708
+- time: 2026-12-07T03:21:03Z
 
 ## Errors
 ```
