@@ -671,10 +671,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/06/2026](shots/139-settings-format-date-format-region-default-12-06-2026.png)  
-Settings > Format > Date format, Region default: 12/06/2026
+![Settings > Format > Date format, Region default: 12/07/2026](shots/139-settings-format-date-format-region-default-12-07-2026.png)  
+Settings > Format > Date format, Region default: 12/07/2026
 
-- Settings > Format > Date format, Region default: 12/06/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/140-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -807,158 +807,155 @@ dark (true black): first open 4
 ![dark (true black): first open 5](shots/164-dark-true-black-first-open-5.png)  
 dark (true black): first open 5
 
-![dark (true black): first open 6](shots/165-dark-true-black-first-open-6.png)  
-dark (true black): first open 6
-
 - test data from tools/screens_seed.sh: added
 
-![dark (true black): main screen](shots/166-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/165-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): tab Mail, tab 1 of 4](shots/167-dark-true-black-tab-mail-tab-1-of-4.png)  
+![dark (true black): tab Mail, tab 1 of 4](shots/166-dark-true-black-tab-mail-tab-1-of-4.png)  
 dark (true black): tab Mail, tab 1 of 4
 
-![dark (true black): tab Folders, tab 2 of 4](shots/168-dark-true-black-tab-folders-tab-2-of-4.png)  
+![dark (true black): tab Folders, tab 2 of 4](shots/167-dark-true-black-tab-folders-tab-2-of-4.png)  
 dark (true black): tab Folders, tab 2 of 4
 
-![dark (true black): tab Accounts, tab 3 of 4](shots/169-dark-true-black-tab-accounts-tab-3-of-4.png)  
+![dark (true black): tab Accounts, tab 3 of 4](shots/168-dark-true-black-tab-accounts-tab-3-of-4.png)  
 dark (true black): tab Accounts, tab 3 of 4
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread](shots/170-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread](shots/169-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread
 
 - dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)](shots/171-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)](shots/170-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Switch account (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)](shots/172-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)](shots/171-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Sort by… (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)](shots/173-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)](shots/172-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Filter (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)](shots/174-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)](shots/173-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > More options (changed)
 
-![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)](shots/175-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
+![dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)](shots/174-dark-true-black-tab-accounts-tab-3-of-4-demo-example-com-dem.png)  
 dark (true black): tab Accounts, tab 3 of 4: demo@example.com, demo@example.com, 7 unread > Inbox, 7 unread (changed)
 
-![dark (true black): tab Settings, tab 4 of 4](shots/176-dark-true-black-tab-settings-tab-4-of-4.png)  
+![dark (true black): tab Settings, tab 4 of 4](shots/175-dark-true-black-tab-settings-tab-4-of-4.png)  
 dark (true black): tab Settings, tab 4 of 4
 
-![dark (true black): top bar Switch account](shots/177-dark-true-black-top-bar-switch-account.png)  
+![dark (true black): top bar Switch account](shots/176-dark-true-black-top-bar-switch-account.png)  
 dark (true black): top bar Switch account
 
-![dark (true black): top bar Sort by…](shots/178-dark-true-black-top-bar-sort-by.png)  
+![dark (true black): top bar Sort by…](shots/177-dark-true-black-top-bar-sort-by.png)  
 dark (true black): top bar Sort by…
 
-![dark (true black): top bar Filter](shots/179-dark-true-black-top-bar-filter.png)  
+![dark (true black): top bar Filter](shots/178-dark-true-black-top-bar-filter.png)  
 dark (true black): top bar Filter
 
-![dark (true black): top bar More options](shots/180-dark-true-black-top-bar-more-options.png)  
+![dark (true black): top bar More options](shots/179-dark-true-black-top-bar-more-options.png)  
 dark (true black): top bar More options
 
-![dark (true black): top bar Search mail, people, attachments](shots/181-dark-true-black-top-bar-search-mail-people-attachments.png)  
+![dark (true black): top bar Search mail, people, attachments](shots/180-dark-true-black-top-bar-search-mail-people-attachments.png)  
 dark (true black): top bar Search mail, people, attachments
 
-![dark (true black): top bar Select](shots/182-dark-true-black-top-bar-select.png)  
+![dark (true black): top bar Select](shots/181-dark-true-black-top-bar-select.png)  
 dark (true black): top bar Select
 
-![dark (true black): top bar Add star](shots/183-dark-true-black-top-bar-add-star.png)  
+![dark (true black): top bar Add star](shots/182-dark-true-black-top-bar-add-star.png)  
 dark (true black): top bar Add star
 
-![dark (true black): settings](shots/184-dark-true-black-settings.png)  
+![dark (true black): settings](shots/183-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/185-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/184-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/186-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/185-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/187-settings-your-data.png)  
+![Settings > Your data](shots/186-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Backups](shots/188-settings-backups.png)  
+![Settings > Backups](shots/187-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
-![Settings > Accounts](shots/189-settings-accounts.png)  
+![Settings > Accounts](shots/188-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Display](shots/190-settings-display.png)  
+![Settings > Display](shots/189-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
-![Settings > Interaction](shots/191-settings-interaction.png)  
+![Settings > Interaction](shots/190-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
-![Settings > Swipe actions](shots/192-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/191-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Background sync](shots/193-settings-background-sync.png)  
+![Settings > Background sync](shots/192-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Notifications](shots/194-settings-notifications.png)  
+![Settings > Notifications](shots/193-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/195-settings-permissions.png)  
+![Settings > Permissions](shots/194-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/196-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/195-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/197-settings-accessibility.png)  
+![Settings > Accessibility](shots/196-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/198-settings-language-and-region.png)  
+![Settings > Language and region](shots/197-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/199-settings-format.png)  
+![Settings > Format](shots/198-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/200-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/199-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Advanced](shots/201-settings-advanced.png)  
+![Settings > Advanced](shots/200-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/202-settings-about.png)  
+![Settings > About](shots/201-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -967,5 +964,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/203-app-drawer.png)  
+![app drawer](shots/202-app-drawer.png)  
 app drawer
