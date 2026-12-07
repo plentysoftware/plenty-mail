@@ -9,14 +9,19 @@ import androidx.camera.view.PreviewView
 import androidx.compose.foundation.background
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalInspectionMode
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import app.k9mail.feature.migration.qrcode.R
 import app.k9mail.feature.migration.qrcode.domain.QrCodeDomainContract.UseCase.CameraUseCasesProvider
 import net.thunderbird.components.ui.bolt.atom.text.TextTitleLarge
 import android.graphics.Color as AndroidColor
@@ -50,19 +55,38 @@ internal fun CameraPreviewView(
         }
     }
 
+    // Plenty Mail: no camera to use (none on the phone, or another app has it) said in plain words, not a crash
+    var noCamera by remember { mutableStateOf(false) }
+
     LaunchedEffect(lensFacing) {
-        val cameraProvider = ProcessCameraProvider.awaitInstance(context)
+        @Suppress("TooGenericExceptionCaught")
+        try {
+            val cameraProvider = ProcessCameraProvider.awaitInstance(context)
 
-        val cameraxSelector = CameraSelector.Builder().requireLensFacing(lensFacing).build()
-        val preview = Preview.Builder().build()
-        val cameraUseCases = cameraUseCasesProvider.getUseCases()
+            val cameraxSelector = CameraSelector.Builder().requireLensFacing(lensFacing).build()
+            val preview = Preview.Builder().build()
+            val cameraUseCases = cameraUseCasesProvider.getUseCases()
 
-        cameraProvider.unbindAll()
+            cameraProvider.unbindAll()
 
-        @Suppress("SpreadOperator")
-        cameraProvider.bindToLifecycle(lifecycleOwner, cameraxSelector, preview, *cameraUseCases.toTypedArray())
+            @Suppress("SpreadOperator")
+            cameraProvider.bindToLifecycle(lifecycleOwner, cameraxSelector, preview, *cameraUseCases.toTypedArray())
 
-        preview.setSurfaceProvider(previewView.surfaceProvider)
+            preview.setSurfaceProvider(previewView.surfaceProvider)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            noCamera = true
+        }
+    }
+
+    if (noCamera) {
+        TextTitleLarge(
+            text = stringResource(R.string.migration_qrcode_no_camera),
+            textAlign = TextAlign.Center,
+            modifier = modifier,
+        )
+        return
     }
 
     AndroidView(
