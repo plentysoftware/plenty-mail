@@ -7,12 +7,13 @@
 seed: couldn't add the demo account
 
 ```
-- Nothing happened after tapping **Settings > Plenty Connect > IMAP**
-- Nothing happened after tapping **Settings > Plenty Connect > None**
-- Nothing happened after tapping **Settings > Plenty Connect > Auto-detect IMAP namespace**
-- Nothing happened after tapping **Settings > Plenty Connect > Use compression**
-- Nothing happened after tapping **Settings > Plenty Connect > Send client information**
-Screen: normal, 1080x2400
+- Nothing happened after tapping **Settings > Plenty Connect > Sync now, Synced**
+- Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app**
+- Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
+- Nothing happened after tapping **Settings > Backups > Scan from Thunderbird on your computer > Auto-detect IMAP namespace**
+- Nothing happened after tapping **Settings > Backups > Scan from Thunderbird on your computer > Use compression**
+- Nothing happened after tapping **Settings > Backups > Scan from Thunderbird on your computer > Send client information**
+Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 
 ## Plenty Connect app first
@@ -44,160 +45,321 @@ light: first open 4
 ![light: main screen](shots/006-light-main-screen.png)  
 light: main screen
 
-![light: main screen: .example.com](shots/007-light-main-screen-example-com.png)  
-light: main screen: .example.com
-
-- light: main screen: opened .example.com
-
-![light: main screen: .example.com > IMAP (changed)](shots/008-light-main-screen-example-com-imap-changed.png)  
-light: main screen: .example.com > IMAP (changed)
-
-![light: main screen: .example.com > .example.com (changed)](shots/009-light-main-screen-example-com-example-com-changed.png)  
-light: main screen: .example.com > .example.com (changed)
-
-![light: main screen: SSL/TLS](shots/010-light-main-screen-ssl-tls.png)  
-light: main screen: SSL/TLS
-
-- light: main screen: opened SSL/TLS
-
-![light: tab Back](shots/011-light-tab-back.png)  
+![light: tab Back](shots/007-light-tab-back.png)  
 light: tab Back
 
-![light: tab Back: Configuration not found](shots/012-light-tab-back-configuration-not-found.png)  
+![light: tab Back: Configuration not found](shots/008-light-tab-back-configuration-not-found.png)  
 light: tab Back: Configuration not found
 
 - light: tab Back: opened Configuration not found
 
-![light: tab Back: Configuration not found > IMAP (changed)](shots/013-light-tab-back-configuration-not-found-imap-changed.png)  
-light: tab Back: Configuration not found > IMAP (changed)
-
-![light: tab Back: Configuration not found > .example.com (changed)](shots/014-light-tab-back-configuration-not-found-example-com-changed.png)  
-light: tab Back: Configuration not found > .example.com (changed)
-
-![light: tab Next](shots/015-light-tab-next.png)  
+![light: tab Next](shots/009-light-tab-next.png)  
 light: tab Next
 
-![light: tab Next: .example.com](shots/016-light-tab-next-example-com.png)  
-light: tab Next: .example.com
-
-- light: tab Next: opened .example.com
-
-![light: tab Next: .example.com > IMAP (changed)](shots/017-light-tab-next-example-com-imap-changed.png)  
-light: tab Next: .example.com > IMAP (changed)
-
-![light: tab Next: .example.com > .example.com (changed)](shots/018-light-tab-next-example-com-example-com-changed.png)  
-light: tab Next: .example.com > .example.com (changed)
-
-![light: top bar IMAP](shots/019-light-top-bar-imap.png)  
-light: top bar IMAP
-
-![light: top bar .example.com](shots/020-light-top-bar-example-com.png)  
-light: top bar .example.com
-
-![light: settings](shots/021-light-settings.png)  
+![light: settings](shots/010-light-settings.png)  
 light: settings
 
-![Settings > Plenty Connect](shots/022-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/011-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
-- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen
 
-![Settings > Plenty Connect > Sync now](shots/023-settings-plenty-connect-sync-now.png)  
-Settings > Plenty Connect > Sync now
+- Settings > Plenty Connect > Sync now: changed something on the page
 
-- Settings > Plenty Connect > Sync now: opened a new screen or dialog
+![Settings > Plenty Connect > Sync now (changed)](shots/012-settings-plenty-connect-sync-now-changed.png)  
+Settings > Plenty Connect > Sync now (changed)
 
-- Settings > Plenty Connect > IMAP: **nothing happened**
+![Settings > Plenty Connect > Sync in the background, Every 15 minutes](shots/013-settings-plenty-connect-sync-in-the-background-every-15-minu.png)  
+Settings > Plenty Connect > Sync in the background, Every 15 minutes
 
-![Settings > Plenty Connect > .example.com](shots/024-settings-plenty-connect-example-com.png)  
-Settings > Plenty Connect > .example.com
+- Settings > Plenty Connect > Sync in the background, Every 15 minutes: opened a dialog
 
-- Settings > Plenty Connect > .example.com: opened a new screen or dialog
+![Settings > Plenty Connect > About Sync in the background](shots/014-settings-plenty-connect-about-sync-in-the-background.png)  
+Settings > Plenty Connect > About Sync in the background
 
-![Settings > Plenty Connect > SSL/TLS](shots/025-settings-plenty-connect-ssl-tls.png)  
-Settings > Plenty Connect > SSL/TLS
+- Settings > Plenty Connect > About Sync in the background: opened a dialog
 
-- Settings > Plenty Connect > SSL/TLS: opened a new screen or dialog
+![Settings > Plenty Connect > About Encrypted link](shots/015-settings-plenty-connect-about-encrypted-link.png)  
+Settings > Plenty Connect > About Encrypted link
 
-![Settings > Plenty Connect > 993](shots/026-settings-plenty-connect-993.png)  
-Settings > Plenty Connect > 993
+- Settings > Plenty Connect > About Encrypted link: opened a dialog
 
-- Settings > Plenty Connect > 993: opened a new screen or dialog
+- Settings > Plenty Connect > Sync now, Synced: **nothing happened**
 
-![Settings > Plenty Connect > Normal password](shots/027-settings-plenty-connect-normal-password.png)  
-Settings > Plenty Connect > Normal password
+- Settings > Plenty Connect > Accounts and settings (never your email): changed something on the page
 
-- Settings > Plenty Connect > Normal password: opened a new screen or dialog
+![Settings > Plenty Connect > Accounts and settings (never your email) (changed)](shots/016-settings-plenty-connect-accounts-and-settings-never-your-ema.png)  
+Settings > Plenty Connect > Accounts and settings (never your email) (changed)
 
-![Settings > Plenty Connect > demo@example.com](shots/028-settings-plenty-connect-demo-example-com.png)  
-Settings > Plenty Connect > demo@example.com
+![Settings > Other ways to sync](shots/017-settings-other-ways-to-sync.png)  
+Settings > Other ways to sync
 
-- Settings > Plenty Connect > demo@example.com: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen
 
-![Settings > Plenty Connect > Password](shots/029-settings-plenty-connect-password.png)  
-Settings > Plenty Connect > Password
+![Settings > Other ways to sync > Sync with your other phone, Off](shots/018-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
+Settings > Other ways to sync > Sync with your other phone, Off
 
-- Settings > Plenty Connect > Password: opened a new screen or dialog
+- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
 
-- Settings > Plenty Connect > Show password: changed something on the page
+![Settings > Other ways to sync > Sync with your other phone, Off > Pair a phone](shots/019-settings-other-ways-to-sync-sync-with-your-other-phone-off-p.png)  
+Settings > Other ways to sync > Sync with your other phone, Off > Pair a phone
 
-![Settings > Plenty Connect > Show password (changed)](shots/030-settings-plenty-connect-show-password-changed.png)  
-Settings > Plenty Connect > Show password (changed)
+- Settings > Other ways to sync > Sync with your other phone, Off > Pair a phone: opened a new screen
 
-- Settings > Plenty Connect > None: **nothing happened**
+![Settings > Other ways to sync > Sync with your other phone, Off > About Pair a phone](shots/020-settings-other-ways-to-sync-sync-with-your-other-phone-off-a.png)  
+Settings > Other ways to sync > Sync with your other phone, Off > About Pair a phone
 
-- Settings > Plenty Connect > Auto-detect IMAP namespace: **nothing happened**
+- Settings > Other ways to sync > Sync with your other phone, Off > About Pair a phone: opened a dialog
 
-![Settings > Plenty Connect > IMAP path prefix](shots/031-settings-plenty-connect-imap-path-prefix.png)  
-Settings > Plenty Connect > IMAP path prefix
+![Settings > Other ways to sync > About Sync with your other phone](shots/021-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
+Settings > Other ways to sync > About Sync with your other phone
 
-- Settings > Plenty Connect > IMAP path prefix: opened a new screen or dialog
+- Settings > Other ways to sync > About Sync with your other phone: opened a dialog
 
-- Settings > Plenty Connect > Use compression: **nothing happened**
+![Settings > Other ways to sync > Sync through a folder, Off](shots/022-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
+Settings > Other ways to sync > Sync through a folder, Off
 
-- Settings > Plenty Connect > Send client information: **nothing happened**
+- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
 
-- Settings > Plenty Connect > Next: changed something on the page
+- Settings > Other ways to sync > Sync through a folder, Off > Choose folder, None: opened another app (com.google.android.documentsui)
 
-![Settings > Plenty Connect > Next (changed)](shots/032-settings-plenty-connect-next-changed.png)  
-Settings > Plenty Connect > Next (changed)
+![Settings > Other ways to sync > Sync through a folder, Off > About Choose folder](shots/023-settings-other-ways-to-sync-sync-through-a-folder-off-about-.png)  
+Settings > Other ways to sync > Sync through a folder, Off > About Choose folder
+
+- Settings > Other ways to sync > Sync through a folder, Off > About Choose folder: opened a dialog
+
+![Settings > Other ways to sync > Sync through a folder, Off > Lock the sync files, With the backup password](shots/024-settings-other-ways-to-sync-sync-through-a-folder-off-lock-t.png)  
+Settings > Other ways to sync > Sync through a folder, Off > Lock the sync files, With the backup password
+
+- Settings > Other ways to sync > Sync through a folder, Off > Lock the sync files, With the backup password: opened a dialog
+
+![Settings > Other ways to sync > Sync through a folder, Off > About Lock the sync files](shots/025-settings-other-ways-to-sync-sync-through-a-folder-off-about-.png)  
+Settings > Other ways to sync > Sync through a folder, Off > About Lock the sync files
+
+- Settings > Other ways to sync > Sync through a folder, Off > About Lock the sync files: opened a dialog
+
+![Settings > Other ways to sync > About Sync through a folder](shots/026-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
+Settings > Other ways to sync > About Sync through a folder
+
+- Settings > Other ways to sync > About Sync through a folder: opened a dialog
+
+![Settings > Your data](shots/027-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen
+
+![Settings > Your data > Choose what to export](shots/028-settings-your-data-choose-what-to-export.png)  
+Settings > Your data > Choose what to export
+
+- Settings > Your data > Choose what to export: opened a dialog
+
+![Settings > Your data > About Choose what to export](shots/029-settings-your-data-about-choose-what-to-export.png)  
+Settings > Your data > About Choose what to export
+
+- Settings > Your data > About Choose what to export: opened a dialog
+
+- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
+
+![Settings > Your data > About Choose what to import](shots/030-settings-your-data-about-choose-what-to-import.png)  
+Settings > Your data > About Choose what to import
+
+- Settings > Your data > About Choose what to import: opened a dialog
+
+![Settings > Your data > Move to a new phone](shots/031-settings-your-data-move-to-a-new-phone.png)  
+Settings > Your data > Move to a new phone
+
+- Settings > Your data > Move to a new phone: opened a new screen
+
+![Settings > Your data > Move to a new phone > Save to a folder](shots/032-settings-your-data-move-to-a-new-phone-save-to-a-folder.png)  
+Settings > Your data > Move to a new phone > Save to a folder
+
+- Settings > Your data > Move to a new phone > Save to a folder: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Save to a folder](shots/033-settings-your-data-move-to-a-new-phone-about-save-to-a-folde.png)  
+Settings > Your data > Move to a new phone > About Save to a folder
+
+- Settings > Your data > Move to a new phone > About Save to a folder: opened a dialog
+
+![Settings > Your data > Move to a new phone > Share](shots/034-settings-your-data-move-to-a-new-phone-share.png)  
+Settings > Your data > Move to a new phone > Share
+
+- Settings > Your data > Move to a new phone > Share: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Share](shots/035-settings-your-data-move-to-a-new-phone-about-share.png)  
+Settings > Your data > Move to a new phone > About Share
+
+- Settings > Your data > Move to a new phone > About Share: opened a dialog
+
+![Settings > Your data > Move to a new phone > Send to a phone nearby](shots/036-settings-your-data-move-to-a-new-phone-send-to-a-phone-nearb.png)  
+Settings > Your data > Move to a new phone > Send to a phone nearby
+
+- Settings > Your data > Move to a new phone > Send to a phone nearby: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Send to a phone nearby](shots/037-settings-your-data-move-to-a-new-phone-about-send-to-a-phone.png)  
+Settings > Your data > Move to a new phone > About Send to a phone nearby
+
+- Settings > Your data > Move to a new phone > About Send to a phone nearby: opened a dialog
+
+- Settings > Your data > Move to a new phone > From a file: opened another app (com.google.android.documentsui)
+
+![Settings > Your data > Move to a new phone > About From a file](shots/038-settings-your-data-move-to-a-new-phone-about-from-a-file.png)  
+Settings > Your data > Move to a new phone > About From a file
+
+- Settings > Your data > Move to a new phone > About From a file: opened a dialog
+
+![Settings > Your data > Move to a new phone > Scan another phone's code](shots/039-settings-your-data-move-to-a-new-phone-scan-another-phone-s-.png)  
+Settings > Your data > Move to a new phone > Scan another phone's code
+
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Scan another phone's code](shots/040-settings-your-data-move-to-a-new-phone-about-scan-another-ph.png)  
+Settings > Your data > Move to a new phone > About Scan another phone's code
+
+- Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
+
+![Settings > Your data > About Move to a new phone](shots/041-settings-your-data-about-move-to-a-new-phone.png)  
+Settings > Your data > About Move to a new phone
+
+- Settings > Your data > About Move to a new phone: opened a dialog
+
+![Settings > Your data > What's stored](shots/042-settings-your-data-what-s-stored.png)  
+Settings > Your data > What's stored
+
+- Settings > Your data > What's stored: opened a dialog
+
+![Settings > Your data > About What's stored](shots/043-settings-your-data-about-what-s-stored.png)  
+Settings > Your data > About What's stored
+
+- Settings > Your data > About What's stored: opened a dialog
+
+![Settings > Backups](shots/044-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen
+
+- Settings > Backups > Back up to Plenty Connect: changed something on the page
+
+![Settings > Backups > Back up to Plenty Connect (changed)](shots/045-settings-backups-back-up-to-plenty-connect-changed.png)  
+Settings > Backups > Back up to Plenty Connect (changed)
+
+![Settings > Backups > About Back up to Plenty Connect](shots/046-settings-backups-about-back-up-to-plenty-connect.png)  
+Settings > Backups > About Back up to Plenty Connect
+
+- Settings > Backups > About Back up to Plenty Connect: opened a dialog
+
+![Settings > Backups > Back up now, Not backed up yet](shots/047-settings-backups-back-up-now-not-backed-up-yet.png)  
+Settings > Backups > Back up now, Not backed up yet
+
+- Settings > Backups > Back up now, Not backed up yet: opened a dialog
+
+![Settings > Backups > Backup passphrase, Not set](shots/048-settings-backups-backup-passphrase-not-set.png)  
+Settings > Backups > Backup passphrase, Not set
+
+- Settings > Backups > Backup passphrase, Not set: opened a dialog
+
+![Settings > Backups > About Backup passphrase](shots/049-settings-backups-about-backup-passphrase.png)  
+Settings > Backups > About Backup passphrase
+
+- Settings > Backups > About Backup passphrase: opened a dialog
+
+![Settings > Backups > Restore from a backup](shots/050-settings-backups-restore-from-a-backup.png)  
+Settings > Backups > Restore from a backup
+
+- Settings > Backups > Restore from a backup: opened a new screen
+
+![Settings > Backups > Restore from a backup > Use a settings file instead](shots/051-settings-backups-restore-from-a-backup-use-a-settings-file-i.png)  
+Settings > Backups > Restore from a backup > Use a settings file instead
+
+- Settings > Backups > Restore from a backup > Use a settings file instead: opened a new screen
+
+![Settings > Backups > About Restore from a backup](shots/052-settings-backups-about-restore-from-a-backup.png)  
+Settings > Backups > About Restore from a backup
+
+- Settings > Backups > About Restore from a backup: opened a dialog
+
+![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/053-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
+Settings > Backups > Import from K-9 Mail or Thunderbird
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
+
+![Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code](shots/054-settings-backups-import-from-k-9-mail-or-thunderbird-scan-qr.png)  
+Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
+
+- Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
+
+![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/055-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
+Settings > Backups > About Import from K-9 Mail or Thunderbird
+
+- Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
+
+![Settings > Backups > Scan from Thunderbird on your computer](shots/056-settings-backups-scan-from-thunderbird-on-your-computer.png)  
+Settings > Backups > Scan from Thunderbird on your computer
+
+- Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
+
+![Settings > Backups > Scan from Thunderbird on your computer > Done](shots/057-settings-backups-scan-from-thunderbird-on-your-computer-done.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Done
+
+- Settings > Backups > Scan from Thunderbird on your computer > Done: opened a new screen
+
+- Settings > Backups > Scan from Thunderbird on your computer > Show password: changed something on the page
+
+![Settings > Backups > Scan from Thunderbird on your computer > Show password (changed)](shots/058-settings-backups-scan-from-thunderbird-on-your-computer-show.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Show password (changed)
+
+- Settings > Backups > Scan from Thunderbird on your computer > Auto-detect IMAP namespace: **nothing happened**
+
+- Settings > Backups > Scan from Thunderbird on your computer > Use compression: **nothing happened**
+
+- Settings > Backups > Scan from Thunderbird on your computer > Send client information: **nothing happened**
+
+- Settings > Backups > Scan from Thunderbird on your computer > Next: changed something on the page
+
+![Settings > Backups > Scan from Thunderbird on your computer > Next (changed)](shots/059-settings-backups-scan-from-thunderbird-on-your-computer-next.png)  
+Settings > Backups > Scan from Thunderbird on your computer > Next (changed)
 
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:h5YOkufX9HldvTENJntu1n8wFoQ-C_w_i1cmTVmwJmw3pZ227wu3p859MNiM6ezSzjAgWOpP", "dev_2Luuw9F7.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/033-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/060-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/034-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/061-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/035-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/062-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/036-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/063-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/037-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/064-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:h5YOkufX9HldvTENJntu1n8wFoQ-C_w_i1cmTVmwJmw3pZ227wu3p859MNiM6ezSzjAgWOpP", "dev_2Luuw9F7.", "removed", "dev_bnEp-kPTjcKm"], ["s1:h5YOkufX9HldvTENJntu1n8wFoQ-C_w_i1cmTVmwJmw3pZ227wu3p859MNiM6ezSzjAgWOpP", "dev_bnEp-kPT.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "removed", "dev_gX7sewwV423T"], ["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_gX7sewwV.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/038-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/065-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/039-plenty-connect-page.png)  
+![Plenty Connect page](shots/066-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/040-left-plenty-connect.png)  
+![left Plenty Connect](shots/067-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/041-join-screen.png)  
+![join screen](shots/068-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:h5YOkufX9HldvTENJntu1n8wFoQ-C_w_i1cmTVmwJmw3pZ227wu3p859MNiM6ezSzjAgWOpP", "dev_2Luuw9F7.", "removed", "dev_bnEp-kPTjcKm"], ["s1:h5YOkufX9HldvTENJntu1n8wFoQ-C_w_i1cmTVmwJmw3pZ227wu3p859MNiM6ezSzjAgWOpP", "dev_bnEp-kPT.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "removed", "dev_gX7sewwV423T"], ["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_gX7sewwV.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -215,5 +377,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.1 on port 8787, data in /tmp/household-CO5PQR
+Plenty Connect 0.20.2 on port 8787, data in /tmp/household-DdpFH8
 ```
