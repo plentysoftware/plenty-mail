@@ -1,9 +1,9 @@
 # screens-p3-mail-large-text: success
 
-- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
+- commit: d0525b27d07bab14ef13540181f7f40f23a82727
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004708
-- time: 2026-12-07T03:23:48Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47748823784
+- time: 2026-12-07T06:00:34Z
 
 ## Errors
 ```
