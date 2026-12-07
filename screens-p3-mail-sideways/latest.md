@@ -1,15 +1,27 @@
 # screens-p3-mail-sideways: success
 
-- commit: d6f149dadc65b0cf5ff5979ab064bb01e9b9f5a4
+- commit: 676290553ff109d6cb7d1efbcec83960aa003a39
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47703174748
-- time: 2026-12-07T00:39:44Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47735004708
+- time: 2026-12-07T03:21:15Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Interaction > Search: changed something on the page
+- Settings > Interaction > Volume key navigation: changed something on the page
+- Settings > Interaction > After deleting or moving a message: changed something on the page
+- Settings > Interaction > After marking a message as unread: changed something on the page
+- Settings > Interaction > Confirm actions: changed something on the page
+- Settings > Swipe actions: opened a new screen
+- Settings > Swipe actions > Search: opened a new screen
+- Settings > Swipe actions > Right swipe: opened a dialog
+- Settings > Swipe actions > Left swipe: opened a dialog
+- Settings > Background sync: opened a new screen
+- Settings > Background sync > Search: opened a new screen
+- Settings > Background sync > Background sync: opened a dialog
 - Settings > Notifications: opened a new screen
 - Settings > Notifications > Mail notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
@@ -91,17 +103,6 @@
 - Settings > Advanced: opened a new screen
 - Settings > Advanced > Logs and debugging: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen
-- Settings > About > Thunderbird's own About page: opened a new screen
-- Settings > About > About Thunderbird's own About page: opened a dialog
-- Settings > About > Version, 0.20.1-SNAPSHOT (7): **nothing happened**
-- Settings > About > About Version: opened a dialog
-- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
-- Settings > About > What's new: opened another app (com.android.chrome)
-- Settings > About > Fossify: opened another app (com.android.chrome)
-- Settings > About > About Fossify: opened a dialog
-- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
-- Settings > About > K-9 Mail: opened another app (com.android.chrome)
 
 ## dark (true black)
 
@@ -125,9 +126,8 @@
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen
 
 ## The icon on the home screen
 
-3 problems
+2 problems
 ```
