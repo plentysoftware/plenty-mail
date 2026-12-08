@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47767513887
-- time: 2026-12-07T07:34:04Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011355
+- time: 2026-12-08T20:39:30Z
 
 ## Errors
 ```
@@ -21,8 +21,8 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :plenty-apps:commons:compileReleaseJavaWithJavac
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
-> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:compressReleaseJavaRes
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
@@ -41,7 +41,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796627169436.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796760564861.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -51,7 +51,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 47s
+BUILD SUCCESSFUL in 4m 30s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -69,7 +69,7 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Plenty Connect > Sync in the background, Every 15 minutes: opened a dialog
 - Settings > Plenty Connect > About Sync in the background: opened a dialog
 - Settings > Plenty Connect > About Encrypted link: opened a dialog
-- Settings > Plenty Connect > Sync now, Synced: **nothing happened**
+- Settings > Plenty Connect > Sync now, Synced: synced (the row may already read Synced)
 - Settings > Plenty Connect > Accounts and settings (never your email): changed something on the page
 - Settings > Other ways to sync: opened a new screen
 - Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "removed", "dev_gX7sewwV423T"], ["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_gX7sewwV.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_1o4QIFBC.", "removed", "dev_gX7sewwV423T"], ["s1:dPiXVUiuKM_KQJJ0R3UInVRsBRjv3dFpbljBODMXfSezeiLFQj5vn2mzBJ_HhyrbT24LN0RH", "dev_gX7sewwV.", "on", null]], "records": {}}
-7 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "removed", "dev_jN7zKttvwE3O"], ["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_jN7zKttv.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "removed", "dev_jN7zKttvwE3O"], ["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_jN7zKttv.", "on", null]], "records": {}}
+6 problems
 ```
