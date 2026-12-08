@@ -1,15 +1,17 @@
 # screens-small-phone: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47767513711
-- time: 2026-12-07T07:58:42Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011347
+- time: 2026-12-08T22:54:55Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Background sync > Search: opened a new screen
+- Settings > Notifications: opened a new screen
 - Settings > Notifications > Mail notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -74,7 +76,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/08/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -89,24 +91,22 @@
 - Settings > Privacy and security > End-to-end encryption: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Advanced > Logs and debugging: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened a web page in the browser
 - Settings > About: opened a new screen
 - Settings > About > Thunderbird's own About page: opened a new screen
 - Settings > About > About Thunderbird's own About page: opened a dialog
-- Settings > About > Version, 0.20.1-SNAPSHOT (7): changed something on the page
+- Settings > About > Version, 0.20.3-SNAPSHOT (8): changed something on the page
 - Settings > About > About Version: opened a dialog
-- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
+- Settings > About > Made by, Plenty Software: changed something on the page
 - Settings > About > What's new: opened another app (com.android.chrome)
-- Settings > About > Fossify: opened a web page in the browser
+- Settings > About > Fossify: changed something on the page
 - Settings > About > About Fossify: opened a dialog
 - Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
 - Settings > About > K-9 Mail: opened another app (com.android.chrome)
 
 ## dark (true black)
 
-- test data from tools/screens_seed.sh: added
-- dark (true black): main screen: opened Select
-- dark (true black): tab Mail, tab 1 of 4: opened Select
+- test data from tools/screens_seed.sh: FAILED
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
 - Settings > Your data: opened a new screen
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-0 problems
+1 problems
 ```
