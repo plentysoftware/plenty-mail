@@ -1,9 +1,9 @@
 # household: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47767513887
-- time: 2026-12-07T07:26:36Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011355
+- time: 2026-12-08T20:31:53Z
 
 ## Errors
 ```
@@ -42,7 +42,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796626794289.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796760192768.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -52,7 +52,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 41s
+BUILD SUCCESSFUL in 2m 37s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -70,7 +70,7 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Plenty Connect > Sync in the background, Every 15 minutes: opened a dialog
 - Settings > Plenty Connect > About Sync in the background: opened a dialog
 - Settings > Plenty Connect > About Encrypted link: opened a dialog
-- Settings > Plenty Connect > Sync now, Synced: **nothing happened**
+- Settings > Plenty Connect > Sync now, Synced: synced (the row may already read Synced)
 - Settings > Plenty Connect > Accounts and settings (never your email): changed something on the page
 - Settings > Other ways to sync: opened a new screen
 - Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "removed", "dev_2gUgnc9Ch6lI"], ["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_2gUgnc9C.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "removed", "dev_2gUgnc9Ch6lI"], ["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_2gUgnc9C.", "on", null]], "records": {}}
-3 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
+2 problems
 ```

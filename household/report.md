@@ -2,7 +2,6 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Plenty Connect > Sync now, Synced**
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import from app**
 - Nothing happened after tapping **Settings > Backups > Import from K-9 Mail or Thunderbird > Import**
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -118,7 +117,7 @@ Settings > Plenty Connect > About Encrypted link
 
 - Settings > Plenty Connect > About Encrypted link: opened a dialog
 
-- Settings > Plenty Connect > Sync now, Synced: **nothing happened**
+- Settings > Plenty Connect > Sync now, Synced: synced (the row may already read Synced)
 
 - Settings > Plenty Connect > Accounts and settings (never your email): changed something on the page
 
@@ -366,7 +365,7 @@ Settings > Backups > Scan from Thunderbird on your computer > Search mail, peopl
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "on", null]], "records": {}}
 
 ![reinstalled: first open 1](shots/076-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -383,7 +382,7 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/080-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "removed", "dev_2gUgnc9Ch6lI"], ["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_2gUgnc9C.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
 
 ![reinstalled: main screen](shots/081-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -397,7 +396,7 @@ left Plenty Connect
 ![join screen](shots/084-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_VQsOiqVF.", "removed", "dev_2gUgnc9Ch6lI"], ["s1:RBA5CkSrggiGyrt_k__A1mJOvEF3gYnnK3BVbseYo14kZLveg000iVFeEZ7EVm4N5WZxk-Ya", "dev_2gUgnc9C.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -415,5 +414,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.2 on port 8787, data in /tmp/household-9c9709
+Plenty Connect 0.20.3 on port 8787, data in /tmp/household-zEIdVm
 ```
