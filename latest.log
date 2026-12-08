@@ -1,150 +1,149 @@
-result=success branch=p3-mail-0203 commit=612400f1 key=true password=true alias=true
+result=failure branch=main commit=612400f1 key=true password=true alias=true
 
-BUILD SUCCESSFUL in 4m 28s
-BUILD SUCCESSFUL in 1m 28s
-BUILD SUCCESSFUL in 6m 43s
+> Task :feature:account:setup:testDebugUnitTest FAILED
+BUILD FAILED in 3m 32s
 
 ---- last 120 lines ----
-> Task :feature:widget:shortcut:compileReleaseJavaWithJavac NO-SOURCE
-> Task :feature:widget:shortcut:mergeReleaseGeneratedProguardFiles
-> Task :feature:widget:message-list-glance:compileReleaseKotlin FROM-CACHE
-> Task :feature:widget:message-list-glance:compileReleaseJavaWithJavac NO-SOURCE
-> Task :feature:widget:message-list-glance:mergeReleaseGeneratedProguardFiles
-> Task :feature:widget:shortcut:exportReleaseConsumerProguardFiles
-> Task :feature:widget:message-list-glance:exportReleaseConsumerProguardFiles
-> Task :feature:widget:unread:mergeReleaseGeneratedProguardFiles
-> Task :feature:widget:unread:exportReleaseConsumerProguardFiles
-> Task :app-common:bundleLibCompileToJarRelease
-> Task :app-common:bundleLibRuntimeToJarRelease
-> Task :feature:widget:message-list-glance:bundleLibCompileToJarRelease
-> Task :feature:widget:shortcut:bundleLibCompileToJarRelease
-> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarRelease
-> Task :feature:account:settings:impl:bundleLibCompileToJarRelease
-> Task :legacy:common:bundleLibRuntimeToJarRelease
-> Task :feature:migration:qrcode:bundleLibRuntimeToJarRelease
-> Task :app-thunderbird:compileFossReleaseKotlin
-> Task :app-thunderbird:compileFossReleaseJavaWithJavac
-> Task :feature:widget:message-list:bundleLibRuntimeToJarRelease
-> Task :feature:widget:message-list-glance:bundleLibRuntimeToJarRelease
-> Task :feature:widget:shortcut:bundleLibRuntimeToJarRelease
-> Task :feature:widget:unread:bundleLibRuntimeToJarRelease
-> Task :feature:account:settings:impl:bundleLibRuntimeToJarRelease
-> Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToJarRelease
-> Task :app-thunderbird:mergeFossReleaseGeneratedProguardFiles
-> Task :app-common:compressReleaseJavaRes FROM-CACHE
-> Task :app-thunderbird:compressFossReleaseJavaRes FROM-CACHE
-> Task :legacy:common:compressReleaseJavaRes FROM-CACHE
-> Task :feature:migration:qrcode:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:message-list:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:message-list-glance:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:shortcut:compressReleaseJavaRes FROM-CACHE
-> Task :feature:widget:unread:compressReleaseJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:compressReleaseJavaRes FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compressReleaseJavaRes FROM-CACHE
-> Task :app-thunderbird:mergeFossReleaseJavaResource
-> Task :app-thunderbird:expandFossReleaseArtProfileWildcards
-> Task :app-thunderbird:produceFossReleaseComposeMapping
-> Task :app-thunderbird:reportFossReleaseComposeMappingErrors
-> Task :legacy:common:createFullJarRelease
-> Task :feature:widget:message-list:createFullJarRelease
-> Task :feature:widget:message-list:generateReleaseLintModel
-> Task :feature:widget:unread:createFullJarRelease
-> Task :feature:widget:unread:generateReleaseLintModel
-> Task :legacy:common:generateReleaseLintModel
-> Task :app-common:generateReleaseLintVitalModel
-> Task :legacy:common:extractReleaseAnnotations FROM-CACHE
-> Task :legacy:common:mergeReleaseConsumerProguardFiles
-> Task :legacy:common:mergeReleaseJavaResource
-> Task :legacy:common:syncReleaseLibJars FROM-CACHE
-> Task :legacy:common:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list:extractReleaseAnnotations FROM-CACHE
-> Task :feature:widget:message-list:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:message-list:mergeReleaseJavaResource
-> Task :feature:widget:message-list:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:message-list:bundleReleaseLocalLintAar
-> Task :feature:widget:unread:extractReleaseAnnotations FROM-CACHE
-> Task :feature:widget:unread:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:unread:mergeReleaseJavaResource
-> Task :feature:widget:unread:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:unread:bundleReleaseLocalLintAar
-> Task :legacy:ui:legacy:bundleReleaseLocalLintAar
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
-> Task :app-common:createFullJarRelease
-> Task :app-common:generateReleaseLintModel
-> Task :feature:migration:qrcode:createFullJarRelease
-> Task :feature:migration:qrcode:generateReleaseLintModel
-> Task :feature:widget:message-list-glance:createFullJarRelease
-> Task :feature:widget:message-list-glance:generateReleaseLintModel
-> Task :feature:widget:shortcut:createFullJarRelease
-> Task :feature:widget:shortcut:generateReleaseLintModel
-> Task :feature:account:settings:impl:createFullJarRelease
-> Task :feature:account:settings:impl:generateReleaseLintModel
-> Task :feature:migration:launcher:thunderbird:createFullJarRelease
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintModel
-> Task :app-thunderbird:generateFossReleaseLintVitalReportModel
-> Task :app-common:extractReleaseAnnotations
-> Task :app-common:mergeReleaseConsumerProguardFiles
-> Task :app-common:mergeReleaseJavaResource
-> Task :app-common:syncReleaseLibJars FROM-CACHE
-> Task :app-common:bundleReleaseLocalLintAar
-> Task :feature:account:settings:impl:extractReleaseAnnotations FROM-CACHE
-> Task :feature:account:settings:impl:mergeReleaseConsumerProguardFiles
-> Task :feature:account:settings:impl:mergeReleaseJavaResource
-> Task :feature:account:settings:impl:syncReleaseLibJars FROM-CACHE
-> Task :feature:account:settings:impl:bundleReleaseLocalLintAar
-> Task :feature:migration:launcher:thunderbird:extractReleaseAnnotations FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:launcher:thunderbird:mergeReleaseJavaResource
-> Task :feature:migration:launcher:thunderbird:syncReleaseLibJars FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:bundleReleaseLocalLintAar
-> Task :app-common:lintVitalAnalyzeRelease
-> Task :feature:migration:qrcode:extractReleaseAnnotations FROM-CACHE
-> Task :feature:migration:qrcode:mergeReleaseConsumerProguardFiles
-> Task :feature:migration:qrcode:mergeReleaseJavaResource
-> Task :feature:migration:qrcode:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:message-list-glance:extractReleaseAnnotations FROM-CACHE
-> Task :feature:widget:message-list-glance:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:message-list-glance:mergeReleaseJavaResource
-> Task :feature:widget:message-list-glance:syncReleaseLibJars FROM-CACHE
-> Task :feature:migration:qrcode:bundleReleaseLocalLintAar
-> Task :feature:widget:message-list-glance:bundleReleaseLocalLintAar
-> Task :feature:widget:shortcut:extractReleaseAnnotations FROM-CACHE
-> Task :feature:widget:shortcut:mergeReleaseConsumerProguardFiles
-> Task :feature:widget:shortcut:mergeReleaseJavaResource
-> Task :feature:widget:shortcut:syncReleaseLibJars FROM-CACHE
-> Task :feature:widget:shortcut:bundleReleaseLocalLintAar
-> Task :legacy:common:lintVitalAnalyzeRelease
-> Task :feature:migration:qrcode:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list:lintVitalAnalyzeRelease
-> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
-> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
-> Task :feature:widget:unread:lintVitalAnalyzeRelease
-> Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease
-> Task :legacy:common:generateReleaseLintVitalModel
-> Task :feature:migration:qrcode:generateReleaseLintVitalModel
-> Task :feature:widget:message-list:generateReleaseLintVitalModel
-> Task :feature:widget:message-list-glance:generateReleaseLintVitalModel
-> Task :feature:widget:shortcut:generateReleaseLintVitalModel
-> Task :feature:widget:unread:generateReleaseLintVitalModel
-> Task :legacy:ui:legacy:generateReleaseLintVitalModel
-> Task :feature:account:settings:impl:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintVitalModel
-> Task :feature:account:settings:impl:lintVitalAnalyzeRelease
-> Task :app-thunderbird:minifyFossReleaseWithR8
-> Task :app-thunderbird:lintVitalAnalyzeFossRelease
-> Task :app-thunderbird:lintVitalReportFossRelease
-> Task :app-thunderbird:lintVitalFossRelease
-> Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease
-> Task :app-thunderbird:optimizeFossReleaseResources
-> Task :app-thunderbird:l8DexDesugarLibFossRelease
-> Task :app-thunderbird:mergeFossReleaseComposeMapping
-> Task :app-thunderbird:compileFossReleaseArtProfile
-> Task :app-thunderbird:packageFossRelease
-> Task :app-thunderbird:assembleFossRelease
-> Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796708127036.json
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+
+> Task :plenty-apps:commons:compressDebugJavaRes FROM-CACHE
+> Task :plenty-apps:commons:compileReleaseJavaWithJavac
+> Task :plenty-apps:commons:compileDebugJavaWithJavac
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
+> Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
+> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+> Task :legacy:ui:base:compileReleaseKotlin
+> Task :legacy:ui:base:compileReleaseJavaWithJavac NO-SOURCE
+> Task :legacy:ui:base:bundleLibCompileToJarRelease
+> Task :legacy:ui:base:compileDebugKotlin
+> Task :legacy:ui:base:compileDebugJavaWithJavac NO-SOURCE
+> Task :legacy:ui:base:bundleLibCompileToJarDebug
+> Task :feature:settings:import:compileReleaseKotlin FROM-CACHE
+> Task :feature:settings:import:compileReleaseJavaWithJavac NO-SOURCE
+> Task :feature:settings:import:compileDebugKotlin FROM-CACHE
+> Task :feature:settings:import:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:settings:import:bundleLibCompileToJarRelease
+> Task :feature:settings:import:bundleLibCompileToJarDebug
+> Task :feature:account:setup:compileDebugKotlin FROM-CACHE
+> Task :feature:account:setup:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:account:setup:bundleLibCompileToJarDebug
+> Task :feature:account:setup:compileReleaseKotlin FROM-CACHE
+> Task :feature:onboarding:main:compileDebugKotlin FROM-CACHE
+> Task :feature:onboarding:main:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:account:setup:compileReleaseJavaWithJavac NO-SOURCE
+> Task :feature:onboarding:main:bundleLibCompileToJarDebug
+> Task :feature:account:setup:bundleLibCompileToJarRelease
+> Task :feature:launcher:compileDebugKotlin FROM-CACHE
+> Task :feature:launcher:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:launcher:bundleLibCompileToJarDebug
+> Task :feature:onboarding:main:compileReleaseKotlin FROM-CACHE
+> Task :feature:onboarding:main:compileReleaseJavaWithJavac NO-SOURCE
+> Task :feature:onboarding:main:bundleLibCompileToJarRelease
+> Task :feature:launcher:compileReleaseKotlin FROM-CACHE
+> Task :feature:launcher:compileReleaseJavaWithJavac NO-SOURCE
+> Task :feature:launcher:bundleLibCompileToJarRelease
+> Task :feature:notification:impl:compileAndroidMain FROM-CACHE
+> Task :feature:notification:impl:bundleAndroidMainClassesToCompileJar
+> Task :app-composition:compileAndroidMain FROM-CACHE
+> Task :app-composition:bundleAndroidMainClassesToCompileJar
+> Task :feature:thundermail:internal:compileDebugKotlin FROM-CACHE
+> Task :feature:thundermail:internal:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:thundermail:internal:bundleLibCompileToJarDebug
+> Task :app-composition:compressAndroidMainJavaRes FROM-CACHE
+> Task :feature:launcher:compressDebugJavaRes FROM-CACHE
+> Task :feature:account:setup:compressDebugJavaRes FROM-CACHE
+> Task :feature:notification:impl:compressAndroidMainJavaRes FROM-CACHE
+> Task :feature:onboarding:main:compressDebugJavaRes FROM-CACHE
+> Task :feature:settings:import:compressDebugJavaRes FROM-CACHE
+> Task :feature:thundermail:internal:compressDebugJavaRes FROM-CACHE
+> Task :legacy:ui:base:compressDebugJavaRes FROM-CACHE
+> Task :app-composition:bundleLibRuntimeToDirAndroidMain
+> Task :feature:notification:impl:bundleLibRuntimeToDirAndroidMain
+> Task :feature:launcher:bundleLibRuntimeToDirDebug
+> Task :feature:thundermail:internal:bundleLibRuntimeToDirDebug
+> Task :feature:onboarding:main:bundleLibRuntimeToDirDebug
+> Task :feature:account:setup:bundleLibRuntimeToDirDebug
+> Task :feature:settings:import:bundleLibRuntimeToDirDebug
+> Task :legacy:ui:base:bundleLibRuntimeToDirDebug
+> Task :feature:account:setup:bundleLibRuntimeToJarDebug
+> Task :feature:settings:import:bundleLibRuntimeToJarDebug
+> Task :legacy:ui:base:bundleLibRuntimeToJarDebug
+> Task :feature:account:setup:compileDebugUnitTestKotlin
+> Task :feature:account:setup:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:account:setup:compressDebugUnitTestJavaRes FROM-CACHE
+> Task :feature:account:setup:extractDebugUnitTestJavaRes
+> Task :feature:account:setup:generateDebugUnitTestConfig
+> Task :feature:account:setup:testDebugUnitTest FAILED
+> Task :legacy:ui:legacy:compileDebugKotlin
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796759918225.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':feature:account:setup:testDebugUnitTest' (registered by plugin 'com.android.internal.library').
+> Could not resolve all files for configuration ':feature:account:setup:debugUnitTestRuntimeClasspath'.
+   > Could not download nativeruntime-dist-compat-1.0.20.jar (org.robolectric:nativeruntime-dist-compat:1.0.20)
+      > Could not get resource 'https://repo.maven.apache.org/maven2/org/robolectric/nativeruntime-dist-compat/1.0.20/nativeruntime-dist-compat-1.0.20.jar'.
+         > Could not GET 'https://repo.maven.apache.org/maven2/org/robolectric/nativeruntime-dist-compat/1.0.20/nativeruntime-dist-compat-1.0.20.jar'. Received status code 429 from server: Too Many Requests
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -152,6 +151,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 6m 43s
-3465 actionable tasks: 1776 executed, 831 from cache, 858 up-to-date
+BUILD FAILED in 3m 32s
+2247 actionable tasks: 1009 executed, 1238 from cache
 Configuration cache entry stored.
