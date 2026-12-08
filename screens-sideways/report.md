@@ -7,7 +7,7 @@
 seed: couldn't add the demo account
 
 ```
-- Nothing happened after tapping **Settings > About > Version, 0.20.1-SNAPSHOT (7)**
+- Nothing happened after tapping **Settings > About > Version, 0.20.3-SNAPSHOT (8)**
 - The app's test data script (tools/screens_seed.sh) failed:
 ```
 seed: couldn't add the demo account
@@ -49,249 +49,247 @@ Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-- Settings > Plenty Connect > Scan the QR code: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Plenty Connect > Scan the QR code](shots/009-settings-plenty-connect-scan-the-qr-code.png)  
+Settings > Plenty Connect > Scan the QR code
 
-![Settings > Plenty Connect > About Scan the QR code](shots/009-settings-plenty-connect-about-scan-the-qr-code.png)  
+- Settings > Plenty Connect > Scan the QR code: opened a dialog
+
+![Settings > Plenty Connect > About Scan the QR code](shots/010-settings-plenty-connect-about-scan-the-qr-code.png)  
 Settings > Plenty Connect > About Scan the QR code
 
 - Settings > Plenty Connect > About Scan the QR code: opened a dialog
 
-![Settings > Plenty Connect > Paste a join link](shots/010-settings-plenty-connect-paste-a-join-link.png)  
+![Settings > Plenty Connect > Paste a join link](shots/011-settings-plenty-connect-paste-a-join-link.png)  
 Settings > Plenty Connect > Paste a join link
 
 - Settings > Plenty Connect > Paste a join link: opened a dialog
 
-![Settings > Other ways to sync](shots/011-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/012-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Other ways to sync > Sync with your other phone, Off](shots/012-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
+![Settings > Other ways to sync > Sync with your other phone, Off](shots/013-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
 Settings > Other ways to sync > Sync with your other phone, Off
 
 - Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
 
-![Settings > Other ways to sync > About Sync with your other phone](shots/013-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
+![Settings > Other ways to sync > About Sync with your other phone](shots/014-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
 Settings > Other ways to sync > About Sync with your other phone
 
 - Settings > Other ways to sync > About Sync with your other phone: opened a dialog
 
-![Settings > Other ways to sync > Sync through a folder, Off](shots/014-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
+![Settings > Other ways to sync > Sync through a folder, Off](shots/015-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
 Settings > Other ways to sync > Sync through a folder, Off
 
 - Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
 
-![Settings > Other ways to sync > About Sync through a folder](shots/015-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
+![Settings > Other ways to sync > About Sync through a folder](shots/016-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
 Settings > Other ways to sync > About Sync through a folder
 
 - Settings > Other ways to sync > About Sync through a folder: opened a dialog
 
-![Settings > Your data](shots/016-settings-your-data.png)  
+![Settings > Your data](shots/017-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Your data > Choose what to export](shots/017-settings-your-data-choose-what-to-export.png)  
+![Settings > Your data > Choose what to export](shots/018-settings-your-data-choose-what-to-export.png)  
 Settings > Your data > Choose what to export
 
 - Settings > Your data > Choose what to export: opened a dialog
 
-![Settings > Your data > About Choose what to export](shots/018-settings-your-data-about-choose-what-to-export.png)  
+![Settings > Your data > About Choose what to export](shots/019-settings-your-data-about-choose-what-to-export.png)  
 Settings > Your data > About Choose what to export
 
 - Settings > Your data > About Choose what to export: opened a dialog
 
 - Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
 
-![Settings > Your data > About Choose what to import](shots/019-settings-your-data-about-choose-what-to-import.png)  
+![Settings > Your data > About Choose what to import](shots/020-settings-your-data-about-choose-what-to-import.png)  
 Settings > Your data > About Choose what to import
 
 - Settings > Your data > About Choose what to import: opened a dialog
 
-![Settings > Your data > Move to a new phone](shots/020-settings-your-data-move-to-a-new-phone.png)  
+![Settings > Your data > Move to a new phone](shots/021-settings-your-data-move-to-a-new-phone.png)  
 Settings > Your data > Move to a new phone
 
 - Settings > Your data > Move to a new phone: opened a new screen
 
-![Settings > Your data > About Move to a new phone](shots/021-settings-your-data-about-move-to-a-new-phone.png)  
+![Settings > Your data > About Move to a new phone](shots/022-settings-your-data-about-move-to-a-new-phone.png)  
 Settings > Your data > About Move to a new phone
 
 - Settings > Your data > About Move to a new phone: opened a dialog
 
-![Settings > Your data > What's stored](shots/022-settings-your-data-what-s-stored.png)  
+![Settings > Your data > What's stored](shots/023-settings-your-data-what-s-stored.png)  
 Settings > Your data > What's stored
 
 - Settings > Your data > What's stored: opened a dialog
 
-![Settings > Your data > About What's stored](shots/023-settings-your-data-about-what-s-stored.png)  
+![Settings > Your data > About What's stored](shots/024-settings-your-data-about-what-s-stored.png)  
 Settings > Your data > About What's stored
 
 - Settings > Your data > About What's stored: opened a dialog
 
-![Settings > Backups](shots/024-settings-backups.png)  
+![Settings > Backups](shots/025-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
-![Settings > Backups > Plenty Connect](shots/025-settings-backups-plenty-connect.png)  
+![Settings > Backups > Plenty Connect](shots/026-settings-backups-plenty-connect.png)  
 Settings > Backups > Plenty Connect
 
 - Settings > Backups > Plenty Connect: opened a new screen
 
-![Settings > Backups > Backup passphrase, Not set](shots/026-settings-backups-backup-passphrase-not-set.png)  
+![Settings > Backups > Backup passphrase, Not set](shots/027-settings-backups-backup-passphrase-not-set.png)  
 Settings > Backups > Backup passphrase, Not set
 
 - Settings > Backups > Backup passphrase, Not set: opened a dialog
 
-![Settings > Backups > About Backup passphrase](shots/027-settings-backups-about-backup-passphrase.png)  
+![Settings > Backups > About Backup passphrase](shots/028-settings-backups-about-backup-passphrase.png)  
 Settings > Backups > About Backup passphrase
 
 - Settings > Backups > About Backup passphrase: opened a dialog
 
-![Settings > Backups > Restore from a backup](shots/028-settings-backups-restore-from-a-backup.png)  
+![Settings > Backups > Restore from a backup](shots/029-settings-backups-restore-from-a-backup.png)  
 Settings > Backups > Restore from a backup
 
 - Settings > Backups > Restore from a backup: opened a new screen
 
-![Settings > Backups > About Restore from a backup](shots/029-settings-backups-about-restore-from-a-backup.png)  
+![Settings > Backups > About Restore from a backup](shots/030-settings-backups-about-restore-from-a-backup.png)  
 Settings > Backups > About Restore from a backup
 
 - Settings > Backups > About Restore from a backup: opened a dialog
 
-![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/030-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/031-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen
 
-![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/031-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/032-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > About Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
 
-![Settings > Backups > Scan from Thunderbird on your computer](shots/032-settings-backups-scan-from-thunderbird-on-your-computer.png)  
+![Settings > Backups > Scan from Thunderbird on your computer](shots/033-settings-backups-scan-from-thunderbird-on-your-computer.png)  
 Settings > Backups > Scan from Thunderbird on your computer
 
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 
-![Settings > Backups > About Scan from Thunderbird on your computer](shots/033-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
+![Settings > Backups > About Scan from Thunderbird on your computer](shots/034-settings-backups-about-scan-from-thunderbird-on-your-compute.png)  
 Settings > Backups > About Scan from Thunderbird on your computer
 
 - Settings > Backups > About Scan from Thunderbird on your computer: opened a dialog
 
-![Settings > Backups > Export settings](shots/034-settings-backups-export-settings.png)  
+![Settings > Backups > Export settings](shots/035-settings-backups-export-settings.png)  
 Settings > Backups > Export settings
 
 - Settings > Backups > Export settings: opened a new screen
 
-![Settings > Backups > About Export settings](shots/035-settings-backups-about-export-settings.png)  
+![Settings > Backups > About Export settings](shots/036-settings-backups-about-export-settings.png)  
 Settings > Backups > About Export settings
 
 - Settings > Backups > About Export settings: opened a dialog
 
-![Settings > Accounts](shots/036-settings-accounts.png)  
+![Settings > Accounts](shots/037-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Accounts > Add an account](shots/037-settings-accounts-add-an-account.png)  
+![Settings > Accounts > Add an account](shots/038-settings-accounts-add-an-account.png)  
 Settings > Accounts > Add an account
 
 - Settings > Accounts > Add an account: opened a new screen
 
-![Settings > Display](shots/038-settings-display.png)  
+![Settings > Display](shots/039-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
 - Settings > Display > Search: changed something on the page
 
-![Settings > Display > Search (changed)](shots/039-settings-display-search-changed.png)  
+![Settings > Display > Search (changed)](shots/040-settings-display-search-changed.png)  
 Settings > Display > Search (changed)
 
 - Settings > Display > Fixed message theme: changed something on the page
 
-![Settings > Display > Fixed message theme (changed)](shots/040-settings-display-fixed-message-theme-changed.png)  
+![Settings > Display > Fixed message theme (changed)](shots/041-settings-display-fixed-message-theme-changed.png)  
 Settings > Display > Fixed message theme (changed)
 
 - Settings > Display > Message view theme: changed something on the page
 
-![Settings > Display > Message view theme (changed)](shots/041-settings-display-message-view-theme-changed.png)  
+![Settings > Display > Message view theme (changed)](shots/042-settings-display-message-view-theme-changed.png)  
 Settings > Display > Message view theme (changed)
 
 - Settings > Display > Composer theme: changed something on the page
 
-![Settings > Display > Composer theme (changed)](shots/042-settings-display-composer-theme-changed.png)  
+![Settings > Display > Composer theme (changed)](shots/043-settings-display-composer-theme-changed.png)  
 Settings > Display > Composer theme (changed)
 
 - Settings > Display > Animation: changed something on the page
 
-![Settings > Display > Animation (changed)](shots/043-settings-display-animation-changed.png)  
+![Settings > Display > Animation (changed)](shots/044-settings-display-animation-changed.png)  
 Settings > Display > Animation (changed)
 
-![Settings > Interaction](shots/044-settings-interaction.png)  
+![Settings > Interaction](shots/045-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
 - Settings > Interaction > Search: changed something on the page
 
-![Settings > Interaction > Search (changed)](shots/045-settings-interaction-search-changed.png)  
+![Settings > Interaction > Search (changed)](shots/046-settings-interaction-search-changed.png)  
 Settings > Interaction > Search (changed)
 
 - Settings > Interaction > Volume key navigation: changed something on the page
 
-![Settings > Interaction > Volume key navigation (changed)](shots/046-settings-interaction-volume-key-navigation-changed.png)  
+![Settings > Interaction > Volume key navigation (changed)](shots/047-settings-interaction-volume-key-navigation-changed.png)  
 Settings > Interaction > Volume key navigation (changed)
 
 - Settings > Interaction > After deleting or moving a message: changed something on the page
 
-![Settings > Interaction > After deleting or moving a message (changed)](shots/047-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
+![Settings > Interaction > After deleting or moving a message (changed)](shots/048-settings-interaction-after-deleting-or-moving-a-message-chan.png)  
 Settings > Interaction > After deleting or moving a message (changed)
 
 - Settings > Interaction > After marking a message as unread: changed something on the page
 
-![Settings > Interaction > After marking a message as unread (changed)](shots/048-settings-interaction-after-marking-a-message-as-unread-chang.png)  
+![Settings > Interaction > After marking a message as unread (changed)](shots/049-settings-interaction-after-marking-a-message-as-unread-chang.png)  
 Settings > Interaction > After marking a message as unread (changed)
 
 - Settings > Interaction > Confirm actions: changed something on the page
 
-![Settings > Interaction > Confirm actions (changed)](shots/049-settings-interaction-confirm-actions-changed.png)  
+![Settings > Interaction > Confirm actions (changed)](shots/050-settings-interaction-confirm-actions-changed.png)  
 Settings > Interaction > Confirm actions (changed)
 
-![Settings > Swipe actions](shots/050-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/051-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Swipe actions > Search](shots/051-settings-swipe-actions-search.png)  
+![Settings > Swipe actions > Search](shots/052-settings-swipe-actions-search.png)  
 Settings > Swipe actions > Search
 
 - Settings > Swipe actions > Search: opened a new screen
 
-![Settings > Swipe actions > Right swipe](shots/052-settings-swipe-actions-right-swipe.png)  
+![Settings > Swipe actions > Right swipe](shots/053-settings-swipe-actions-right-swipe.png)  
 Settings > Swipe actions > Right swipe
 
 - Settings > Swipe actions > Right swipe: opened a dialog
 
-![Settings > Swipe actions > Left swipe](shots/053-settings-swipe-actions-left-swipe.png)  
+![Settings > Swipe actions > Left swipe](shots/054-settings-swipe-actions-left-swipe.png)  
 Settings > Swipe actions > Left swipe
 
 - Settings > Swipe actions > Left swipe: opened a dialog
 
-![Settings > Background sync](shots/054-settings-background-sync.png)  
+![Settings > Background sync](shots/055-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Background sync > Search](shots/055-settings-background-sync-search.png)  
+![Settings > Background sync > Search](shots/056-settings-background-sync-search.png)  
 Settings > Background sync > Search
 
 - Settings > Background sync > Search: opened a new screen
-
-![Settings > Background sync > Background sync](shots/056-settings-background-sync-background-sync.png)  
-Settings > Background sync > Background sync
-
-- Settings > Background sync > Background sync: opened a dialog
 
 ![Settings > Notifications](shots/057-settings-notifications.png)  
 Settings > Notifications
@@ -597,10 +595,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/07/2026](shots/115-settings-format-date-format-region-default-12-07-2026.png)  
-Settings > Format > Date format, Region default: 12/07/2026
+![Settings > Format > Date format, Region default: 12/08/2026](shots/115-settings-format-date-format-region-default-12-08-2026.png)  
+Settings > Format > Date format, Region default: 12/08/2026
 
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/08/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/116-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -689,7 +687,7 @@ Settings > About > About Thunderbird's own About page
 
 - Settings > About > About Thunderbird's own About page: opened a dialog
 
-- Settings > About > Version, 0.20.1-SNAPSHOT (7): **nothing happened**
+- Settings > About > Version, 0.20.3-SNAPSHOT (8): **nothing happened**
 
 ![Settings > About > About Version](shots/133-settings-about-about-version.png)  
 Settings > About > About Version
@@ -709,132 +707,110 @@ Settings > About > About Fossify
 
 - Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
 
-- Settings > About > K-9 Mail: opened another app (com.android.chrome)
+- Settings > About > K-9 Mail: opened a web page in the browser
 
 
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/135-dark-true-black-first-open-1.png)  
-dark (true black): first open 1
-
-![dark (true black): first open 2](shots/136-dark-true-black-first-open-2.png)  
-dark (true black): first open 2
-
-![dark (true black): first open 3](shots/137-dark-true-black-first-open-3.png)  
-dark (true black): first open 3
-
-![dark (true black): first open 4](shots/138-dark-true-black-first-open-4.png)  
-dark (true black): first open 4
-
 - test data from tools/screens_seed.sh: FAILED
 
-![dark (true black): main screen](shots/139-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/135-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Configuration found](shots/140-dark-true-black-main-screen-configuration-found.png)  
-dark (true black): main screen: Configuration found
-
-- dark (true black): main screen: opened Configuration found
-
-![dark (true black): settings](shots/141-dark-true-black-settings.png)  
+![dark (true black): settings](shots/136-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/142-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/137-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/143-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/138-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/144-settings-your-data.png)  
+![Settings > Your data](shots/139-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Backups](shots/145-settings-backups.png)  
+![Settings > Backups](shots/140-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
-![Settings > Accounts](shots/146-settings-accounts.png)  
+![Settings > Accounts](shots/141-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Display](shots/147-settings-display.png)  
+![Settings > Display](shots/142-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
-![Settings > Interaction](shots/148-settings-interaction.png)  
+![Settings > Interaction](shots/143-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
-![Settings > Swipe actions](shots/149-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/144-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Background sync](shots/150-settings-background-sync.png)  
+![Settings > Background sync](shots/145-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Notifications](shots/151-settings-notifications.png)  
+![Settings > Notifications](shots/146-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/152-settings-permissions.png)  
+![Settings > Permissions](shots/147-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/153-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/148-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/154-settings-accessibility.png)  
+![Settings > Accessibility](shots/149-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/155-settings-language-and-region.png)  
+![Settings > Language and region](shots/150-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/156-settings-format.png)  
+![Settings > Format](shots/151-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/157-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/152-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Advanced](shots/158-settings-advanced.png)  
+![Settings > Advanced](shots/153-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/159-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen
-
 
 ## The icon on the home screen
 
 
-![app drawer](shots/160-app-drawer.png)  
+![app drawer](shots/154-app-drawer.png)  
 app drawer
