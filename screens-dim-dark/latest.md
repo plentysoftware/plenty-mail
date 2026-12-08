@@ -1,9 +1,9 @@
 # screens-dim-dark: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47767513711
-- time: 2026-12-07T07:16:59Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011347
+- time: 2026-12-08T21:52:43Z
 
 ## Errors
 ```
@@ -40,33 +40,33 @@ Note: Recompile with -Xlint:unchecked for details.
 > Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
 > Task :feature:widget:message-list:compressDebugJavaRes FROM-CACHE
+> Task :legacy:common:compileDebugKotlin FROM-CACHE
 > Task :feature:widget:message-list-glance:compressDebugJavaRes FROM-CACHE
 > Task :feature:widget:shortcut:compressDebugJavaRes FROM-CACHE
 > Task :feature:widget:unread:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
 > Task :feature:account:settings:impl:compileDebugKotlin FROM-CACHE
-> Task :legacy:common:compileDebugKotlin FROM-CACHE
 > Task :feature:account:settings:impl:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
 > Task :feature:account:settings:impl:compressDebugJavaRes FROM-CACHE
 > Task :feature:account:settings:impl:bundleLibCompileToJarDebug
 > Task :feature:widget:message-list-glance:bundleLibRuntimeToDirDebug
-> Task :feature:account:settings:impl:bundleLibRuntimeToDirDebug
-> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
 > Task :legacy:common:compileDebugJavaWithJavac FROM-CACHE
-> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
-> Task :legacy:common:bundleLibCompileToJarDebug
 > Task :legacy:common:compressDebugJavaRes FROM-CACHE
+> Task :legacy:common:bundleLibCompileToJarDebug
 > Task :legacy:common:bundleLibRuntimeToDirDebug
-> Task :feature:migration:qrcode:compileDebugKotlin
+> Task :feature:account:settings:impl:bundleLibRuntimeToDirDebug
+> Task :feature:migration:qrcode:compileDebugKotlin FROM-CACHE
+> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
 > Task :feature:migration:qrcode:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:migration:qrcode:compressDebugJavaRes FROM-CACHE
 > Task :feature:migration:qrcode:bundleLibCompileToJarDebug
 > Task :feature:migration:qrcode:bundleLibRuntimeToDirDebug
-> Task :feature:migration:launcher:thunderbird:compileDebugKotlin
+> Task :feature:migration:launcher:thunderbird:compileDebugKotlin FROM-CACHE
 > Task :feature:migration:launcher:thunderbird:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
 > Task :feature:migration:launcher:thunderbird:compressDebugJavaRes FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
 > Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToDirDebug
+> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
 
 > Task :app-common:compileDebugKotlin
 w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:71:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
@@ -79,16 +79,16 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/o
 > Task :app-common:bundleLibCompileToJarDebug
 > Task :app-common:bundleLibRuntimeToDirDebug
 > Task :app-thunderbird:compileFossDebugKotlin
-> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
 > Task :app-thunderbird:compileFossDebugJavaWithJavac
+> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
+> Task :app-thunderbird:mergeLibDexFossDebug
 > Task :app-thunderbird:mergeFossDebugJavaResource
 > Task :app-thunderbird:dexBuilderFossDebug
-> Task :app-thunderbird:mergeLibDexFossDebug
 > Task :app-thunderbird:mergeProjectDexFossDebug
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796626646125.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796759918056.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -98,8 +98,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 5m
-2187 actionable tasks: 967 executed, 1220 from cache
+BUILD SUCCESSFUL in 2m 51s
+2187 actionable tasks: 953 executed, 1234 from cache
 Configuration cache entry stored.
 Screen: dim-dark, 1080x2400, text 1x
 
