@@ -118,7 +118,6 @@ android {
 
         debug {
             applicationIdSuffix = ".debug"
-            versionNameSuffix = "-SNAPSHOT"
 
             enableUnitTestCoverage = testCoverageEnabled
             enableAndroidTestCoverage = testCoverageEnabled

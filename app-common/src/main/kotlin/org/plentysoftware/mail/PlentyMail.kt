@@ -43,6 +43,8 @@ object PlentyMail {
         PlentyWelcome.then = { activity -> next(activity) }
 
         PlentyData.app = MailData
+        // Mail keeps its settings on Plenty Connect its own way: one locked backup (MailBackup, "mailsettings")
+        org.plentysoftware.connect.ConnectSettingsCopy.enabled = false
 
         // Once the mail is showing, "Set up your first account" is done with: it goes, so Back leaves Mail instead of
         // landing on it again

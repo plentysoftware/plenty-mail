@@ -139,11 +139,9 @@ class MailSettingsActivity : BaseSimpleActivity() {
                     s(R.string.pm_credit_thunderbird) to "https://github.com/thunderbird/thunderbird-android",
                     s(R.string.pm_credit_k9) to "https://k9mail.app/",
                 ),
+                // the shared Privacy row (every app's About has it) opens Mail's privacy policy
+                privacyUrl = PlentyMail.PRIVACY,
                 extra = listOf(
-                    SettingsRow.Action(s(R.string.pm_website), value = { PlentyMail.WEBSITE.removePrefix("https://").removeSuffix("/") }) {
-                        SharedPages.openLink(it, PlentyMail.WEBSITE)
-                    },
-                    SettingsRow.Action(s(R.string.pm_privacy_policy)) { SharedPages.openLink(it, PlentyMail.PRIVACY) },
                     SettingsRow.Action(s(R.string.pm_about_tb), s(R.string.pm_about_built_on_info)) { a ->
                         PlentyHostActivity.start(a, PlentyHostActivity.ABOUT)
                     },

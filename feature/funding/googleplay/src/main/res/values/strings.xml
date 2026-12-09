@@ -4,7 +4,7 @@
     <string name="funding_googleplay_contribution_title">Support Thunderbird</string>
 
     <string name="funding_googleplay_contribution_header_title">Support Thunderbird</string>
-    <string name="funding_googleplay_contribution_header_description">Thunderbird is funded entirely by contributions from users like you. We never show ads or sell your data.  If you’re enjoying Thunderbird, please help support it.  We can’t do this without you!</string>
+    <string name="funding_googleplay_contribution_header_description">Thunderbird is funded entirely by contributions from people like you. We never show ads or sell your data.  If you’re enjoying Thunderbird, please help support it.  We can’t do this without you!</string>
     <string name="funding_googleplay_contribution_header_thank_you">A sincere thank you from all of us!</string>
     <string name="funding_googleplay_contribution_header_thank_you_message">Your contribution furthers the development of Thunderbird and we are truly grateful for your support.</string>
 
@@ -101,8 +101,8 @@
     <string name="funding_googleplay_contribution_reminder_statement">Thunderbird is free and open source.</string>
     <string name="funding_googleplay_contribution_reminder_statement_point_1">We don’t show ads.</string>
     <string name="funding_googleplay_contribution_reminder_statement_point_2">We don’t sell your data.</string>
-    <string name="funding_googleplay_contribution_reminder_claim">We are funded solely by users like you. </string>
-    <string name="funding_googleplay_contribution_reminder_message">Join our mission to create the best privacy-respecting, customizable email experience possible.</string>
+    <string name="funding_googleplay_contribution_reminder_claim">We are funded solely by people like you. </string>
+    <string name="funding_googleplay_contribution_reminder_message">Join our mission to create the best privacy-respecting, customisable email experience possible.</string>
     <string name="funding_googleplay_contribution_reminder_positive_button">Yes</string>
     <string name="funding_googleplay_contribution_reminder_negative_button">Not now</string>
 </resources>
