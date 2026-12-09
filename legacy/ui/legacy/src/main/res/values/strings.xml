@@ -10,13 +10,13 @@
     <string name="camera_permission_denied">Camera Permission Denied! Unable to take photo</string>
     <string name="camera_capture_lost">Captured image was lost because the app was closed. Please try again.</string>
     <string name="source_code">Source code</string>
-    <string name="app_license">Apache License, Version 2.0</string>
+    <string name="app_license">Apache Licence, Version 2.0</string>
     <string name="about_project_title">Open Source Project</string>
     <string name="about_website_title">Website</string>
     <string name="get_help_title">Get help</string>
     <string name="user_forum_title">User forum</string>
     <string name="about_libraries">Libraries</string>
-    <string name="license">License</string>
+    <string name="license">Licence</string>
     <string name="changelog_title">Changelog</string>
     <string name="changelog_loading_error">Couldn\'t load the changelog.</string>
     <string name="changelog_version_title">Version %s</string>
@@ -282,9 +282,9 @@
 
     <string name="global_settings_show_contact_name_label">Show contact names</string>
     <string name="global_settings_show_contact_name_summary">Use recipient names from Contacts when available</string>
-    <string name="global_settings_registered_name_color_label">Colorize contacts</string>
-    <string name="global_settings_registered_name_color_changed">Colorize names in your contact list</string>
-    <string name="general_settings_contact_name_color_label">Contact name color</string>
+    <string name="global_settings_registered_name_color_label">Colourise contacts</string>
+    <string name="global_settings_registered_name_color_changed">Colourise names in your contact list</string>
+    <string name="general_settings_contact_name_color_label">Contact name colour</string>
 
     <string name="global_settings_messageview_fixedwidth_label">Fixed-width fonts</string>
     <string name="global_settings_messageview_fixedwidth_summary">Use a fixed-width font when showing plain text messages</string>
@@ -585,8 +585,8 @@
     <string name="account_settings_ringtone">New mail ringtone</string>
     <string name="account_settings_notification_light_label">Notification light</string>
     <string name="account_settings_notification_light_disabled">Disabled</string>
-    <string name="account_settings_notification_light_account_color">Account color</string>
-    <string name="account_settings_notification_light_default_color">System default color</string>
+    <string name="account_settings_notification_light_account_color">Account colour</string>
+    <string name="account_settings_notification_light_default_color">System default colour</string>
     <string name="account_settings_notification_light_white">White</string>
     <string name="account_settings_notification_light_red">Red</string>
     <string name="account_settings_notification_light_green">Green</string>
@@ -908,8 +908,8 @@
 
     <string name="mark_all_as_read">Mark all as read</string>
 
-    <string name="global_settings_colorize_missing_contact_pictures_label">Colorize contact pictures</string>
-    <string name="global_settings_colorize_missing_contact_pictures_summary">Colorize missing contact pictures</string>
+    <string name="global_settings_colorize_missing_contact_pictures_label">Colourise contact pictures</string>
+    <string name="global_settings_colorize_missing_contact_pictures_summary">Colourise missing contact pictures</string>
 
     <string name="global_settings_messageview_visible_refile_actions_title">Visible message actions</string>
     <string name="global_settings_messageview_visible_refile_actions_summary">Show selected actions in the message view menu</string>
@@ -1164,7 +1164,7 @@ You can keep this message and use it as a backup for your secret key. If you wan
     <!-- Title of the "Usage and technical data" setting used in the "data collection" section of the general settings screen -->
     <string name="settings_ui_telemetry_title">Usage and technical data</string>
     <!-- Description of the "Usage and technical data" setting used in the "data collection" section of the general settings screen -->
-    <string name="settings_ui_telemetry_description">Shares performance, usage, hardware and customization data about this app with Mozilla to help us make Thunderbird better</string>
+    <string name="settings_ui_telemetry_description">Shares performance, usage, hardware and customisation data about this app with Mozilla to help us make Thunderbird better</string>
     <string name="archiving_not_available_for_this_account">Archiving is not available for this account.</string>
     <!-- Debug/testing menu items -->
     <string name="debug_invalidate_access_token">Test: Invalidate access token</string>
