@@ -365,7 +365,7 @@ Settings > Backups > Scan from Thunderbird on your computer > Search mail, peopl
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "on", null]], "records": {}}
 
 ![reinstalled: first open 1](shots/076-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -382,7 +382,7 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/080-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "removed", "dev_19GH3Lc5E9ZA"], ["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_19GH3Lc5.", "on", null]], "records": {}}
 
 ![reinstalled: main screen](shots/081-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -396,7 +396,7 @@ left Plenty Connect
 ![join screen](shots/084-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "removed", "dev_19GH3Lc5E9ZA"], ["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_19GH3Lc5.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -414,5 +414,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.20.3 on port 8787, data in /tmp/household-zEIdVm
+Plenty Connect 0.22.0 on port 8787, data in /tmp/household-Davvyt
 ```

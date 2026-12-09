@@ -1,19 +1,15 @@
 # household: success
 
-- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
+- commit: 5bd042b77e2bfe724161a181e50e37128256b314
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011355
-- time: 2026-12-08T20:31:53Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265114
+- time: 2026-12-09T17:27:55Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:247:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
-w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:489:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:574:13 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:590:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
@@ -30,6 +26,10 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:114:19 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:116:112 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:124:51 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:127:53 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
@@ -42,7 +42,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796760192768.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796835484323.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -52,7 +52,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 37s
+BUILD SUCCESSFUL in 2m 32s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_Zyo9-GCC.", "removed", "dev_TnxzsiAQ_REf"], ["s1:Csrm8E0cPbTNe48DsnqjE7VCyVzhDyOw5eHQhAZSA2yMKbt4MvqEj_zL_ShYzZ2B_aW_kO-p", "dev_TnxzsiAQ.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "removed", "dev_19GH3Lc5E9ZA"], ["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_19GH3Lc5.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_Kt-Hn4Tl.", "removed", "dev_19GH3Lc5E9ZA"], ["s1:nF-yRzELj1PherLCzzQ9o4PE0xYWgY3tmPu16mavzTOe-jPwEd2b5qJRIplG3ywyqccoxI06", "dev_19GH3Lc5.", "on", null]], "records": {}}
 2 problems
 ```
