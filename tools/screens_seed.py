@@ -70,6 +70,10 @@ def shot():
 
 
 def main():
+    # only debug builds have the demo account: a release build is checked as a new person sees it
+    if not PKG.endswith(".debug"):
+        print("seed: a release build has no demo account; checked as a new person sees it")
+        return
     shell(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1")
     time.sleep(4)
     done = set()

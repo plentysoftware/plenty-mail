@@ -1,3 +1,5 @@
-**Plenty Mail 0.20.3 (beta)**
+**Plenty Mail  0.20.4 (beta)**
 
-- Built on the newest shared Plenty code, so it lines up with Plenty Connect 0.20.3 (Plenty Budget is in its list of apps; Plenty Camera, which has no sync, is not). Nothing else changes.
+- Australian English: colour, customise and the rest, in Thunderbird's own words too.
+- About has a Privacy row, the same in every Plenty app, and the version shows plainly (no "SNAPSHOT").
+- Big moves to a new phone go a piece at a time, so they never run the phone out of memory.

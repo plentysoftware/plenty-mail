@@ -35,7 +35,7 @@
     <string name="settings_import_oauth_description">To use this email account, you need to sign in and grant the app access to your emails.</string>
     <string name="settings_import_oauth_sign_in">Sign in</string>
     <string name="settings_import_oauth_sign_in_with_google">Sign in with Google</string>
-    <string name="settings_import_oauth_error_oauth_flow_canceled">Authorization canceled</string>
+    <string name="settings_import_oauth_error_oauth_flow_canceled">Authorization cancelled</string>
     <string name="settings_import_oauth_error_oauth_flow_failed">Authorization failed with the following error: <xliff:g id="error">%s</xliff:g></string>
     <string name="settings_import_oauth_error_oauth_not_supported">OAuth 2.0 is currently not supported with this provider.</string>
     <string name="settings_import_oauth_error_browser_not_found">The app couldn\'t find a browser to use for granting access to your account.</string>

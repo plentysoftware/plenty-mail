@@ -67,8 +67,6 @@
     <string name="pm_credit_thunderbird">Thunderbird for Android</string>
     <string name="pm_credit_k9">K-9 Mail</string>
     <string name="pm_about_built_on_info">Plenty Mail is Thunderbird for Android (Apache 2.0) with the Plenty look. Thank you to the Thunderbird team and everyone who worked on K-9 Mail before them.</string>
-    <string name="pm_website">Website</string>
-    <string name="pm_privacy_policy">Privacy policy</string>
 
     <string name="pm_files_section">Settings files</string>
     <string name="pm_data_note">Plenty Connect and your other phone get only Mail\'s settings, locked with your passphrase: never your email, never passwords. Your email stays on your mail server.</string>
