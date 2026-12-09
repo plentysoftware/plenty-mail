@@ -1,15 +1,17 @@
 # household-release: success
 
-- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
+- commit: 5bd042b77e2bfe724161a181e50e37128256b314
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48148011355
-- time: 2026-12-08T20:39:30Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265114
+- time: 2026-12-09T17:30:52Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:436:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
@@ -26,6 +28,10 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:114:19 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:116:112 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:124:51 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
+w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/AppPageActivity.kt:127:53 Unnecessary non-null assertion (!!) on a non-null receiver of type 'ConnectFamily.Status'.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/JoinQr.kt:167:18 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
@@ -41,7 +47,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796760564861.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796835857580.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -51,7 +57,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 30s
+BUILD SUCCESSFUL in 4m 28s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -62,8 +68,7 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## light
 
-- test data from tools/screens_seed.sh: FAILED
-- light: tab Back: opened Configuration not found
+- test data from tools/screens_seed.sh: added
 - Settings > Plenty Connect: opened a new screen
 - Settings > Plenty Connect > Sync now: changed something on the page
 - Settings > Plenty Connect > Sync in the background, Every 15 minutes: opened a dialog
@@ -96,7 +101,7 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Your data > Move to a new phone > About Send to a phone nearby: opened a dialog
 - Settings > Your data > Move to a new phone > From a file: opened another app (com.google.android.documentsui)
 - Settings > Your data > Move to a new phone > About From a file: opened a dialog
-- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened another app (com.google.android.apps.nexuslauncher)
 - Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
 - Settings > Your data > About Move to a new phone: opened a dialog
 - Settings > Your data > What's stored: opened a dialog
@@ -118,16 +123,11 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 - Settings > Backups > Scan from Thunderbird on your computer > Done: opened a new screen
-- Settings > Backups > Scan from Thunderbird on your computer > Show password: changed something on the page
-- Settings > Backups > Scan from Thunderbird on your computer > Auto-detect IMAP namespace: **nothing happened**
-- Settings > Backups > Scan from Thunderbird on your computer > Use compression: **nothing happened**
-- Settings > Backups > Scan from Thunderbird on your computer > Send client information: **nothing happened**
-- Settings > Backups > Scan from Thunderbird on your computer > Next: changed something on the page
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "removed", "dev_jN7zKttvwE3O"], ["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_jN7zKttv.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_k2SVDC9U.", "removed", "dev_jN7zKttvwE3O"], ["s1:fUTkKlD54pu4EC1DmbnTZHeZLyhOUsEIgAVbxmp_clv8Y3GqDdZmGSvB-RAkZBgV0KTQ5H1Q", "dev_jN7zKttv.", "on", null]], "records": {}}
-6 problems
+- first install, after the Plenty Connect app: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
+2 problems
 ```
