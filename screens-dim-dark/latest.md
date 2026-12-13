@@ -1,89 +1,94 @@
 # screens-dim-dark: success
 
-- commit: 0545711bd5c7f9470c8c3f6197397c35ef9ae217
-- ref: dev
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082411
-- time: 2026-12-13T13:40:58Z
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
+- ref: main
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
+- time: 2026-12-13T13:45:55Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-Note: Recompile with -Xlint:unchecked for details.
-
-> Task :legacy:ui:legacy:compressDebugJavaRes FROM-CACHE
-> Task :legacy:ui:legacy:bundleLibCompileToJarDebug
-> Task :legacy:ui:legacy:bundleLibRuntimeToDirDebug
-
-> Task :feature:widget:message-list:compileDebugKotlin
-w: file:///home/runner/work/plenty-mail/plenty-mail/feature/widget/message-list/src/main/kotlin/app/k9mail/feature/widget/message/list/BaseMessageListWidgetProvider.kt:42:15 'fun setRemoteAdapter(p0: Int, p1: Intent!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/feature/widget/message-list/src/main/kotlin/app/k9mail/feature/widget/message/list/MessageListWidgetManager.kt:93:31 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
-
-> Task :feature:widget:message-list:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:message-list:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list-glance:compileDebugKotlin
-> Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:unread:compileDebugKotlin
-> Task :feature:widget:unread:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:unread:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
-> Task :feature:widget:shortcut:compileDebugKotlin
-> Task :feature:widget:shortcut:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:shortcut:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:message-list-glance:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:shortcut:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:unread:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
-> Task :feature:widget:message-list-glance:bundleLibRuntimeToDirDebug
-> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
-> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
-> Task :legacy:common:compileDebugKotlin
-
-> Task :legacy:common:compileDebugJavaWithJavac
-Note: [1] Wrote GeneratedAppGlideModule with: [com.fsck.k9.contacts.ContactPictureGlideModule]
-
-> Task :legacy:common:bundleLibCompileToJarDebug
-> Task :feature:account:settings:impl:compileDebugKotlin
-> Task :feature:account:settings:impl:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:account:settings:impl:bundleLibCompileToJarDebug
-> Task :feature:migration:qrcode:compileDebugKotlin
-> Task :feature:migration:qrcode:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:qrcode:bundleLibCompileToJarDebug
-> Task :feature:migration:launcher:thunderbird:compileDebugKotlin
-> Task :feature:migration:launcher:thunderbird:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
-> Task :legacy:common:compressDebugJavaRes FROM-CACHE
-> Task :feature:migration:qrcode:compressDebugJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:compressDebugJavaRes FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compressDebugJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:bundleLibRuntimeToDirDebug
-> Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToDirDebug
-> Task :feature:migration:qrcode:bundleLibRuntimeToDirDebug
-> Task :legacy:common:bundleLibRuntimeToDirDebug
-
-> Task :app-common:compileDebugKotlin
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:71:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:72:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:217:28 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:222:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-
-> Task :app-common:compressDebugJavaRes FROM-CACHE
-> Task :app-common:compileDebugJavaWithJavac
-> Task :app-common:bundleLibCompileToJarDebug
-> Task :app-common:bundleLibRuntimeToDirDebug
-> Task :app-thunderbird:compileFossDebugKotlin
-> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
-> Task :app-thunderbird:compileFossDebugJavaWithJavac
-> Task :app-thunderbird:mergeFossDebugJavaResource
-> Task :app-thunderbird:mergeLibDexFossDebug
-> Task :app-thunderbird:dexBuilderFossDebug
-> Task :app-thunderbird:mergeProjectDexFossDebug
+> Task :feature:account:settings:api:mergeDebugJniLibFolders
+> Task :feature:account:settings:impl:copyDebugJniLibsProjectOnly
+> Task :feature:account:settings:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:settings:api:copyDebugJniLibsProjectOnly
+> Task :feature:account:storage:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:storage:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:storage:legacy:mergeDebugJniLibFolders
+> Task :feature:account:storage:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:storage:legacy:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:storage:legacy:copyDebugJniLibsProjectOnly
+> Task :feature:mail:account:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:account:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:account:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:folder:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:folder:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:folder:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:migration:launcher:api:mergeDebugJniLibFolders
+> Task :feature:migration:launcher:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:migration:launcher:thunderbird:mergeDebugJniLibFolders
+> Task :feature:migration:launcher:api:copyDebugJniLibsProjectOnly
+> Task :feature:migration:launcher:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:migration:launcher:thunderbird:copyDebugJniLibsProjectOnly
+> Task :feature:navigation:drawer:dropdown:mergeDebugJniLibFolders
+> Task :feature:navigation:drawer:api:mergeDebugJniLibFolders
+> Task :feature:navigation:drawer:dropdown:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:dropdown:copyDebugJniLibsProjectOnly
+> Task :feature:navigation:drawer:api:copyDebugJniLibsProjectOnly
+> Task :feature:onboarding:migration:api:mergeDebugJniLibFolders
+> Task :feature:onboarding:migration:thunderbird:mergeDebugJniLibFolders
+> Task :feature:onboarding:migration:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:onboarding:migration:api:copyDebugJniLibsProjectOnly
+> Task :feature:onboarding:migration:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:onboarding:migration:thunderbird:copyDebugJniLibsProjectOnly
+> Task :core:ui:legacy:theme2:common:mergeDebugJniLibFolders
+> Task :core:ui:legacy:theme2:common:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugJniLibFolders
+> Task :core:ui:legacy:theme2:common:copyDebugJniLibsProjectOnly
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:composer:api:mergeDebugJniLibFolders
+> Task :feature:mail:message:composer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:composer:internal:mergeDebugJniLibFolders
+> Task :feature:mail:message:composer:api:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:composer:internal:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:composer:internal:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:export:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:export:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:export:impl-eml:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:export:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:export:impl-eml:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:export:impl-eml:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:list:api:mergeDebugJniLibFolders
+> Task :feature:mail:message:list:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:list:internal:mergeDebugJniLibFolders
+> Task :feature:mail:message:list:api:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:list:internal:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:reader:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:list:internal:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:reader:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:reader:impl:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:reader:impl:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:impl:copyAndroidMainJniLibsProjectOnly
+> Task :app-thunderbird:processFossDebugResources FROM-CACHE
+> Task :app-thunderbird:dexBuilderFossDebug FROM-CACHE
+> Task :app-thunderbird:mergeFossDebugNativeLibs
+> Task :app-thunderbird:mergeProjectDexFossDebug FROM-CACHE
+> Task :app-thunderbird:writeFossDebugAppMetadata
+> Task :app-thunderbird:writeFossDebugSigningConfigVersions
+> Task :app-thunderbird:stripFossDebugDebugSymbols
+> Task :app-thunderbird:validateSigningFossDebug
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797166985548.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797167426345.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -93,8 +98,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 14s
-2187 actionable tasks: 1010 executed, 1177 from cache
+BUILD SUCCESSFUL in 59s
+2187 actionable tasks: 920 executed, 1267 from cache
 Configuration cache entry stored.
 Screen: dim-dark, 1080x2400, text 1x
 
@@ -102,26 +107,21 @@ Screen: dim-dark, 1080x2400, text 1x
 
 - test data from tools/screens_seed.sh: added
 - dark (not true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Accounts, 1 account: opened a new screen
+- Settings > Plenty Connect: opened a new screen
+- Settings > Other ways to sync: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Backups: opened a new screen
+- Settings > Accounts: opened a new screen
 - Settings > Display: opened a new screen
 - Settings > Interaction: opened a new screen
 - Settings > Swipe actions: opened a new screen
 - Settings > Background sync: opened a new screen
+- Settings > Notifications: opened a new screen
+- Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
 - Settings > Accessibility: opened a new screen
 - Settings > Language and region: opened a new screen
-- Settings > Mail notifications: opened a new screen
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a dialog
-- Settings > Plenty Connect: opened a new screen
-- Settings > Back up accounts and settings: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Import from K-9 Mail or Thunderbird: opened a new screen
-- Settings > About Import from K-9 Mail or Thunderbird: opened a dialog
-- Settings > Scan from Thunderbird on your computer: opened a new screen
-- Settings > About Scan from Thunderbird on your computer: opened a dialog
-- Settings > Export settings: opened a new screen
-- Settings > About Export settings: opened a dialog
+- Settings > Format: opened a new screen
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
