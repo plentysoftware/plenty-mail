@@ -85,94 +85,116 @@ dark (not true black): top bar Add star
 ![dark (not true black): settings](shots/024-dark-not-true-black-settings.png)  
 dark (not true black): settings
 
-![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
-Settings > Plenty Connect
+![Settings > Accounts, 1 account](shots/025-settings-accounts-1-account.png)  
+Settings > Accounts, 1 account
 
-- Settings > Plenty Connect: opened a new screen
+- Settings > Accounts, 1 account: opened a new screen
 
-![Settings > Other ways to sync](shots/026-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Your data](shots/027-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-![Settings > Backups](shots/028-settings-backups.png)  
-Settings > Backups
-
-- Settings > Backups: opened a new screen
-
-![Settings > Accounts](shots/029-settings-accounts.png)  
-Settings > Accounts
-
-- Settings > Accounts: opened a new screen
-
-![Settings > Display](shots/030-settings-display.png)  
+![Settings > Display](shots/026-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
-![Settings > Interaction](shots/031-settings-interaction.png)  
+![Settings > Interaction](shots/027-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
-![Settings > Swipe actions](shots/032-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/028-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Background sync](shots/033-settings-background-sync.png)  
+![Settings > Background sync](shots/029-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Notifications](shots/034-settings-notifications.png)  
-Settings > Notifications
-
-- Settings > Notifications: opened a new screen
-
-![Settings > Permissions](shots/035-settings-permissions.png)  
-Settings > Permissions
-
-- Settings > Permissions: opened a new screen
-
-![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/030-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/037-settings-accessibility.png)  
+![Settings > Accessibility](shots/031-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/038-settings-language-and-region.png)  
+![Settings > Language and region](shots/032-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/039-settings-format.png)  
-Settings > Format
+![Settings > Mail notifications](shots/033-settings-mail-notifications.png)  
+Settings > Mail notifications
 
-- Settings > Format: opened a new screen
+- Settings > Mail notifications: opened a new screen
 
-![Settings > Privacy and security](shots/040-settings-privacy-and-security.png)  
+- Settings > Notification settings: opened another app (com.android.settings)
+
+![Settings > About Notification settings](shots/034-settings-about-notification-settings.png)  
+Settings > About Notification settings
+
+- Settings > About Notification settings: opened a dialog
+
+![Settings > Plenty Connect](shots/035-settings-plenty-connect.png)  
+Settings > Plenty Connect
+
+- Settings > Plenty Connect: opened a new screen
+
+![Settings > Back up accounts and settings](shots/036-settings-back-up-accounts-and-settings.png)  
+Settings > Back up accounts and settings
+
+- Settings > Back up accounts and settings: opened a new screen
+
+![Settings > Your data](shots/037-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen
+
+![Settings > Import from K-9 Mail or Thunderbird](shots/038-settings-import-from-k-9-mail-or-thunderbird.png)  
+Settings > Import from K-9 Mail or Thunderbird
+
+- Settings > Import from K-9 Mail or Thunderbird: opened a new screen
+
+![Settings > About Import from K-9 Mail or Thunderbird](shots/039-settings-about-import-from-k-9-mail-or-thunderbird.png)  
+Settings > About Import from K-9 Mail or Thunderbird
+
+- Settings > About Import from K-9 Mail or Thunderbird: opened a dialog
+
+![Settings > Scan from Thunderbird on your computer](shots/040-settings-scan-from-thunderbird-on-your-computer.png)  
+Settings > Scan from Thunderbird on your computer
+
+- Settings > Scan from Thunderbird on your computer: opened a new screen
+
+![Settings > About Scan from Thunderbird on your computer](shots/041-settings-about-scan-from-thunderbird-on-your-computer.png)  
+Settings > About Scan from Thunderbird on your computer
+
+- Settings > About Scan from Thunderbird on your computer: opened a dialog
+
+![Settings > Export settings](shots/042-settings-export-settings.png)  
+Settings > Export settings
+
+- Settings > Export settings: opened a new screen
+
+![Settings > About Export settings](shots/043-settings-about-export-settings.png)  
+Settings > About Export settings
+
+- Settings > About Export settings: opened a dialog
+
+![Settings > Privacy and security](shots/044-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Advanced](shots/041-settings-advanced.png)  
+![Settings > Advanced](shots/045-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/042-settings-about.png)  
+![Settings > About](shots/046-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -181,5 +203,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/043-app-drawer.png)  
+![app drawer](shots/047-app-drawer.png)  
 app drawer
