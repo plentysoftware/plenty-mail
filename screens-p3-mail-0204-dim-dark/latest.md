@@ -1,94 +1,94 @@
 # screens-p3-mail-0204-dim-dark: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: p3-mail-0204
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48304650498
-- time: 2026-12-09T13:49:38Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112081905
+- time: 2026-12-13T13:23:54Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/messageview/MessageViewFragment.kt:1029:18 'fun setTargetFragment(p0: Fragment?, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/settings/account/AccountSettingsFragment.kt:120:15 'fun onActivityCreated(p0: Bundle?): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/settings/account/AccountSettingsFragment.kt:496:24 'fun setTargetFragment(p0: Fragment?, p1: Int): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/settings/account/AccountSettingsFragment.kt:497:29 'fun requireFragmentManager(): FragmentManager' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/settings/account/NotificationSoundPreference.kt:43:25 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/ui/settings/general/GeneralSettingsActivity.kt:126:13 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/org/plentysoftware/mail/ui/PlentyMailHome.kt:187:88 Unnecessary non-null assertion (!!) on a non-null receiver of type 'SearchView'.
-
-> Task :legacy:ui:legacy:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-Note: /home/runner/work/plenty-mail/plenty-mail/legacy/ui/legacy/src/main/java/com/fsck/k9/view/MessageHeader.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-
-> Task :legacy:ui:legacy:compressDebugJavaRes FROM-CACHE
-> Task :legacy:ui:legacy:bundleLibCompileToJarDebug
-> Task :legacy:ui:legacy:bundleLibRuntimeToDirDebug
-> Task :feature:widget:message-list:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:message-list:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:message-list:bundleLibCompileToJarDebug
-> Task :feature:widget:shortcut:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:unread:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:shortcut:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:unread:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:shortcut:bundleLibCompileToJarDebug
-> Task :feature:widget:unread:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list-glance:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
-> Task :legacy:common:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:message-list-glance:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:shortcut:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:unread:compressDebugJavaRes FROM-CACHE
-> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
-> Task :feature:widget:message-list-glance:bundleLibRuntimeToDirDebug
-> Task :feature:account:settings:impl:compileDebugKotlin FROM-CACHE
-> Task :feature:account:settings:impl:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:account:settings:impl:compressDebugJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:bundleLibCompileToJarDebug
-> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
-> Task :legacy:common:compileDebugJavaWithJavac FROM-CACHE
-> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
-> Task :legacy:common:bundleLibCompileToJarDebug
-> Task :legacy:common:compressDebugJavaRes FROM-CACHE
-> Task :feature:account:settings:impl:bundleLibRuntimeToDirDebug
-> Task :legacy:common:bundleLibRuntimeToDirDebug
-> Task :feature:migration:qrcode:compileDebugKotlin FROM-CACHE
-> Task :feature:migration:qrcode:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:qrcode:compressDebugJavaRes FROM-CACHE
-> Task :feature:migration:qrcode:bundleLibCompileToJarDebug
-> Task :feature:migration:qrcode:bundleLibRuntimeToDirDebug
-> Task :feature:migration:launcher:thunderbird:compileDebugKotlin FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compressDebugJavaRes FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
-> Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToDirDebug
-
-> Task :app-common:compileDebugKotlin
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:71:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:72:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:247:28 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/MailRestoreActivity.kt:252:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-
-> Task :app-common:compressDebugJavaRes FROM-CACHE
-> Task :app-common:compileDebugJavaWithJavac
-> Task :app-common:bundleLibCompileToJarDebug
-> Task :app-common:bundleLibRuntimeToDirDebug
-> Task :app-thunderbird:compileFossDebugKotlin
-> Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
-> Task :app-thunderbird:compileFossDebugJavaWithJavac
-> Task :app-thunderbird:mergeFossDebugJavaResource
-> Task :app-thunderbird:dexBuilderFossDebug
-> Task :app-thunderbird:mergeProjectDexFossDebug
-> Task :app-thunderbird:mergeLibDexFossDebug
+> Task :feature:account:settings:impl:mergeDebugJniLibFolders
+> Task :feature:account:settings:impl:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:settings:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:settings:impl:copyDebugJniLibsProjectOnly
+> Task :feature:account:settings:api:copyDebugJniLibsProjectOnly
+> Task :feature:account:storage:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:storage:legacy:mergeDebugJniLibFolders
+> Task :feature:account:storage:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:storage:legacy:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:account:storage:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:storage:legacy:copyDebugJniLibsProjectOnly
+> Task :app-thunderbird:dexBuilderFossDebug FROM-CACHE
+> Task :feature:mail:folder:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:account:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:folder:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:account:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:folder:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:account:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:api:mergeAndroidMainJniLibFolders
+> Task :feature:migration:launcher:api:mergeDebugJniLibFolders
+> Task :feature:migration:launcher:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:migration:launcher:api:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:migration:launcher:thunderbird:mergeDebugJniLibFolders
+> Task :app-thunderbird:mergeProjectDexFossDebug FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:api:mergeDebugJniLibFolders
+> Task :feature:navigation:drawer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:dropdown:mergeDebugJniLibFolders
+> Task :feature:migration:launcher:thunderbird:copyDebugJniLibsProjectOnly
+> Task :feature:navigation:drawer:dropdown:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:api:copyDebugJniLibsProjectOnly
+> Task :feature:navigation:drawer:dropdown:copyDebugJniLibsProjectOnly
+> Task :feature:onboarding:migration:api:mergeDebugJniLibFolders
+> Task :feature:onboarding:migration:thunderbird:mergeDebugJniLibFolders
+> Task :feature:onboarding:migration:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:onboarding:migration:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:onboarding:migration:thunderbird:copyDebugJniLibsProjectOnly
+> Task :feature:onboarding:migration:api:copyDebugJniLibsProjectOnly
+> Task :core:ui:legacy:theme2:common:mergeDebugJniLibFolders
+> Task :core:ui:legacy:theme2:common:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugJniLibFolders
+> Task :core:ui:legacy:theme2:common:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:composer:api:mergeDebugJniLibFolders
+> Task :feature:mail:message:composer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:thunderbird:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:composer:internal:mergeDebugJniLibFolders
+> Task :feature:mail:message:composer:api:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:export:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:composer:internal:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:export:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:export:impl-eml:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:export:impl-eml:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:composer:internal:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:export:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:export:impl-eml:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:list:api:mergeDebugJniLibFolders
+> Task :feature:mail:message:reader:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:reader:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:list:internal:mergeDebugJniLibFolders
+> Task :feature:mail:message:list:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:list:internal:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:list:api:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:list:internal:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:reader:impl:mergeAndroidMainJniLibFolders
+> Task :app-thunderbird:writeFossDebugAppMetadata
+> Task :feature:mail:message:reader:impl:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:impl:copyAndroidMainJniLibsProjectOnly
+> Task :app-thunderbird:writeFossDebugSigningConfigVersions
+> Task :app-thunderbird:mergeFossDebugNativeLibs
+> Task :app-thunderbird:stripFossDebugDebugSymbols
+> Task :app-thunderbird:validateSigningFossDebug
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796821123778.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797166611833.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -98,8 +98,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 47s
-2187 actionable tasks: 993 executed, 1194 from cache
+BUILD SUCCESSFUL in 1m 2s
+2187 actionable tasks: 920 executed, 1267 from cache
 Configuration cache entry stored.
 Screen: dim-dark, 1080x2400, text 1x
 
