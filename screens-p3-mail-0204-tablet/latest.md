@@ -1,15 +1,22 @@
 # screens-p3-mail-0204-tablet: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: p3-mail-0204
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48304650498
-- time: 2026-12-09T14:54:20Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112081905
+- time: 2026-12-13T13:54:41Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+- Settings > Interaction > Volume key navigation: changed something on the page
+- Settings > Interaction > After deleting or moving a message: changed something on the page
+- Settings > Interaction > After marking a message as unread: changed something on the page
+- Settings > Interaction > Confirm actions: changed something on the page
+- Settings > Interaction > Swipe actions: changed something on the page
+- Settings > Swipe actions: opened a new screen
+- Settings > Swipe actions > Search: opened a new screen
 - Settings > Swipe actions > Right swipe: opened a dialog
 - Settings > Swipe actions > Left swipe: opened a dialog
 - Settings > Background sync: opened a new screen
@@ -44,10 +51,10 @@
 - Settings > Make it yours > About Theme colour: opened a dialog
 - Settings > Make it yours > Corners, Round: opened a dialog
 - Settings > Make it yours > About Corners: opened a dialog
-- Settings > Make it yours > Spacing, Normal: opened another app (com.android.chrome)
-- Settings > Make it yours > About Spacing: **nothing happened**
-- Settings > Make it yours > Names under the tabs, Always: **nothing happened**
-- Settings > Make it yours > About Names under the tabs: opened a dialog
+- Settings > Make it yours > Spacing, Normal: opened a dialog
+- Settings > Make it yours > About Spacing: opened a dialog
+- Settings > Make it yours > Names under the tabs, Always: opened another app (com.android.chrome)
+- Settings > Make it yours > About Names under the tabs: **nothing happened**
 - Settings > Accessibility: opened a new screen
 - Settings > Accessibility > Bold text: changed something on the page
 - Settings > Accessibility > About Bold text: opened a dialog
@@ -66,20 +73,13 @@
 - Settings > Accessibility > Messages stay longer: changed something on the page
 - Settings > Accessibility > About Messages stay longer: opened a dialog
 - Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Language and region: opened another app (com.android.chrome)
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
+- Settings > Language and region: opened a new screen
+- Settings > Language and region > Language, English: opened a dialog
+- Settings > Language and region > About Language: opened a dialog
+- Settings > Language and region > Region, As the phone: United States: opened a dialog
+- Settings > Language and region > About Region: opened a dialog
+- Settings > Language and region > Format: opened a new screen
+- Settings > Format: opened another app (com.android.chrome)
 - Settings > Privacy and security: opened a new screen
 - Settings > Privacy and security > App lock, Off: opened a dialog
 - Settings > Privacy and security > About App lock: opened a dialog
@@ -120,8 +120,8 @@
 - Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
 - Settings > Accessibility: opened a new screen
-- Settings > Language and region: opened another app (com.android.chrome)
-- Settings > Format: opened a new screen
+- Settings > Language and region: opened a new screen
+- Settings > Format: opened another app (com.android.chrome)
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-2 problems
+1 problems
 ```
