@@ -1,9 +1,9 @@
 # screens-p3-mail-0204: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: p3-mail-0204
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48304650498
-- time: 2026-12-09T14:34:04Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112081905
+- time: 2026-12-13T14:22:22Z
 
 ## Errors
 ```
@@ -73,7 +73,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
