@@ -1,32 +1,30 @@
 # screens: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
-- ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265063
-- time: 2026-12-09T19:14:49Z
+- commit: 0545711bd5c7f9470c8c3f6197397c35ef9ae217
+- ref: dev
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082411
+- time: 2026-12-13T14:04:30Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Notifications > About Notification settings: opened a dialog
-- Settings > Permissions: opened a new screen
-- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Notifications: opened a dialog
-- Settings > Permissions > Contacts, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Contacts: opened a dialog
-- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Camera: opened a dialog
-- Settings > Permissions > Alarms and reminders, Not allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Alarms and reminders: opened a dialog
-- Settings > Permissions > App permissions: opened another app (com.android.settings)
-- Settings > Permissions > About App permissions: opened a dialog
+- Settings > Interaction > Volume key navigation: changed something on the page
+- Settings > Interaction > After deleting or moving a message: changed something on the page
+- Settings > Interaction > After marking a message as unread: changed something on the page
+- Settings > Interaction > Confirm actions: changed something on the page
+- Settings > Interaction > Swipe actions: changed something on the page
+- Settings > Swipe actions: opened a new screen
+- Settings > Swipe actions > Search: opened a new screen
+- Settings > Swipe actions > Right swipe: opened a dialog
+- Settings > Swipe actions > Left swipe: opened a dialog
+- Settings > Background sync: opened a new screen
+- Settings > Background sync > Search: opened a new screen
 - Settings > Make it yours: opened a new screen
-- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
+- Settings > Make it yours > Light or dark, Follow phone: opened a new screen
 - Settings > Make it yours > About Light or dark: opened a dialog
-- Settings > Make it yours > Style, Plenty: opened a dialog
+- Settings > Make it yours > Style, Plenty: opened a new screen
 - Settings > Make it yours > About Style: opened a dialog
 - Settings > Make it yours > True black in dark mode: changed something on the page
 - Settings > Make it yours > About True black in dark mode: opened a dialog
@@ -36,11 +34,11 @@
 - Settings > Make it yours > About Accent colour: opened a dialog
 - Settings > Make it yours > Theme colour, Blue #0B6E99: opened a dialog
 - Settings > Make it yours > About Theme colour: opened a dialog
-- Settings > Make it yours > Corners, Round: opened a dialog
+- Settings > Make it yours > Corners, Round: opened a new screen
 - Settings > Make it yours > About Corners: opened a dialog
-- Settings > Make it yours > Spacing, Normal: opened a dialog
+- Settings > Make it yours > Spacing, Normal: opened a new screen
 - Settings > Make it yours > About Spacing: opened a dialog
-- Settings > Make it yours > Names under the tabs, Always: opened a dialog
+- Settings > Make it yours > Names under the tabs, Always: opened a new screen
 - Settings > Make it yours > About Names under the tabs: opened a dialog
 - Settings > Accessibility: opened a new screen
 - Settings > Accessibility > Bold text: changed something on the page
@@ -61,67 +59,69 @@
 - Settings > Accessibility > About Messages stay longer: opened a dialog
 - Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
 - Settings > Language and region: opened a new screen
-- Settings > Language and region > Language, English: opened a dialog
+- Settings > Language and region > Language, English: opened a new screen
 - Settings > Language and region > About Language: opened a dialog
-- Settings > Language and region > Region, As the phone: United States: opened a dialog
-- Settings > Language and region > About Region: opened a dialog
-- Settings > Language and region > Format: opened a new screen
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
-- Settings > Privacy and security: opened a new screen
-- Settings > Privacy and security > App lock, Off: opened a dialog
-- Settings > Privacy and security > About App lock: opened a dialog
-- Settings > Privacy and security > Hide from screenshots: changed something on the page
-- Settings > Privacy and security > About Hide from screenshots: opened a dialog
-- Settings > Privacy and security > Mail privacy: opened a new screen
-- Settings > Privacy and security > End-to-end encryption: opened a new screen
-- Settings > Advanced: opened a new screen
-- Settings > Advanced > Logs and debugging: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen
-- Settings > About > Thunderbird's own About page: opened a new screen
-- Settings > About > About Thunderbird's own About page: opened a dialog
-- Settings > About > Version, 0.20.4 (9): changed something on the page
-- Settings > About > About Version: opened a dialog
-- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
-- Settings > About > Privacy: opened another app (com.android.chrome)
-- Settings > About > About Privacy: opened a dialog
-- Settings > About > What's new: opened another app (com.android.chrome)
-- Settings > About > Fossify: opened another app (com.android.chrome)
-- Settings > About > About Fossify: opened a dialog
-- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
-- Settings > About > K-9 Mail: opened another app (com.android.chrome)
+- Settings > Language and region > Date format, As the phone: 12/13/2026: opened a new screen
+- Settings > Language and region > About Date format: opened a dialog
+- Settings > Language and region > Time format, As the phone: 12-hour: opened a new screen
+- Settings > Language and region > About Time format: opened a dialog
+- Settings > Language and region > First day of the week, As the phone: Sunday: opened a new screen
+- Settings > Language and region > About First day of the week: opened a dialog
+- Settings > Mail notifications: opened a new screen
+- Settings > Mail notifications > Search: changed something on the page
+- Settings > Mail notifications > Quiet Time: changed something on the page
+- Settings > Mail notifications > Disable notifications: changed something on the page
+- Settings > Mail notifications > Quiet Time starts: changed something on the page
+- Settings > Mail notifications > Quiet Time ends: changed something on the page
+- Settings > Mail notifications > Lock Screen Notifications: changed something on the page
+- Settings > Mail notifications > Notification actions: changed something on the page
+- Settings > Mail notifications > Show contact pictures in notifications: changed something on the page
+- Settings > Notification settings: opened another app (com.android.settings)
+- Settings > About Notification settings: opened a dialog
+- Settings > Plenty Connect: opened a new screen
+- Settings > Plenty Connect > Back up accounts and settings: opened a new screen
+- Settings > Plenty Connect > Scan the QR code: opened a dialog
+- Settings > Plenty Connect > About Scan the QR code: opened a dialog
+- Settings > Plenty Connect > Paste a join link: opened a dialog
+- Settings > Back up accounts and settings: opened a new screen
+- Settings > Back up accounts and settings > Plenty Connect: opened a new screen
+- Settings > Back up accounts and settings > Restore from a backup: opened a new screen
+- Settings > Back up accounts and settings > About Restore from a backup: opened a dialog
+- Settings > Your data: opened a new screen
+- Settings > Your data > Export everything: **crashed**
+- Settings > Import from K-9 Mail or Thunderbird: opened a new screen
+- Settings > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
+- Settings > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
+- Settings > Import from K-9 Mail or Thunderbird > Import from app: **nothing happened**
+- Settings > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
+- Settings > About Import from K-9 Mail or Thunderbird: opened a dialog
+- Settings > Scan from Thunderbird on your computer: opened a new screen
+- Settings > Scan from Thunderbird on your computer > OK: **crashed**
 
 ## dark (true black)
 
 - test data from tools/screens_seed.sh: added
 - dark (true black): tab Accounts, tab 3 of 4: opened demo@example.com, demo@example.com, 7 unread
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Backups: opened a new screen
-- Settings > Accounts: opened a new screen
+- Settings > Accounts, 1 account: opened a new screen
 - Settings > Display: opened a new screen
 - Settings > Interaction: opened a new screen
 - Settings > Swipe actions: opened a new screen
 - Settings > Background sync: opened a new screen
-- Settings > Notifications: opened a new screen
-- Settings > Permissions: opened a new screen
 - Settings > Make it yours: opened a new screen
 - Settings > Accessibility: opened a new screen
 - Settings > Language and region: opened a new screen
-- Settings > Format: opened a new screen
+- Settings > Mail notifications: opened a new screen
+- Settings > Notification settings: opened another app (com.android.settings)
+- Settings > About Notification settings: opened a dialog
+- Settings > Plenty Connect: opened a new screen
+- Settings > Back up accounts and settings: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Import from K-9 Mail or Thunderbird: opened a new screen
+- Settings > About Import from K-9 Mail or Thunderbird: opened a dialog
+- Settings > Scan from Thunderbird on your computer: opened a new screen
+- Settings > About Scan from Thunderbird on your computer: opened a dialog
+- Settings > Export settings: opened a new screen
+- Settings > About Export settings: opened a dialog
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
@@ -129,5 +129,5 @@
 
 ## The icon on the home screen
 
-0 problems
+4 problems
 ```
