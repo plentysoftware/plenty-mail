@@ -1,9 +1,9 @@
 # screens-p3-mail-0203-large-text: success
 
-- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
+- commit: 9a2dd25c0023f26016d158ef5f5ef40b9eb7940d
 - ref: p3-mail-0203
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47994276840
-- time: 2026-12-08T07:16:40Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082112
+- time: 2026-12-13T14:35:57Z
 
 ## Errors
 ```
@@ -73,7 +73,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/08/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -95,7 +95,7 @@
 - Settings > About > Version, 0.20.3-SNAPSHOT (8): changed something on the page
 - Settings > About > About Version: opened a dialog
 - Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
-- Settings > About > What's new: opened another app (com.android.chrome)
+- Settings > About > What's new: opened a web page in the browser
 - Settings > About > Fossify: opened another app (com.android.chrome)
 - Settings > About > About Fossify: opened a dialog
 - Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
