@@ -1,9 +1,9 @@
 # screens-tablet: success
 
-- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
+- commit: 8f8cc1ee9369b9ce2f9fc602587b8eab93df45ee
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
-- time: 2026-12-13T14:43:11Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49175975285
+- time: 2026-12-13T23:55:08Z
 
 ## Errors
 ```
