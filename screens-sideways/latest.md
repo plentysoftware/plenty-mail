@@ -1,28 +1,15 @@
 # screens-sideways: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265063
-- time: 2026-12-09T19:48:36Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
+- time: 2026-12-13T14:15:06Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Interaction: opened a new screen
-- Settings > Interaction > Search: changed something on the page
-- Settings > Interaction > Volume key navigation: changed something on the page
-- Settings > Interaction > After deleting or moving a message: changed something on the page
-- Settings > Interaction > After marking a message as unread: changed something on the page
-- Settings > Interaction > Confirm actions: changed something on the page
-- Settings > Swipe actions: opened a new screen
-- Settings > Swipe actions > Search: opened a new screen
-- Settings > Swipe actions > Right swipe: opened a dialog
-- Settings > Swipe actions > Left swipe: opened a dialog
-- Settings > Background sync: opened a new screen
-- Settings > Background sync > Search: opened a new screen
-- Settings > Notifications: opened a new screen
 - Settings > Notifications > Mail notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -87,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -103,6 +90,19 @@
 - Settings > Advanced: opened a new screen
 - Settings > Advanced > Logs and debugging: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen
+- Settings > About > Thunderbird's own About page: opened a new screen
+- Settings > About > About Thunderbird's own About page: opened a dialog
+- Settings > About > Version, 0.20.4 (9): changed something on the page
+- Settings > About > About Version: opened a dialog
+- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
+- Settings > About > Privacy: opened another app (com.android.chrome)
+- Settings > About > About Privacy: opened a dialog
+- Settings > About > What's new: opened another app (com.android.chrome)
+- Settings > About > Fossify: opened a web page in the browser
+- Settings > About > About Fossify: opened a dialog
+- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
+- Settings > About > K-9 Mail: opened another app (com.android.chrome)
 
 ## dark (true black)
 
