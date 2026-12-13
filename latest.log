@@ -1,148 +1,148 @@
-result=success branch=p3-mail-0204 commit=5b79ce09 key=true password=true alias=true
+result=success branch=p3-mail commit=1e98984f key=true password=true alias=true
 
-BUILD SUCCESSFUL in 49s
-BUILD SUCCESSFUL in 43s
-BUILD SUCCESSFUL in 56s
+BUILD SUCCESSFUL in 3m 9s
+BUILD SUCCESSFUL in 1m 7s
+BUILD SUCCESSFUL in 5m 22s
 
 ---- last 120 lines ----
-> Task :feature:telemetry:noop:writeJvmLintModelMetadata
-> Task :feature:telemetry:api:lintVitalAnalyzeJvmMain FROM-CACHE
-> Task :feature:telemetry:noop:lintVitalAnalyzeJvmMain FROM-CACHE
-> Task :feature:thundermail:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:settings:import:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:thundermail:internal:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:widget:message-list-glance:writeReleaseLintModelMetadata
-> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:widget:shortcut:writeReleaseLintModelMetadata
-> Task :feature:widget:message-list:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:widget:shortcut:lintVitalAnalyzeRelease FROM-CACHE
-> Task :legacy:ui:folder:lintVitalAnalyzeRelease FROM-CACHE
-> Task :legacy:ui:base:lintVitalAnalyzeRelease FROM-CACHE
-> Task :plugins:openpgp-api-lib:openpgp-api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:animation:manager:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:compose:common:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:widget:unread:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:legacy:designsystem:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:setting:impl-dialog:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:setting:component:lintVitalAnalyzeRelease FROM-CACHE
-> Task :legacy:ui:legacy:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:theme:manager:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:avatar:impl:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:server:certificate:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:server:validation:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:server:settings:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:settings:impl:writeReleaseLintModelMetadata
-> Task :feature:account:settings:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:migration:launcher:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:storage:legacy:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:account:settings:impl:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:writeReleaseLintModelMetadata
-> Task :feature:navigation:drawer:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:navigation:drawer:dropdown:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:onboarding:migration:thunderbird:writeReleaseLintModelMetadata
-> Task :feature:onboarding:migration:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:onboarding:migration:thunderbird:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:legacy:theme2:common:lintVitalAnalyzeRelease FROM-CACHE
-> Task :core:ui:legacy:theme2:thunderbird:writeReleaseLintModelMetadata
-> Task :core:ui:legacy:theme2:thunderbird:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:mail:message:composer:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:mail:message:composer:internal:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:mail:message:list:internal:writeReleaseLintModelMetadata
-> Task :feature:mail:message:list:api:lintVitalAnalyzeRelease FROM-CACHE
-> Task :feature:mail:message:list:internal:lintVitalAnalyzeRelease FROM-CACHE
-> Task :backend:api:generateLintVitalJvmMainLintModel
-> Task :backend:imap:generateLintVitalJvmMainLintModel
-> Task :backend:pop3:generateLintVitalJvmMainLintModel
-> Task :feature:debug-settings:generateReleaseLintVitalModel
-> Task :feature:launcher:generateReleaseLintVitalModel
+> Task :feature:migration:qrcode:mergeReleaseGeneratedProguardFiles
+> Task :feature:migration:launcher:thunderbird:compileReleaseKotlin FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:compileReleaseJavaWithJavac NO-SOURCE
+> Task :feature:migration:launcher:thunderbird:mergeReleaseGeneratedProguardFiles
+> Task :feature:migration:qrcode:exportReleaseConsumerProguardFiles
+> Task :feature:migration:launcher:thunderbird:exportReleaseConsumerProguardFiles
+> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarRelease
+> Task :feature:migration:qrcode:bundleLibRuntimeToJarRelease
+> Task :feature:widget:message-list-glance:bundleLibRuntimeToJarRelease
+> Task :feature:widget:shortcut:bundleLibRuntimeToJarRelease
+> Task :feature:widget:unread:bundleLibRuntimeToJarRelease
+> Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToJarRelease
+> Task :legacy:common:compressReleaseJavaRes FROM-CACHE
+> Task :feature:migration:qrcode:compressReleaseJavaRes FROM-CACHE
+> Task :feature:widget:message-list:compressReleaseJavaRes FROM-CACHE
+> Task :feature:widget:message-list-glance:compressReleaseJavaRes FROM-CACHE
+> Task :feature:account:settings:impl:bundleLibRuntimeToJarRelease
+> Task :feature:widget:shortcut:compressReleaseJavaRes FROM-CACHE
+> Task :feature:widget:unread:compressReleaseJavaRes FROM-CACHE
+> Task :feature:account:settings:impl:compressReleaseJavaRes FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:compressReleaseJavaRes FROM-CACHE
+> Task :legacy:common:createFullJarRelease
+> Task :feature:widget:message-list:createFullJarRelease
+> Task :feature:widget:unread:createFullJarRelease
+> Task :feature:widget:message-list:generateReleaseLintModel
+> Task :legacy:common:extractReleaseAnnotations FROM-CACHE
+> Task :legacy:common:mergeReleaseConsumerProguardFiles
+> Task :feature:widget:unread:generateReleaseLintModel
+> Task :legacy:common:generateReleaseLintModel
+> Task :feature:widget:message-list:extractReleaseAnnotations FROM-CACHE
+> Task :feature:widget:message-list:mergeReleaseConsumerProguardFiles
+> Task :feature:widget:message-list:mergeReleaseJavaResource
+> Task :legacy:common:mergeReleaseJavaResource
+> Task :feature:widget:message-list:syncReleaseLibJars FROM-CACHE
+> Task :legacy:common:syncReleaseLibJars FROM-CACHE
+> Task :legacy:common:bundleReleaseLocalLintAar
+> Task :feature:widget:message-list:bundleReleaseLocalLintAar
+> Task :feature:widget:unread:extractReleaseAnnotations FROM-CACHE
+> Task :feature:widget:unread:mergeReleaseConsumerProguardFiles
+> Task :legacy:ui:legacy:mergeReleaseJavaResource
+> Task :feature:widget:unread:mergeReleaseJavaResource
+> Task :feature:widget:unread:syncReleaseLibJars FROM-CACHE
+> Task :legacy:ui:legacy:syncReleaseLibJars FROM-CACHE
+> Task :feature:widget:unread:bundleReleaseLocalLintAar
+> Task :feature:migration:qrcode:createFullJarRelease
+> Task :feature:migration:qrcode:generateReleaseLintModel
+> Task :feature:widget:message-list-glance:createFullJarRelease
+> Task :legacy:ui:legacy:bundleReleaseLocalLintAar
+> Task :feature:widget:shortcut:createFullJarRelease
+> Task :feature:widget:message-list-glance:generateReleaseLintModel
+> Task :feature:account:settings:impl:createFullJarRelease
+> Task :feature:account:settings:impl:generateReleaseLintModel
+> Task :feature:migration:launcher:thunderbird:createFullJarRelease
+> Task :feature:widget:shortcut:generateReleaseLintModel
+> Task :app-common:extractReleaseAnnotations
+> Task :feature:account:settings:impl:extractReleaseAnnotations FROM-CACHE
+> Task :feature:account:settings:impl:mergeReleaseConsumerProguardFiles
+> Task :feature:migration:launcher:thunderbird:generateReleaseLintModel
+> Task :feature:migration:launcher:thunderbird:extractReleaseAnnotations FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:mergeReleaseConsumerProguardFiles
+> Task :feature:account:settings:impl:mergeReleaseJavaResource
+> Task :feature:migration:launcher:thunderbird:mergeReleaseJavaResource
+> Task :feature:migration:launcher:thunderbird:syncReleaseLibJars FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:bundleReleaseLocalLintAar
+> Task :feature:account:settings:impl:syncReleaseLibJars FROM-CACHE
+> Task :feature:migration:qrcode:extractReleaseAnnotations FROM-CACHE
+> Task :feature:migration:qrcode:mergeReleaseConsumerProguardFiles
+> Task :feature:account:settings:impl:bundleReleaseLocalLintAar
+> Task :feature:widget:message-list-glance:extractReleaseAnnotations FROM-CACHE
+> Task :feature:widget:message-list-glance:mergeReleaseConsumerProguardFiles
+> Task :feature:widget:message-list-glance:mergeReleaseJavaResource
+> Task :feature:migration:qrcode:mergeReleaseJavaResource
+> Task :feature:migration:qrcode:syncReleaseLibJars FROM-CACHE
+> Task :feature:widget:message-list-glance:syncReleaseLibJars FROM-CACHE
+> Task :feature:widget:message-list-glance:bundleReleaseLocalLintAar
+> Task :feature:migration:qrcode:bundleReleaseLocalLintAar
+> Task :feature:widget:shortcut:extractReleaseAnnotations FROM-CACHE
+> Task :feature:widget:shortcut:mergeReleaseConsumerProguardFiles
+> Task :feature:widget:shortcut:mergeReleaseJavaResource
+> Task :feature:widget:shortcut:syncReleaseLibJars FROM-CACHE
+> Task :feature:widget:shortcut:bundleReleaseLocalLintAar
+> Task :legacy:common:lintVitalAnalyzeRelease
+> Task :feature:migration:qrcode:lintVitalAnalyzeRelease
+> Task :feature:widget:message-list:lintVitalAnalyzeRelease
+> Task :feature:widget:message-list-glance:lintVitalAnalyzeRelease
+> Task :feature:widget:shortcut:lintVitalAnalyzeRelease
+> Task :feature:widget:unread:lintVitalAnalyzeRelease
+
+> Task :app-common:compileReleaseKotlin
+
+> Task :app-common:compileReleaseJavaWithJavac
+> Task :app-common:mergeReleaseGeneratedProguardFiles
+> Task :app-common:exportReleaseConsumerProguardFiles
+> Task :app-common:bundleLibCompileToJarRelease
+> Task :app-common:bundleLibRuntimeToJarRelease
+> Task :feature:account:settings:impl:lintVitalAnalyzeRelease
+> Task :app-common:compressReleaseJavaRes FROM-CACHE
+> Task :app-common:generateReleaseLintVitalModel
+> Task :app-thunderbird:compileFossReleaseKotlin
+> Task :app-thunderbird:compileFossReleaseJavaWithJavac
+> Task :app-thunderbird:expandFossReleaseArtProfileWildcards
+> Task :app-thunderbird:mergeFossReleaseGeneratedProguardFiles
+> Task :app-thunderbird:compressFossReleaseJavaRes FROM-CACHE
+> Task :app-common:lintVitalAnalyzeRelease
+> Task :app-thunderbird:mergeFossReleaseJavaResource
+> Task :app-thunderbird:produceFossReleaseComposeMapping
+> Task :app-thunderbird:reportFossReleaseComposeMappingErrors
+> Task :app-common:createFullJarRelease
+> Task :app-common:generateReleaseLintModel
+> Task :app-thunderbird:generateFossReleaseLintVitalReportModel
+> Task :app-common:mergeReleaseConsumerProguardFiles
+> Task :app-common:mergeReleaseJavaResource
+> Task :app-common:syncReleaseLibJars
+> Task :app-common:bundleReleaseLocalLintAar
+> Task :feature:migration:launcher:thunderbird:lintVitalAnalyzeRelease
 > Task :legacy:common:generateReleaseLintVitalModel
-> Task :legacy:core:generateReleaseLintVitalModel
-> Task :legacy:crypto-openpgp:generateReleaseLintVitalModel
-> Task :app-thunderbird:lintVitalAnalyzeFossRelease FROM-CACHE
-> Task :legacy:di:generateReleaseLintVitalModel
-> Task :legacy:mailstore:generateReleaseLintVitalModel
-> Task :legacy:message:generateReleaseLintVitalModel
-> Task :legacy:storage:generateReleaseLintVitalModel
-> Task :library:html-cleaner:generateLintVitalJvmMainLintModel
-> Task :mail:common:generateLintVitalJvmMainLintModel
-> Task :library:token-auto-complete:generateReleaseLintVitalModel
-> Task :ui-utils:linear-layout-manager:generateReleaseLintVitalModel
-> Task :ui-utils:item-touch-helper:generateReleaseLintVitalModel
-> Task :ui-utils:toolbar-bottom-sheet:generateReleaseLintVitalModel
-> Task :core:android:common:generateReleaseLintVitalModel
-> Task :core:android:account:generateReleaseLintVitalModel
-> Task :core:android:contact:generateReleaseLintVitalModel
-> Task :core:android:permissions:generateReleaseLintVitalModel
-> Task :core:android:network:generateReleaseLintVitalModel
-> Task :core:android:webkit:generateReleaseLintVitalModel
-> Task :core:mail:mailserver:generateLintVitalJvmMainLintModel
-> Task :core:ui:account:generateReleaseLintVitalModel
-> Task :feature:account:common:generateReleaseLintVitalModel
-> Task :feature:account:edit:generateReleaseLintVitalModel
-> Task :feature:autodiscovery:api:generateLintVitalJvmMainLintModel
-> Task :feature:autodiscovery:autoconfig:generateLintVitalJvmMainLintModel
-> Task :feature:account:oauth:generateReleaseLintVitalModel
-> Task :feature:autodiscovery:service:generateLintVitalJvmMainLintModel
-> Task :feature:autodiscovery:demo:generateLintVitalJvmMainLintModel
-> Task :feature:account:setup:generateReleaseLintVitalModel
-> Task :feature:changelog:internal:generateReleaseLintVitalModel
-> Task :feature:migration:provider:generateReleaseLintVitalModel
-> Task :feature:onboarding:main:generateReleaseLintVitalModel
 > Task :feature:migration:qrcode:generateReleaseLintVitalModel
-> Task :feature:onboarding:permissions:generateReleaseLintVitalModel
-> Task :feature:telemetry:api:generateLintVitalJvmMainLintModel
-> Task :feature:onboarding:welcome:generateReleaseLintVitalModel
-> Task :feature:telemetry:noop:generateLintVitalJvmMainLintModel
-> Task :feature:thundermail:internal:generateReleaseLintVitalModel
-> Task :feature:thundermail:api:generateReleaseLintVitalModel
-> Task :feature:settings:import:generateReleaseLintVitalModel
-> Task :feature:widget:message-list-glance:generateReleaseLintVitalModel
 > Task :feature:widget:message-list:generateReleaseLintVitalModel
+> Task :feature:widget:message-list-glance:generateReleaseLintVitalModel
 > Task :feature:widget:shortcut:generateReleaseLintVitalModel
-> Task :legacy:ui:base:generateReleaseLintVitalModel
 > Task :feature:widget:unread:generateReleaseLintVitalModel
-> Task :legacy:ui:folder:generateReleaseLintVitalModel
-> Task :mail:protocols:pop3:generateLintVitalJvmMainLintModel
-> Task :mail:protocols:smtp:generateLintVitalJvmMainLintModel
-> Task :mail:protocols:imap:generateLintVitalJvmMainLintModel
-> Task :plugins:openpgp-api-lib:openpgp-api:generateReleaseLintVitalModel
-> Task :core:ui:animation:manager:generateReleaseLintVitalModel
-> Task :core:ui:compose:common:generateReleaseLintVitalModel
-> Task :core:ui:legacy:designsystem:generateReleaseLintVitalModel
 > Task :legacy:ui:legacy:generateReleaseLintVitalModel
-> Task :core:ui:setting:component:generateReleaseLintVitalModel
-> Task :feature:account:avatar:impl:generateReleaseLintVitalModel
-> Task :core:ui:setting:impl-dialog:generateReleaseLintVitalModel
-> Task :core:ui:theme:manager:generateReleaseLintVitalModel
-> Task :feature:account:server:certificate:generateReleaseLintVitalModel
-> Task :feature:account:server:settings:generateReleaseLintVitalModel
-> Task :feature:account:server:validation:generateReleaseLintVitalModel
-> Task :feature:account:settings:api:generateReleaseLintVitalModel
-> Task :feature:account:storage:legacy:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:api:generateReleaseLintVitalModel
-> Task :feature:navigation:drawer:api:generateReleaseLintVitalModel
-> Task :feature:migration:launcher:thunderbird:generateReleaseLintVitalModel
 > Task :feature:account:settings:impl:generateReleaseLintVitalModel
-> Task :feature:onboarding:migration:api:generateReleaseLintVitalModel
-> Task :feature:navigation:drawer:dropdown:generateReleaseLintVitalModel
-> Task :core:ui:legacy:theme2:common:generateReleaseLintVitalModel
-> Task :core:ui:legacy:theme2:thunderbird:generateReleaseLintVitalModel
-> Task :feature:onboarding:migration:thunderbird:generateReleaseLintVitalModel
-> Task :feature:mail:message:composer:api:generateReleaseLintVitalModel
-> Task :feature:mail:message:composer:internal:generateReleaseLintVitalModel
-> Task :feature:mail:message:list:internal:generateReleaseLintVitalModel
-> Task :feature:mail:message:list:api:generateReleaseLintVitalModel
-> Task :app-thunderbird:writeFossReleaseAppMetadata
-> Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease FROM-CACHE
-> Task :app-thunderbird:writeFossReleaseSigningConfigVersions
-> Task :app-thunderbird:optimizeFossReleaseResources FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:generateReleaseLintVitalModel
+> Task :legacy:ui:legacy:lintVitalAnalyzeRelease
+> Task :app-thunderbird:lintVitalAnalyzeFossRelease
 > Task :app-thunderbird:lintVitalReportFossRelease
 > Task :app-thunderbird:lintVitalFossRelease
+> Task :app-thunderbird:minifyFossReleaseWithR8
+> Task :app-thunderbird:convertShrunkResourcesToBinaryFossRelease
+> Task :app-thunderbird:optimizeFossReleaseResources
+> Task :app-thunderbird:l8DexDesugarLibFossRelease
+> Task :app-thunderbird:mergeFossReleaseComposeMapping
+> Task :app-thunderbird:compileFossReleaseArtProfile
 > Task :app-thunderbird:packageFossRelease
 > Task :app-thunderbird:assembleFossRelease
 > Task :app-thunderbird:createFossReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797167076192.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797166911125.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -152,6 +152,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 56s
-3465 actionable tasks: 1732 executed, 875 from cache, 858 up-to-date
+BUILD SUCCESSFUL in 5m 22s
+3465 actionable tasks: 1791 executed, 816 from cache, 858 up-to-date
 Configuration cache entry stored.
