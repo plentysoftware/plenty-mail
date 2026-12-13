@@ -1,20 +1,15 @@
 # screens-p3-mail-small-phone: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 1e98984fbe2d62161296326f978757e5018f61cf
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47748823784
-- time: 2026-12-07T05:58:58Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082406
+- time: 2026-12-13T15:28:32Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Swipe actions > Left swipe: opened a dialog
-- Settings > Background sync: opened a new screen
-- Settings > Background sync > Search: opened a new screen
-- Settings > Background sync > Background sync: opened a dialog
-- Settings > Notifications: opened a new screen
 - Settings > Notifications > Mail notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
 - Settings > Notifications > About Notification settings: opened a dialog
@@ -79,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -100,7 +95,12 @@
 - Settings > About > About Thunderbird's own About page: opened a dialog
 - Settings > About > Version, 0.20.1-SNAPSHOT (7): changed something on the page
 - Settings > About > About Version: opened a dialog
-- Settings > About > Made by, Plenty Software: changed something on the page
+- Settings > About > Made by, Plenty Software: opened another app (com.android.chrome)
+- Settings > About > What's new: opened another app (com.android.chrome)
+- Settings > About > Fossify: opened another app (com.android.chrome)
+- Settings > About > About Fossify: opened a dialog
+- Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
+- Settings > About > K-9 Mail: opened another app (com.android.chrome)
 
 ## dark (true black)
 
