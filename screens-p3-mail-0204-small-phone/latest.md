@@ -1,9 +1,9 @@
 # screens-p3-mail-0204-small-phone: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: p3-mail-0204
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48304650498
-- time: 2026-12-09T14:52:57Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112081905
+- time: 2026-12-13T13:58:12Z
 
 ## Errors
 ```
@@ -72,7 +72,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -87,7 +87,7 @@
 - Settings > Privacy and security > End-to-end encryption: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Advanced > Logs and debugging: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened a web page in the browser
 - Settings > About: opened a new screen
 - Settings > About > Thunderbird's own About page: opened a new screen
 - Settings > About > About Thunderbird's own About page: opened a dialog
@@ -97,7 +97,7 @@
 - Settings > About > Privacy: opened another app (com.android.chrome)
 - Settings > About > About Privacy: opened a dialog
 - Settings > About > What's new: opened another app (com.android.chrome)
-- Settings > About > Fossify: opened a web page in the browser
+- Settings > About > Fossify: opened another app (com.android.chrome)
 - Settings > About > About Fossify: opened a dialog
 - Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
 - Settings > About > K-9 Mail: opened another app (com.android.chrome)
@@ -124,7 +124,7 @@
 - Settings > Format: opened a new screen
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened a web page in the browser
 - Settings > About: opened a new screen
 
 ## The icon on the home screen
