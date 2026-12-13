@@ -3,7 +3,7 @@
 ## Problems
 
 None found.
-Screen: dim-dark, 1080x2400
+Screen: dim-dark, 1080x2400, text 1x
 
 
 ## dark (not true black)
@@ -88,94 +88,94 @@ dark (not true black): settings
 ![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
-- Settings > Plenty Connect: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen
 
 ![Settings > Other ways to sync](shots/026-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
-- Settings > Other ways to sync: opened a new screen or dialog
+- Settings > Other ways to sync: opened a new screen
 
 ![Settings > Your data](shots/027-settings-your-data.png)  
 Settings > Your data
 
-- Settings > Your data: opened a new screen or dialog
+- Settings > Your data: opened a new screen
 
 ![Settings > Backups](shots/028-settings-backups.png)  
 Settings > Backups
 
-- Settings > Backups: opened a new screen or dialog
+- Settings > Backups: opened a new screen
 
 ![Settings > Accounts](shots/029-settings-accounts.png)  
 Settings > Accounts
 
-- Settings > Accounts: opened a new screen or dialog
+- Settings > Accounts: opened a new screen
 
 ![Settings > Display](shots/030-settings-display.png)  
 Settings > Display
 
-- Settings > Display: opened a new screen or dialog
+- Settings > Display: opened a new screen
 
 ![Settings > Interaction](shots/031-settings-interaction.png)  
 Settings > Interaction
 
-- Settings > Interaction: opened a new screen or dialog
+- Settings > Interaction: opened a new screen
 
 ![Settings > Swipe actions](shots/032-settings-swipe-actions.png)  
 Settings > Swipe actions
 
-- Settings > Swipe actions: opened a new screen or dialog
+- Settings > Swipe actions: opened a new screen
 
 ![Settings > Background sync](shots/033-settings-background-sync.png)  
 Settings > Background sync
 
-- Settings > Background sync: opened a new screen or dialog
+- Settings > Background sync: opened a new screen
 
 ![Settings > Notifications](shots/034-settings-notifications.png)  
 Settings > Notifications
 
-- Settings > Notifications: opened a new screen or dialog
+- Settings > Notifications: opened a new screen
 
 ![Settings > Permissions](shots/035-settings-permissions.png)  
 Settings > Permissions
 
-- Settings > Permissions: opened a new screen or dialog
+- Settings > Permissions: opened a new screen
 
 ![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
 Settings > Make it yours
 
-- Settings > Make it yours: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen
 
 ![Settings > Accessibility](shots/037-settings-accessibility.png)  
 Settings > Accessibility
 
-- Settings > Accessibility: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen
 
 ![Settings > Language and region](shots/038-settings-language-and-region.png)  
 Settings > Language and region
 
-- Settings > Language and region: opened a new screen or dialog
+- Settings > Language and region: opened a new screen
 
 ![Settings > Format](shots/039-settings-format.png)  
 Settings > Format
 
-- Settings > Format: opened a new screen or dialog
+- Settings > Format: opened a new screen
 
 ![Settings > Privacy and security](shots/040-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
-- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen
 
 ![Settings > Advanced](shots/041-settings-advanced.png)  
 Settings > Advanced
 
-- Settings > Advanced: opened a new screen or dialog
+- Settings > Advanced: opened a new screen
 
 - Settings > Help: opened another app (com.android.chrome)
 
 ![Settings > About](shots/042-settings-about.png)  
 Settings > About
 
-- Settings > About: opened a new screen or dialog
+- Settings > About: opened a new screen
 
 
 ## The icon on the home screen
