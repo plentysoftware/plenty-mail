@@ -1,9 +1,9 @@
 # screens-p3-mail-0203-dim-dark: success
 
-- commit: 612400f1aa9d67b229015e8a5768ec328df2a1a4
+- commit: 9a2dd25c0023f26016d158ef5f5ef40b9eb7940d
 - ref: p3-mail-0203
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47994276840
-- time: 2026-12-08T05:50:48Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082112
+- time: 2026-12-13T13:54:42Z
 
 ## Errors
 ```
@@ -26,34 +26,36 @@ Note: Recompile with -Xlint:unchecked for details.
 
 > Task :legacy:ui:legacy:compressDebugJavaRes FROM-CACHE
 > Task :legacy:ui:legacy:bundleLibCompileToJarDebug
+> Task :legacy:ui:legacy:bundleLibRuntimeToDirDebug
 > Task :feature:widget:message-list:compileDebugKotlin FROM-CACHE
 > Task :feature:widget:message-list:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:message-list:bundleLibCompileToJarDebug
-> Task :legacy:ui:legacy:bundleLibRuntimeToDirDebug
-> Task :feature:widget:shortcut:compileDebugKotlin FROM-CACHE
-> Task :feature:widget:shortcut:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:unread:compileDebugKotlin FROM-CACHE
 > Task :feature:widget:unread:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:shortcut:bundleLibCompileToJarDebug
 > Task :feature:widget:unread:bundleLibCompileToJarDebug
-> Task :legacy:common:compileDebugKotlin FROM-CACHE
+> Task :feature:widget:shortcut:compileDebugKotlin FROM-CACHE
+> Task :feature:widget:shortcut:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:widget:shortcut:bundleLibCompileToJarDebug
 > Task :feature:widget:message-list-glance:compileDebugKotlin FROM-CACHE
 > Task :feature:widget:message-list-glance:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:widget:message-list-glance:bundleLibCompileToJarDebug
 > Task :feature:widget:message-list:compressDebugJavaRes FROM-CACHE
 > Task :feature:widget:message-list-glance:compressDebugJavaRes FROM-CACHE
 > Task :feature:widget:shortcut:compressDebugJavaRes FROM-CACHE
+> Task :feature:widget:unread:compressDebugJavaRes FROM-CACHE
+> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
+> Task :legacy:common:compileDebugKotlin FROM-CACHE
+> Task :feature:widget:message-list-glance:bundleLibRuntimeToDirDebug
+> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
+> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
 > Task :feature:account:settings:impl:compileDebugKotlin FROM-CACHE
 > Task :feature:account:settings:impl:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:widget:unread:compressDebugJavaRes FROM-CACHE
 > Task :feature:account:settings:impl:compressDebugJavaRes FROM-CACHE
 > Task :feature:account:settings:impl:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list:bundleLibRuntimeToDirDebug
 > Task :legacy:common:compileDebugJavaWithJavac FROM-CACHE
-> Task :legacy:common:bundleLibCompileToJarDebug
-> Task :feature:widget:message-list-glance:bundleLibRuntimeToDirDebug
 > Task :feature:account:settings:impl:bundleLibRuntimeToDirDebug
 > Task :legacy:common:compressDebugJavaRes FROM-CACHE
+> Task :legacy:common:bundleLibCompileToJarDebug
 > Task :legacy:common:bundleLibRuntimeToDirDebug
 > Task :feature:migration:qrcode:compileDebugKotlin FROM-CACHE
 > Task :feature:migration:qrcode:compileDebugJavaWithJavac NO-SOURCE
@@ -61,12 +63,10 @@ Note: Recompile with -Xlint:unchecked for details.
 > Task :feature:migration:qrcode:bundleLibCompileToJarDebug
 > Task :feature:migration:qrcode:bundleLibRuntimeToDirDebug
 > Task :feature:migration:launcher:thunderbird:compileDebugKotlin FROM-CACHE
-> Task :feature:migration:launcher:thunderbird:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
 > Task :feature:migration:launcher:thunderbird:compressDebugJavaRes FROM-CACHE
+> Task :feature:migration:launcher:thunderbird:compileDebugJavaWithJavac NO-SOURCE
 > Task :feature:migration:launcher:thunderbird:bundleLibRuntimeToDirDebug
-> Task :feature:widget:shortcut:bundleLibRuntimeToDirDebug
-> Task :feature:widget:unread:bundleLibRuntimeToDirDebug
+> Task :feature:migration:launcher:thunderbird:bundleLibCompileToJarDebug
 
 > Task :app-common:compileDebugKotlin
 w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/org/plentysoftware/mail/FirstAccountActivity.kt:71:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
@@ -79,16 +79,16 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/app-common/src/main/kotlin/o
 > Task :app-common:bundleLibCompileToJarDebug
 > Task :app-common:bundleLibRuntimeToDirDebug
 > Task :app-thunderbird:compileFossDebugKotlin
-> Task :app-thunderbird:compileFossDebugJavaWithJavac
 > Task :app-thunderbird:compressFossDebugJavaRes FROM-CACHE
+> Task :app-thunderbird:compileFossDebugJavaWithJavac
 > Task :app-thunderbird:mergeFossDebugJavaResource
-> Task :app-thunderbird:mergeLibDexFossDebug
 > Task :app-thunderbird:dexBuilderFossDebug
 > Task :app-thunderbird:mergeProjectDexFossDebug
+> Task :app-thunderbird:mergeLibDexFossDebug
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1796707756204.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797166815448.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -98,8 +98,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 53s
-2187 actionable tasks: 954 executed, 1233 from cache
+BUILD SUCCESSFUL in 3m 18s
+2187 actionable tasks: 993 executed, 1194 from cache
 Configuration cache entry stored.
 Screen: dim-dark, 1080x2400, text 1x
 
