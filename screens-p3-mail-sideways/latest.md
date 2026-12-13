@@ -1,9 +1,9 @@
 # screens-p3-mail-sideways: success
 
-- commit: d0525b27d07bab14ef13540181f7f40f23a82727
+- commit: 1e98984fbe2d62161296326f978757e5018f61cf
 - ref: p3-mail
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/47748823784
-- time: 2026-12-07T05:48:31Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082406
+- time: 2026-12-13T15:07:30Z
 
 ## Errors
 ```
@@ -22,7 +22,6 @@
 - Settings > Swipe actions > Left swipe: opened a dialog
 - Settings > Background sync: opened a new screen
 - Settings > Background sync > Search: opened a new screen
-- Settings > Background sync > Background sync: opened a dialog
 - Settings > Notifications: opened a new screen
 - Settings > Notifications > Mail notifications: opened a new screen
 - Settings > Notifications > Notification settings: opened another app (com.android.settings)
@@ -88,7 +87,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/07/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -126,6 +125,7 @@
 - Settings > Privacy and security: opened a new screen
 - Settings > Advanced: opened a new screen
 - Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen
 
 ## The icon on the home screen
 
