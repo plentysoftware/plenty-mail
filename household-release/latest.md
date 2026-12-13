@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265114
-- time: 2026-12-09T17:30:52Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112081865
+- time: 2026-12-13T13:21:24Z
 
 ## Errors
 ```
@@ -47,7 +47,7 @@ w: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/an
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1796835857580.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797166676484.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -57,7 +57,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 28s
+BUILD SUCCESSFUL in 3m 1s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x (set up by the workflow)
@@ -101,7 +101,7 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 - Settings > Your data > Move to a new phone > About Send to a phone nearby: opened a dialog
 - Settings > Your data > Move to a new phone > From a file: opened another app (com.google.android.documentsui)
 - Settings > Your data > Move to a new phone > About From a file: opened a dialog
-- Settings > Your data > Move to a new phone > Scan another phone's code: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
 - Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
 - Settings > Your data > About Move to a new phone: opened a dialog
 - Settings > Your data > What's stored: opened a dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400, text 1x (set up by the workflow)
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
-- left and joined again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "removed", "dev_KqNZ_lkDVo_0"], ["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_KqNZ_lkD.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "removed", "dev_KqNZ_lkDVo_0"], ["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_KqNZ_lkD.", "on", null]], "records": {}}
 2 problems
 ```

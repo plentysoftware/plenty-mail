@@ -190,81 +190,84 @@ Settings > Your data > Move to a new phone > About From a file
 
 - Settings > Your data > Move to a new phone > About From a file: opened a dialog
 
-- Settings > Your data > Move to a new phone > Scan another phone's code: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Your data > Move to a new phone > Scan another phone's code](shots/037-settings-your-data-move-to-a-new-phone-scan-another-phone-s-.png)  
+Settings > Your data > Move to a new phone > Scan another phone's code
 
-![Settings > Your data > Move to a new phone > About Scan another phone's code](shots/037-settings-your-data-move-to-a-new-phone-about-scan-another-ph.png)  
+- Settings > Your data > Move to a new phone > Scan another phone's code: opened a dialog
+
+![Settings > Your data > Move to a new phone > About Scan another phone's code](shots/038-settings-your-data-move-to-a-new-phone-about-scan-another-ph.png)  
 Settings > Your data > Move to a new phone > About Scan another phone's code
 
 - Settings > Your data > Move to a new phone > About Scan another phone's code: opened a dialog
 
-![Settings > Your data > About Move to a new phone](shots/038-settings-your-data-about-move-to-a-new-phone.png)  
+![Settings > Your data > About Move to a new phone](shots/039-settings-your-data-about-move-to-a-new-phone.png)  
 Settings > Your data > About Move to a new phone
 
 - Settings > Your data > About Move to a new phone: opened a dialog
 
-![Settings > Your data > What's stored](shots/039-settings-your-data-what-s-stored.png)  
+![Settings > Your data > What's stored](shots/040-settings-your-data-what-s-stored.png)  
 Settings > Your data > What's stored
 
 - Settings > Your data > What's stored: opened a dialog
 
-![Settings > Your data > About What's stored](shots/040-settings-your-data-about-what-s-stored.png)  
+![Settings > Your data > About What's stored](shots/041-settings-your-data-about-what-s-stored.png)  
 Settings > Your data > About What's stored
 
 - Settings > Your data > About What's stored: opened a dialog
 
-![Settings > Backups](shots/041-settings-backups.png)  
+![Settings > Backups](shots/042-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
 - Settings > Backups > Back up to Plenty Connect: changed something on the page
 
-![Settings > Backups > Back up to Plenty Connect (changed)](shots/042-settings-backups-back-up-to-plenty-connect-changed.png)  
+![Settings > Backups > Back up to Plenty Connect (changed)](shots/043-settings-backups-back-up-to-plenty-connect-changed.png)  
 Settings > Backups > Back up to Plenty Connect (changed)
 
-![Settings > Backups > About Back up to Plenty Connect](shots/043-settings-backups-about-back-up-to-plenty-connect.png)  
+![Settings > Backups > About Back up to Plenty Connect](shots/044-settings-backups-about-back-up-to-plenty-connect.png)  
 Settings > Backups > About Back up to Plenty Connect
 
 - Settings > Backups > About Back up to Plenty Connect: opened a dialog
 
-![Settings > Backups > Back up now, Not backed up yet](shots/044-settings-backups-back-up-now-not-backed-up-yet.png)  
+![Settings > Backups > Back up now, Not backed up yet](shots/045-settings-backups-back-up-now-not-backed-up-yet.png)  
 Settings > Backups > Back up now, Not backed up yet
 
 - Settings > Backups > Back up now, Not backed up yet: opened a dialog
 
-![Settings > Backups > Backup passphrase, Not set](shots/045-settings-backups-backup-passphrase-not-set.png)  
+![Settings > Backups > Backup passphrase, Not set](shots/046-settings-backups-backup-passphrase-not-set.png)  
 Settings > Backups > Backup passphrase, Not set
 
 - Settings > Backups > Backup passphrase, Not set: opened a dialog
 
-![Settings > Backups > About Backup passphrase](shots/046-settings-backups-about-backup-passphrase.png)  
+![Settings > Backups > About Backup passphrase](shots/047-settings-backups-about-backup-passphrase.png)  
 Settings > Backups > About Backup passphrase
 
 - Settings > Backups > About Backup passphrase: opened a dialog
 
-![Settings > Backups > Restore from a backup](shots/047-settings-backups-restore-from-a-backup.png)  
+![Settings > Backups > Restore from a backup](shots/048-settings-backups-restore-from-a-backup.png)  
 Settings > Backups > Restore from a backup
 
 - Settings > Backups > Restore from a backup: opened a new screen
 
-![Settings > Backups > Restore from a backup > Use a settings file instead](shots/048-settings-backups-restore-from-a-backup-use-a-settings-file-i.png)  
+![Settings > Backups > Restore from a backup > Use a settings file instead](shots/049-settings-backups-restore-from-a-backup-use-a-settings-file-i.png)  
 Settings > Backups > Restore from a backup > Use a settings file instead
 
 - Settings > Backups > Restore from a backup > Use a settings file instead: opened a new screen
 
-![Settings > Backups > About Restore from a backup](shots/049-settings-backups-about-restore-from-a-backup.png)  
+![Settings > Backups > About Restore from a backup](shots/050-settings-backups-about-restore-from-a-backup.png)  
 Settings > Backups > About Restore from a backup
 
 - Settings > Backups > About Restore from a backup: opened a dialog
 
-![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/050-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > Import from K-9 Mail or Thunderbird](shots/051-settings-backups-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird: opened a new screen
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Select file: opened another app (com.google.android.documentsui)
 
-![Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code](shots/051-settings-backups-import-from-k-9-mail-or-thunderbird-scan-qr.png)  
+![Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code](shots/052-settings-backups-import-from-k-9-mail-or-thunderbird-scan-qr.png)  
 Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code: opened a new screen
@@ -273,17 +276,17 @@ Settings > Backups > Import from K-9 Mail or Thunderbird > Scan QR code
 
 - Settings > Backups > Import from K-9 Mail or Thunderbird > Import: **nothing happened**
 
-![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/052-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
+![Settings > Backups > About Import from K-9 Mail or Thunderbird](shots/053-settings-backups-about-import-from-k-9-mail-or-thunderbird.png)  
 Settings > Backups > About Import from K-9 Mail or Thunderbird
 
 - Settings > Backups > About Import from K-9 Mail or Thunderbird: opened a dialog
 
-![Settings > Backups > Scan from Thunderbird on your computer](shots/053-settings-backups-scan-from-thunderbird-on-your-computer.png)  
+![Settings > Backups > Scan from Thunderbird on your computer](shots/054-settings-backups-scan-from-thunderbird-on-your-computer.png)  
 Settings > Backups > Scan from Thunderbird on your computer
 
 - Settings > Backups > Scan from Thunderbird on your computer: opened a new screen
 
-![Settings > Backups > Scan from Thunderbird on your computer > Done](shots/054-settings-backups-scan-from-thunderbird-on-your-computer-done.png)  
+![Settings > Backups > Scan from Thunderbird on your computer > Done](shots/055-settings-backups-scan-from-thunderbird-on-your-computer-done.png)  
 Settings > Backups > Scan from Thunderbird on your computer > Done
 
 - Settings > Backups > Scan from Thunderbird on your computer > Done: opened a new screen
@@ -292,38 +295,38 @@ Settings > Backups > Scan from Thunderbird on your computer > Done
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "on", null]], "records": {}}
 
-![reinstalled: first open 1](shots/055-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/056-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/056-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/057-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/057-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/058-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/058-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/059-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/059-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/060-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "removed", "dev_KqNZ_lkDVo_0"], ["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_KqNZ_lkD.", "on", null]], "records": {}}
 
-![reinstalled: main screen](shots/060-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/061-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/061-plenty-connect-page.png)  
+![Plenty Connect page](shots/062-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/062-left-plenty-connect.png)  
+![left Plenty Connect](shots/063-left-plenty-connect.png)  
 left Plenty Connect
 
-![join screen](shots/063-join-screen.png)  
+![join screen](shots/064-join-screen.png)  
 join screen
 
-- left and joined again: {"devices": [["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_5Q97vWCZ.", "removed", "dev_iuwxyMOaWiIK"], ["s1:rM6_tZQqXJja0UtiJQO0eHKjqE4lUXeVEvPDXcAijXD10okh7jyc02kSZNoebWkgmrZU7zSk", "dev_iuwxyMOa.", "on", null]], "records": {}}
+- left and joined again: {"devices": [["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_0pWAIHlb.", "removed", "dev_KqNZ_lkDVo_0"], ["s1:9vWXVcFfqtR6yf2JBqllDte4s5Cw0p1PTUp_s7Ehkc2sW2btsRU-cLFals0M595wYqrokTCH", "dev_KqNZ_lkD.", "on", null]], "records": {}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -341,5 +344,5 @@ join screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.22.0 on port 8787, data in /tmp/household-ZL45y2
+Plenty Connect 0.22.0 on port 8787, data in /tmp/household-XNKyi7
 ```
