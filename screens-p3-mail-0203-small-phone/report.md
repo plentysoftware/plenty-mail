@@ -2,7 +2,11 @@
 
 ## Problems
 
-None found.
+- The app's test data script (tools/screens_seed.sh) failed:
+```
+seed: couldn't add the demo account
+
+```
 Screen: small-phone, 720x1280, text 1x
 
 
@@ -626,10 +630,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/08/2026](shots/126-settings-format-date-format-region-default-12-08-2026.png)  
-Settings > Format > Date format, Region default: 12/08/2026
+![Settings > Format > Date format, Region default: 12/13/2026](shots/126-settings-format-date-format-region-default-12-13-2026.png)  
+Settings > Format > Date format, Region default: 12/13/2026
 
-- Settings > Format > Date format, Region default: 12/08/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/127-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -750,142 +754,102 @@ Settings > About > About Fossify
 ![dark (true black): first open 1](shots/147-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/148-dark-true-black-first-open-2.png)  
-dark (true black): first open 2
+- test data from tools/screens_seed.sh: FAILED
 
-![dark (true black): first open 3](shots/149-dark-true-black-first-open-3.png)  
-dark (true black): first open 3
-
-![dark (true black): first open 4](shots/150-dark-true-black-first-open-4.png)  
-dark (true black): first open 4
-
-![dark (true black): first open 5](shots/151-dark-true-black-first-open-5.png)  
-dark (true black): first open 5
-
-- test data from tools/screens_seed.sh: added
-
-![dark (true black): main screen](shots/152-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/148-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): main screen: Select](shots/153-dark-true-black-main-screen-select.png)  
-dark (true black): main screen: Select
-
-- dark (true black): main screen: opened Select
-
-![dark (true black): main screen: Select > Switch account (changed)](shots/154-dark-true-black-main-screen-select-switch-account-changed.png)  
-dark (true black): main screen: Select > Switch account (changed)
-
-![dark (true black): tab Mail, tab 1 of 4](shots/155-dark-true-black-tab-mail-tab-1-of-4.png)  
-dark (true black): tab Mail, tab 1 of 4
-
-![dark (true black): tab Mail, tab 1 of 4: Select](shots/156-dark-true-black-tab-mail-tab-1-of-4-select.png)  
-dark (true black): tab Mail, tab 1 of 4: Select
-
-- dark (true black): tab Mail, tab 1 of 4: opened Select
-
-![dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)](shots/157-dark-true-black-tab-mail-tab-1-of-4-select-switch-account-ch.png)  
-dark (true black): tab Mail, tab 1 of 4: Select > Switch account (changed)
-
-![dark (true black): tab Folders, tab 2 of 4](shots/158-dark-true-black-tab-folders-tab-2-of-4.png)  
-dark (true black): tab Folders, tab 2 of 4
-
-![dark (true black): tab Accounts, tab 3 of 4](shots/159-dark-true-black-tab-accounts-tab-3-of-4.png)  
-dark (true black): tab Accounts, tab 3 of 4
-
-![dark (true black): tab Settings, tab 4 of 4](shots/160-dark-true-black-tab-settings-tab-4-of-4.png)  
-dark (true black): tab Settings, tab 4 of 4
-
-![dark (true black): settings](shots/161-dark-true-black-settings.png)  
+![dark (true black): settings](shots/149-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Plenty Connect](shots/162-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/150-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen
 
-![Settings > Other ways to sync](shots/163-settings-other-ways-to-sync.png)  
+![Settings > Other ways to sync](shots/151-settings-other-ways-to-sync.png)  
 Settings > Other ways to sync
 
 - Settings > Other ways to sync: opened a new screen
 
-![Settings > Your data](shots/164-settings-your-data.png)  
+![Settings > Your data](shots/152-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen
 
-![Settings > Backups](shots/165-settings-backups.png)  
+![Settings > Backups](shots/153-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen
 
-![Settings > Accounts](shots/166-settings-accounts.png)  
+![Settings > Accounts](shots/154-settings-accounts.png)  
 Settings > Accounts
 
 - Settings > Accounts: opened a new screen
 
-![Settings > Display](shots/167-settings-display.png)  
+![Settings > Display](shots/155-settings-display.png)  
 Settings > Display
 
 - Settings > Display: opened a new screen
 
-![Settings > Interaction](shots/168-settings-interaction.png)  
+![Settings > Interaction](shots/156-settings-interaction.png)  
 Settings > Interaction
 
 - Settings > Interaction: opened a new screen
 
-![Settings > Swipe actions](shots/169-settings-swipe-actions.png)  
+![Settings > Swipe actions](shots/157-settings-swipe-actions.png)  
 Settings > Swipe actions
 
 - Settings > Swipe actions: opened a new screen
 
-![Settings > Background sync](shots/170-settings-background-sync.png)  
+![Settings > Background sync](shots/158-settings-background-sync.png)  
 Settings > Background sync
 
 - Settings > Background sync: opened a new screen
 
-![Settings > Notifications](shots/171-settings-notifications.png)  
+![Settings > Notifications](shots/159-settings-notifications.png)  
 Settings > Notifications
 
 - Settings > Notifications: opened a new screen
 
-![Settings > Permissions](shots/172-settings-permissions.png)  
+![Settings > Permissions](shots/160-settings-permissions.png)  
 Settings > Permissions
 
 - Settings > Permissions: opened a new screen
 
-![Settings > Make it yours](shots/173-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/161-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen
 
-![Settings > Accessibility](shots/174-settings-accessibility.png)  
+![Settings > Accessibility](shots/162-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen
 
-![Settings > Language and region](shots/175-settings-language-and-region.png)  
+![Settings > Language and region](shots/163-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen
 
-![Settings > Format](shots/176-settings-format.png)  
+![Settings > Format](shots/164-settings-format.png)  
 Settings > Format
 
 - Settings > Format: opened a new screen
 
-![Settings > Privacy and security](shots/177-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/165-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen
 
-![Settings > Advanced](shots/178-settings-advanced.png)  
+![Settings > Advanced](shots/166-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
 - Settings > Help: opened a web page in the browser
 
-![Settings > About](shots/179-settings-about.png)  
+![Settings > About](shots/167-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen
@@ -894,5 +858,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/180-app-drawer.png)  
+![app drawer](shots/168-app-drawer.png)  
 app drawer
