@@ -1,9 +1,9 @@
 # screens-tablet: success
 
-- commit: 5bd042b77e2bfe724161a181e50e37128256b314
+- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/48338265063
-- time: 2026-12-09T19:04:07Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
+- time: 2026-12-13T14:43:11Z
 
 ## Errors
 ```
@@ -74,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
