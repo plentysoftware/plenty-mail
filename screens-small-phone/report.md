@@ -626,10 +626,10 @@ Settings > Format > About Currency
 
 - Settings > Format > About Currency: opened a dialog
 
-![Settings > Format > Date format, Region default: 12/13/2026](shots/126-settings-format-date-format-region-default-12-13-2026.png)  
-Settings > Format > Date format, Region default: 12/13/2026
+![Settings > Format > Date format, Region default: 12/14/2026](shots/126-settings-format-date-format-region-default-12-14-2026.png)  
+Settings > Format > Date format, Region default: 12/14/2026
 
-- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
 
 ![Settings > Format > About Date format](shots/127-settings-format-about-date-format.png)  
 Settings > Format > About Date format
@@ -701,7 +701,7 @@ Settings > Advanced > Logs and debugging
 
 - Settings > Advanced > Logs and debugging: opened a new screen
 
-- Settings > Help: opened a web page in the browser
+- Settings > Help: opened another app (com.android.chrome)
 
 ![Settings > About](shots/141-settings-about.png)  
 Settings > About
@@ -890,7 +890,7 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen
 
-- Settings > Help: opened a web page in the browser
+- Settings > Help: opened another app (com.android.chrome)
 
 ![Settings > About](shots/180-settings-about.png)  
 Settings > About
