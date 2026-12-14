@@ -1,64 +1,64 @@
 # screens-dim-dark: success
 
-- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
+- commit: 8f8cc1ee9369b9ce2f9fc602587b8eab93df45ee
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
-- time: 2026-12-13T13:45:55Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49175975285
+- time: 2026-12-14T02:30:50Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :feature:account:settings:api:mergeDebugJniLibFolders
-> Task :feature:account:settings:impl:copyDebugJniLibsProjectOnly
-> Task :feature:account:settings:api:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:account:settings:api:copyDebugJniLibsProjectOnly
+> Task :feature:account:settings:impl:mergeDebugJniLibFolders
 > Task :feature:account:storage:api:mergeAndroidMainJniLibFolders
+> Task :feature:account:settings:impl:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:account:storage:api:mergeAndroidMainNativeLibs NO-SOURCE
-> Task :feature:account:storage:legacy:mergeDebugJniLibFolders
+> Task :feature:account:settings:impl:copyDebugJniLibsProjectOnly
 > Task :feature:account:storage:api:copyAndroidMainJniLibsProjectOnly
-> Task :feature:account:storage:legacy:mergeDebugNativeLibs NO-SOURCE
-> Task :feature:account:storage:legacy:copyDebugJniLibsProjectOnly
 > Task :feature:mail:account:api:mergeAndroidMainJniLibFolders
 > Task :feature:mail:account:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:account:storage:legacy:mergeDebugJniLibFolders
+> Task :feature:account:storage:legacy:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:mail:account:api:copyAndroidMainJniLibsProjectOnly
+> Task :feature:account:storage:legacy:copyDebugJniLibsProjectOnly
 > Task :feature:mail:folder:api:mergeAndroidMainJniLibFolders
 > Task :feature:mail:message:api:mergeAndroidMainJniLibFolders
 > Task :feature:mail:folder:api:mergeAndroidMainNativeLibs NO-SOURCE
 > Task :feature:mail:message:api:mergeAndroidMainNativeLibs NO-SOURCE
 > Task :feature:mail:folder:api:copyAndroidMainJniLibsProjectOnly
-> Task :feature:mail:message:api:copyAndroidMainJniLibsProjectOnly
 > Task :feature:migration:launcher:api:mergeDebugJniLibFolders
+> Task :feature:mail:message:api:copyAndroidMainJniLibsProjectOnly
 > Task :feature:migration:launcher:api:mergeDebugNativeLibs NO-SOURCE
-> Task :feature:migration:launcher:thunderbird:mergeDebugJniLibFolders
 > Task :feature:migration:launcher:api:copyDebugJniLibsProjectOnly
+> Task :feature:migration:launcher:thunderbird:mergeDebugJniLibFolders
+> Task :feature:navigation:drawer:api:mergeDebugJniLibFolders
+> Task :feature:navigation:drawer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:api:copyDebugJniLibsProjectOnly
 > Task :feature:migration:launcher:thunderbird:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:migration:launcher:thunderbird:copyDebugJniLibsProjectOnly
 > Task :feature:navigation:drawer:dropdown:mergeDebugJniLibFolders
-> Task :feature:navigation:drawer:api:mergeDebugJniLibFolders
-> Task :feature:navigation:drawer:dropdown:mergeDebugNativeLibs NO-SOURCE
-> Task :feature:navigation:drawer:api:mergeDebugNativeLibs NO-SOURCE
-> Task :feature:navigation:drawer:dropdown:copyDebugJniLibsProjectOnly
-> Task :feature:navigation:drawer:api:copyDebugJniLibsProjectOnly
 > Task :feature:onboarding:migration:api:mergeDebugJniLibFolders
-> Task :feature:onboarding:migration:thunderbird:mergeDebugJniLibFolders
 > Task :feature:onboarding:migration:api:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:onboarding:migration:api:copyDebugJniLibsProjectOnly
+> Task :feature:navigation:drawer:dropdown:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:onboarding:migration:thunderbird:mergeDebugJniLibFolders
 > Task :feature:onboarding:migration:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:navigation:drawer:dropdown:copyDebugJniLibsProjectOnly
 > Task :feature:onboarding:migration:thunderbird:copyDebugJniLibsProjectOnly
 > Task :core:ui:legacy:theme2:common:mergeDebugJniLibFolders
 > Task :core:ui:legacy:theme2:common:mergeDebugNativeLibs NO-SOURCE
 > Task :core:ui:legacy:theme2:thunderbird:mergeDebugJniLibFolders
-> Task :core:ui:legacy:theme2:common:copyDebugJniLibsProjectOnly
 > Task :core:ui:legacy:theme2:thunderbird:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:legacy:theme2:common:copyDebugJniLibsProjectOnly
 > Task :core:ui:legacy:theme2:thunderbird:copyDebugJniLibsProjectOnly
 > Task :feature:mail:message:composer:api:mergeDebugJniLibFolders
-> Task :feature:mail:message:composer:api:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:mail:message:composer:internal:mergeDebugJniLibFolders
-> Task :feature:mail:message:composer:api:copyDebugJniLibsProjectOnly
 > Task :feature:mail:message:composer:internal:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:mail:message:composer:internal:copyDebugJniLibsProjectOnly
+> Task :feature:mail:message:composer:api:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:mail:message:composer:api:copyDebugJniLibsProjectOnly
 > Task :feature:mail:message:export:api:mergeAndroidMainJniLibFolders
 > Task :feature:mail:message:export:api:mergeAndroidMainNativeLibs NO-SOURCE
 > Task :feature:mail:message:export:impl-eml:mergeAndroidMainJniLibFolders
@@ -68,27 +68,27 @@
 > Task :feature:mail:message:list:api:mergeDebugJniLibFolders
 > Task :feature:mail:message:list:api:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:mail:message:list:internal:mergeDebugJniLibFolders
-> Task :feature:mail:message:list:api:copyDebugJniLibsProjectOnly
 > Task :feature:mail:message:list:internal:mergeDebugNativeLibs NO-SOURCE
-> Task :feature:mail:message:reader:api:mergeAndroidMainJniLibFolders
-> Task :feature:mail:message:reader:api:mergeAndroidMainNativeLibs NO-SOURCE
 > Task :feature:mail:message:list:internal:copyDebugJniLibsProjectOnly
-> Task :feature:mail:message:reader:api:copyAndroidMainJniLibsProjectOnly
-> Task :feature:mail:message:reader:impl:mergeAndroidMainJniLibFolders
-> Task :feature:mail:message:reader:impl:mergeAndroidMainNativeLibs NO-SOURCE
-> Task :feature:mail:message:reader:impl:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:list:api:copyDebugJniLibsProjectOnly
 > Task :app-thunderbird:processFossDebugResources FROM-CACHE
+> Task :feature:mail:message:reader:impl:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:reader:api:mergeAndroidMainJniLibFolders
+> Task :feature:mail:message:reader:impl:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:api:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :feature:mail:message:reader:impl:copyAndroidMainJniLibsProjectOnly
+> Task :feature:mail:message:reader:api:copyAndroidMainJniLibsProjectOnly
 > Task :app-thunderbird:dexBuilderFossDebug FROM-CACHE
-> Task :app-thunderbird:mergeFossDebugNativeLibs
 > Task :app-thunderbird:mergeProjectDexFossDebug FROM-CACHE
 > Task :app-thunderbird:writeFossDebugAppMetadata
 > Task :app-thunderbird:writeFossDebugSigningConfigVersions
+> Task :app-thunderbird:mergeFossDebugNativeLibs
 > Task :app-thunderbird:stripFossDebugDebugSymbols
 > Task :app-thunderbird:validateSigningFossDebug
 > Task :app-thunderbird:packageFossDebug
 > Task :app-thunderbird:assembleFossDebug
 > Task :app-thunderbird:createFossDebugApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797167426345.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1797202960528.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-mail/plenty-mail/build/reports/problems/problems-report.html
 
@@ -98,7 +98,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 59s
+BUILD SUCCESSFUL in 55s
 2187 actionable tasks: 920 executed, 1267 from cache
 Configuration cache entry stored.
 Screen: dim-dark, 1080x2400, text 1x
