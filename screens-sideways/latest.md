@@ -1,9 +1,9 @@
 # screens-sideways: success
 
-- commit: 5b79ce099e1397e35d4d67a94e02d9796d3c1f93
+- commit: 8f8cc1ee9369b9ce2f9fc602587b8eab93df45ee
 - ref: main
-- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49112082038
-- time: 2026-12-13T14:15:06Z
+- run: https://github.com/plentysoftware/plenty-mail/actions/runs/49175975285
+- time: 2026-12-14T00:28:18Z
 
 ## Errors
 ```
@@ -74,7 +74,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/13/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -99,7 +99,7 @@
 - Settings > About > Privacy: opened another app (com.android.chrome)
 - Settings > About > About Privacy: opened a dialog
 - Settings > About > What's new: opened another app (com.android.chrome)
-- Settings > About > Fossify: opened a web page in the browser
+- Settings > About > Fossify: opened another app (com.android.chrome)
 - Settings > About > About Fossify: opened a dialog
 - Settings > About > Thunderbird for Android: opened another app (com.android.chrome)
 - Settings > About > K-9 Mail: opened another app (com.android.chrome)
